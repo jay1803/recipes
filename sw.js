@@ -2,7 +2,7 @@
 'use strict';
 
 const CACHE_PREFIX = 'recipes-offline-' + new URL(self.registration.scope).pathname + ':';
-const CACHE_NAME = CACHE_PREFIX + '9da4905ac32a9a2c';
+const CACHE_NAME = CACHE_PREFIX + '10a31d166deb148f';
 const RECIPE_COUNT = 55;
 const FILES = [
   "index.html",
@@ -10,8 +10,10 @@ const FILES = [
   "pwa.css",
   "pwa.js",
   "reminders.js",
+  "theme.js",
   "manifest.webmanifest",
   "offline.html",
+  "fonts/geist-latin-wght-normal.woff2",
   "shortcuts/recipe-ingredients.shortcut",
   "icons/apple-touch-icon.png",
   "icons/icon-192.png",

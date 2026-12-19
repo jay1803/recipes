@@ -52,11 +52,19 @@ recipes_site/
 
 ## 全局样式（styles.css）
 
-- 所有菜谱页共用根目录 `styles.css`，**改样式只改这一个文件**，会影响全部菜谱页。
-- 配色用 CSS 变量（`:root` 里）：`--paper`、`--ink`、`--rust`、`--olive`、`--gold`、`--teal`、`--line` 等。新样式尽量复用变量，不要硬编码颜色。
-- 字体：标题用 `--serif`，正文用 `--sans`，已定义好，别引入外部字体（CSP 会拦截）。
+- 视觉跟 maxOS 家族（maxoxo.me 博客）一致，规范见 [Design.md](Design.md)。
+- 所有页面（含首页）共用根目录 `styles.css`：token、顶栏、详情页与公共步骤页样式都在这里，**改样式只改这一个文件**。
+- 配色用 CSS 变量（`:root` 里，浅色 / 深色两套）：中性色 `--bg`、`--surface`、`--ink`、`--text`、`--ink-2`、`--ink-3`、`--rule` 等与博客同名同值；菜谱语义色 `--fit`、`--prep`、`--mid`、`--warn` 只用于小圆点和徽章。不要硬编码颜色。
+- 字体：`--sans`（自托管 Geist 拉丁子集 + 系统中文字体），别引入外部字体或 CDN。
 - 文件里带注释标明了哪些样式是个别页面专用（如 `.alt*` / `.bonus*` 仅勃艮第炖牛肉的"变体标记"和"四个版本速览"用），新增专用样式时也请加注释说明用途。
-- `index.html` 目前自带内嵌 `<style>`（卡片网格、标签等首页专属样式），与菜谱页样式不同，**刻意不共用**。若要改首页外观，改 index 内嵌样式。
+- `index.html` 链接 `styles.css`，另有一段内嵌 `<style>` 只放首页专属的筛选条和菜谱列表样式。若要改首页列表外观，改 index 内嵌样式。
+
+## 家族顶栏与外观（site_chrome.py / theme.js）
+
+- 每页 `<head>` 有 `<!-- site-head -->` 块（theme-color、字体预加载、同步加载的 `theme.js`），`<body>` 开头有 `<!-- site-chrome -->` 块（maxOS 顶栏 + 外观按钮）。两块都由 `scripts/site_chrome.py` 生成，不要手改；新页面复制模板后运行 `python3 scripts/update-offline.py` 会自动补上。
+- 导航列表在 `site_chrome.py` 的 `NAV`，与博客 `src/config/site.ts` 的 `nav` 对应，改动要几站同步。
+- `theme.js` 读写 `.maxoxo.me` 上共享的 `maxos-theme` Cookie（light|dark|system），与博客、MaxAI、阅读同一个外观选择。
+- 菜谱页的顶栏不放公共步骤入口（公共步骤只从首页 `.techniques-link` 进入）。
 
 ## 双视角模块（每道菜底部必备）
 
@@ -89,8 +97,8 @@ index 卡片上的对应小标签用 `.r-tag.fit`（可加 `.mid` 琥珀色）�
 
 ### 离线 Web App
 
-- 所有首页 / 菜谱页 `<head>` 保留相对路径引用：`manifest.webmanifest`、`icons/apple-touch-icon.png`、`pwa.css`、带 `defer` 的 `pwa.js`，以及 `theme-color`。
-- 新增菜谱、修改页面 / CSS / JS / 图标后，运行 `python3 scripts/update-offline.py`，一起提交生成的 `sw.js`。`python3 scripts/update-offline.py --check` 可验证清单和版本没有过期。
+- 所有首页 / 菜谱页 `<head>` 保留相对路径引用：`manifest.webmanifest`、`icons/apple-touch-icon.png`、`pwa.css`、带 `defer` 的 `pwa.js`，以及生成的 `<!-- site-head -->` 块（含 `theme-color`）。
+- 新增菜谱、修改页面 / CSS / JS / 图标 / 字体后，运行 `python3 scripts/update-offline.py`（先同步公共步骤和家族顶栏），一起提交生成的 `sw.js`。`python3 scripts/update-offline.py --check` 可验证清单和版本没有过期。
 - Service worker 逻辑维护在 `scripts/sw-template.js`，不要直接改生成文件；每版自动保存整个合集，全部成功后才切换，不依赖用户逐页访问。
 - 离线 / 安装 UI 的共用样式放在 `pwa.css`，保留中文提示、打印隐藏和真实缓存完成状态。离线功能测试用 HTTP localhost / HTTPS，`file://` 不支持。
 - 运行 `node --test tests/*.test.cjs` 验证离线、更新与刷新行为。
@@ -111,5 +119,5 @@ index 卡片上的对应小标签用 `.r-tag.fit`（可加 `.mid` 琥珀色）�
 - 牛肉的加油版与小苏打版、猪肉的肉丝版与肉末版分别维护。数量未知写“适量”，不编造比例、腌制时间或来源信息。虾仁清淡家常腌法注明家庭补充，不冒充原视频或原讨论配方。
 - 完整食材和用量保留在各菜谱的 `.ing-list`，食材导出仍读取本页；各菜谱原始出处保持不变。公共页注明适用菜谱并链接回去。
 - 新增公共页时更新供维护者参考的公共步骤索引（`techniques/index.html` 的 `<ul class="technique-list">`），每条 `<li>` 一句话说明该公共页整理了哪些版本/方法、供哪些菜谱使用；公共步骤页本身不添加菜谱卡片、不增加菜谱计数。
-- **首页入口**：首页 `index.html` 顶部 `.bar` 内放一个 `.techniques-link` 按钮（样式写在 index 内嵌 `<style>` 里，复用 `--line`/`--teal` 等已有变量，不新增外部依赖），链接到 `techniques/index.html`，文案类似「厨房技巧 / 公共步骤 →」。这个入口本身不是 `.recipe-card`，不计入 `#visible-count` 菜谱计数，也不参与标签筛选逻辑（筛选脚本只遍历 `.recipe-list > li`，入口按钮在 `.bar` 内不受影响）。新增/调整公共步骤页后，若索引文案或入口文案需要更新，一并同步。
+- **首页入口**：首页 `index.html` 顶部 `.bar` 内放一个 `.techniques-link` 按钮（样式写在 index 内嵌 `<style>` 里，复用 `--rule-strong`/`--ink-2` 等已有变量，不新增外部依赖），链接到 `techniques/index.html`，文案类似「厨房技巧 / 公共步骤 →」。这个入口本身不是 `.recipe-card`，不计入 `#visible-count` 菜谱计数，也不参与标签筛选逻辑（筛选脚本只遍历 `.recipe-list > li`，入口按钮在 `.bar` 内不受影响）。新增/调整公共步骤页后，若索引文案或入口文案需要更新，一并同步。
 - `python3 scripts/update-offline.py` 先同步公共步骤，再生成离线清单；`--check` 检查两者是否过期。运行生成、`--check` 与完整 `node --test tests/*.test.cjs`。
