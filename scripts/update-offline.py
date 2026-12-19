@@ -5,6 +5,7 @@ import hashlib
 import json
 from pathlib import Path
 from preparations import sync
+import site_chrome
 
 ROOT = Path(__file__).resolve().parent.parent
 
@@ -13,7 +14,8 @@ def generate():
     recipes = sorted(path.relative_to(ROOT).as_posix() for path in ROOT.glob('*/*.html')
                      if path.parent.name != 'techniques')
     techniques = sorted(path.relative_to(ROOT).as_posix() for path in (ROOT / 'techniques').glob('*.html'))
-    files = ['index.html', 'styles.css', 'pwa.css', 'pwa.js', 'reminders.js', 'manifest.webmanifest', 'offline.html']
+    files = ['index.html', 'styles.css', 'pwa.css', 'pwa.js', 'reminders.js', 'theme.js', 'manifest.webmanifest', 'offline.html']
+    files += ['fonts/geist-latin-wght-normal.woff2']
     files += ['shortcuts/recipe-ingredients.shortcut']
     files += sorted(path.relative_to(ROOT).as_posix() for path in (ROOT / 'icons').glob('*.png'))
     files += recipes + techniques
@@ -32,6 +34,7 @@ def main():
     args = parser.parse_args()
     try:
         sync(check=args.check)
+        site_chrome.sync(check=args.check)
     except ValueError as error:
         parser.exit(1, str(error) + '\n')
     output = generate()

@@ -1,32 +1,33 @@
 /* Shared offline / installation controls; recipe reading styles stay separate. */
 .app-tools {
-  margin: 22px 0;
-  padding: 14px 18px;
-  border: 1px solid var(--line);
-  border-radius: 4px;
-  background: rgba(255,255,255,0.4);
-  color: var(--ink-soft);
+  margin: 20px 0 0;
+  padding: 12px 16px;
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--ink-3);
   font-family: var(--sans);
-  font-size: 0.8rem;
+  font-size: 13px;
   line-height: 1.6;
 }
-.app-tools-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; }
+.app-tools-row { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
 .app-status { flex: 1 1 220px; margin: 0; }
-.app-tools[data-ready="true"] .app-status { color: var(--olive); }
+.app-status::before { content: ""; display: inline-block; width: 7px; height: 7px; margin-right: 8px; border-radius: 50%; background: var(--deco); vertical-align: 1px; }
+.app-tools[data-ready="true"] .app-status { color: var(--ink-2); }
+.app-tools[data-ready="true"] .app-status::before { background: var(--fit); }
 .app-button {
+  height: 30px;
+  padding: 0 12px;
   font: inherit;
-  color: var(--rust-deep);
-  background: transparent;
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  padding: 4px 12px;
+  color: var(--ink-2);
+  background: var(--bg);
+  border: 1px solid var(--rule-strong);
+  border-radius: 999px;
   cursor: pointer;
 }
-.app-button:hover { border-color: var(--rust); }
+.app-button:hover { color: var(--ink); }
 .app-button:disabled { opacity: 0.6; cursor: wait; }
-.app-button:focus-visible, .app-help summary:focus-visible { outline: 2px solid var(--rust); outline-offset: 4px; }
 .app-tools [hidden] { display: none; }
-.app-help { margin-top: 8px; }
+.app-help { margin-top: 6px; }
 .app-help summary { cursor: pointer; }
 .app-help p { margin: 8px 0 0; }
 .app-pull {
@@ -34,14 +35,15 @@
   top: max(12px, env(safe-area-inset-top));
   left: 50%;
   transform: translateX(-50%);
-  z-index: 10;
-  padding: 8px 18px;
-  border: 1px solid var(--line);
-  border-radius: 20px;
-  background: var(--paper);
-  color: var(--rust-deep);
-  font: 0.8rem var(--sans);
+  z-index: 30;
+  padding: 7px 14px;
+  border: 1px solid var(--rule-strong);
+  border-radius: 999px;
+  background: var(--bg);
+  color: var(--ink-2);
+  font: 13px var(--sans);
   white-space: nowrap;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
   pointer-events: none;
 }
 .app-pull[hidden] { display: none; }
