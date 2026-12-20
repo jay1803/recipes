@@ -150,27 +150,37 @@ h1.title .accent { color: var(--ink-3); font-weight: 500; }
 
 /* ---------- 正文：左食材，右步骤 ---------- */
 .body-grid {
-  display: grid; grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
-  gap: 64px; padding: 48px 0; align-items: start;
+  display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr);
+  gap: 56px; padding: 48px 0; align-items: start;
 }
-aside.ingredients { position: sticky; top: calc(var(--header-h) + 24px); }
+/* 左栏是一张备料卡（--surface 底），右栏是做法，两栏一眼分开 */
+aside.ingredients {
+  position: sticky; top: calc(var(--header-h) + 24px);
+  background: var(--surface); border-radius: 10px; padding: 24px 24px 20px;
+  /* 食材多的菜谱比屏幕高：卡片内部滚动，提醒事项按钮不会一直藏在屏幕外 */
+  max-height: calc(100vh - var(--header-h) - 48px); overflow-y: auto; overscroll-behavior: contain;
+}
+.col-label { margin: 0 0 20px; font-size: 13px; font-weight: 600; line-height: 1.5; color: var(--ink-3); }
+aside.ingredients .col-label { color: var(--ink); }
+main.steps > .col-label { padding-bottom: 12px; margin-bottom: 28px; border-bottom: 1px solid var(--rule-strong); }
 
-.reminder-tools { margin-bottom: 28px; padding-bottom: 20px; border-bottom: 1px solid var(--rule); font-size: 13px; line-height: 1.6; color: var(--ink-3); }
+.reminder-tools { margin-top: 4px; padding-top: 16px; border-top: 1px solid var(--rule-strong); font-size: 13px; line-height: 1.6; color: var(--ink-3); }
 .reminder-add {
   display: inline-flex; align-items: center; height: 32px; padding: 0 14px; border-radius: 999px;
   background: var(--ink); color: var(--bg); font-size: 14px; font-weight: 600; text-decoration: none;
 }
 .reminder-add:hover { background: var(--ink-2); }
 .reminder-tools p { margin: 8px 0; }
+.reminder-tools details { margin-top: 10px; }
 .reminder-tools summary { cursor: pointer; }
 .reminder-tools a:not(.reminder-add) { color: var(--ink-2); }
 .reminder-copy { margin-top: 8px; padding: 4px 0; border: 0; background: none; color: var(--ink-2); font: inherit; text-decoration: underline; text-decoration-color: var(--deco); cursor: pointer; }
 .reminder-status:empty { display: none; }
 @media print { .reminder-tools { display: none; } }
 
-.ing-block { margin-bottom: 32px; }
+.ing-block { margin-bottom: 24px; }
 .ing-head {
-  font-size: 15px; font-weight: 600; color: var(--ink);
+  font-size: 14px; font-weight: 600; color: var(--ink);
   padding-bottom: 10px; margin-bottom: 4px; border-bottom: 1px solid var(--rule-strong);
   display: flex; align-items: baseline; gap: 8px;
 }
@@ -178,7 +188,7 @@ aside.ingredients { position: sticky; top: calc(var(--header-h) + 24px); }
 ul.ing-list { list-style: none; }
 ul.ing-list li {
   display: flex; justify-content: space-between; gap: 12px; align-items: baseline;
-  padding: 9px 0; font-size: 15px; line-height: 1.5; border-bottom: 1px solid var(--rule);
+  padding: 8px 0; font-size: 14px; line-height: 1.5; border-bottom: 1px solid var(--rule);
 }
 ul.ing-list li:last-child { border-bottom: none; }
 ul.ing-list .name { color: var(--text); }
@@ -291,7 +301,8 @@ section.bonus { padding: 8px 0 20px; }
 .bonus-tip h3 .num { font-size: 13px; color: var(--num); font-weight: 500; font-variant-numeric: tabular-nums; flex-shrink: 0; }
 
 @media (max-width: 760px) {
-  .body-grid { grid-template-columns: 1fr; gap: 16px; padding-top: 32px; }
+  .body-grid { grid-template-columns: 1fr; gap: 32px; padding-top: 32px; }
+  aside.ingredients { position: static; max-height: none; overflow: visible; padding: 20px 16px 16px; }
   aside.ingredients { position: static; }
   .macro-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .lens-verdict { margin-left: 0; }

@@ -15,6 +15,9 @@
     '<p>首次联网打开后，会自动保存全部菜谱。看到「已保存」后，即使没有网络，也能打开首页、筛选和阅读每道菜。下次联网打开时会自动检查更新。点击「刷新菜谱」，或在页面顶部下拉并松手，可更新当前页面；联网时会先检查并保存新版，离线时使用已保存的内容。</p>' +
     '<p>iPhone / iPad：在 Safari 的分享菜单中选择「添加到主屏幕」，如有「作为网页 App 打开」选项，请开启。Android / 电脑：使用浏览器菜单中的「安装应用」或「添加到主屏幕」。</p>' +
     '<p>菜谱的原始出处链接需要联网。清除浏览器网站数据会移除离线菜谱，届时需联网重新保存。</p></details>';
+  // 平时不显示：离线保存在后台自动完成。只有保存失败、离线还没保存好、刷新出错
+  // 或浏览器不支持时才出现，给出提示和重试按钮。
+  panel.hidden = true;
   var back = document.querySelector('.back');
   var hero = document.querySelector('.hero');
   (back || hero).insertAdjacentElement('afterend', panel);
@@ -40,6 +43,7 @@
 
   function render() {
     panel.dataset.ready = String(ready);
+    panel.hidden = !(refreshError || failed || (!ready && !navigator.onLine));
     refresh.disabled = refreshing || checking;
     refresh.textContent = refreshing ? '正在刷新…' : '刷新菜谱';
     retry.hidden = ready || !failed || !navigator.onLine;
@@ -226,6 +230,7 @@
 
   if (!('serviceWorker' in navigator) || !window.isSecureContext) {
     status.textContent = '离线保存需要支持此功能的浏览器，并通过 HTTPS 打开网站（本地预览可用 localhost）。';
+    panel.hidden = false;
     return;
   }
   navigator.serviceWorker.addEventListener('controllerchange', checkReady);

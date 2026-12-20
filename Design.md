@@ -37,8 +37,9 @@
 ## 四、结构与间距
 
 - 内容宽度跟博客一致：`--container` 1120px，左右 `--gutter`。正文栏 `max-width: 680px`。
-- 分隔一律 1px `--rule`；卡片用 `--surface` 底 + 10px 圆角（厨房备忘、变体说明、离线面板），或 1px `--rule` 描边 + 10px 圆角（双视角卡片）。不用阴影、不用双线、不用点线。
-- 详情页：左 `aside.ingredients`（sticky，距顶栏 24px）+ 右 `main.steps`，窄屏改单栏。
+- 分隔一律 1px `--rule`；卡片用 `--surface` 底 + 10px 圆角（食材栏、厨房备忘、变体说明、离线提示），或 1px `--rule` 描边 + 10px 圆角（双视角卡片）。不用阴影、不用双线、不用点线。
+- 详情页：左 `aside.ingredients` 是一张 `--surface` 备料卡（sticky，距顶栏 24px；比屏幕高时卡片内部滚动），顶上「食材」，清单 14px，末尾是提醒事项按钮；右 `main.steps` 顶上「做法」加一条线。两栏靠底色一眼分开。窄屏改单栏。
+- 离线面板平时不显示，离线保存在后台自动完成；只有保存失败、离线且还没保存好、刷新出错或浏览器不支持时才出现。
 - 首页：一行一道菜（emoji 方块 | 标题、说明、标签 | 时长），行之间 1px 分隔线；筛选标签是胶囊按钮，选中后反色（`--ink` 底）。
 - 按钮：主要动作用 `--ink` 实心胶囊（「加入 Apple 提醒事项」）；次要动作用 `--rule-strong` 描边胶囊。
 
@@ -47,7 +48,7 @@
 页面结构由 `src/pages/[category]/[slug].astro` 生成，class 名固定，样式都在 `public/styles.css`：
 
 - `header.hero`：`.eyebrow` → `h1.title`（含 `.accent`）→ `.subtitle` → `.meta-strip` → `.credit`
-- `.body-grid`：`aside.ingredients`（`.ing-block` > `.ing-head` + `ul.ing-list`）+ `main.steps`（`.phase` > `.phase-tag` + `h2` + `.note` + `ol.step-list`）
+- `.body-grid`：`aside.ingredients`（`h2.col-label` + `.ing-block` > `.ing-head` + `ul.ing-list`，`.reminder-tools` 由脚本加在末尾）+ `main.steps`（`h2.col-label` + `.phase` > `.phase-tag` + `h2` + `.note` + `ol.step-list`）
 - `section.tips`：`h2` + `.lead` + `.tip-grid` > `.tip`
 - `.lens-row`：`section.fitness` + `section.prep`，**每道菜必备双视角**
 - `footer.foot`：出处链接

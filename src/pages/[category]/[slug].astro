@@ -34,6 +34,7 @@ const hasVariants = r.phases.some((phase) => phase.steps.some((step) => typeof s
 
   <div class="body-grid">
     <aside class="ingredients">
+      <h2 class="col-label">食材</h2>
       {r.ingredients.map((block) => (
         <div class="ing-block">
           <div class="ing-head"><span class="ico">{block.icon}</span> <Fragment set:html={block.head} /></div>
@@ -48,6 +49,7 @@ const hasVariants = r.phases.some((phase) => phase.steps.some((step) => typeof s
     </aside>
 
     <main class="steps">
+      <h2 class="col-label">做法</h2>
       {r.legend && <p class="alt-legend" set:html={r.legend} />}
       {r.phases.map((phase) => (
         <div class="phase">

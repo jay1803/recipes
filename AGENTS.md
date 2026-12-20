@@ -100,7 +100,7 @@ tests/                                    ← node 测试，针对构建产物 d
 
 - `src/layouts/Base.astro` 给每页加上 manifest、图标、`pwa.css`、带 `defer` 的 `pwa.js`、`theme-color`；菜谱页另加 `reminders.js`。资源都用相对路径。
 - `dist/sw.js` 在构建结束时生成：预缓存 `dist/` 里的全部文件，版本号取内容哈希。逻辑在 `src/integrations/sw-template.js`；每版自动保存整个合集，全部成功后才切换，不依赖用户逐页访问。
-- 离线 / 安装 UI 的样式在 `public/pwa.css`，保留中文提示、打印隐藏和真实缓存完成状态。离线功能测试用 `npm run preview`（localhost）或 HTTPS。
+- 离线 / 安装 UI 的样式在 `public/pwa.css`，保留中文提示、打印隐藏和真实缓存完成状态。面板平时隐藏，只在保存失败、离线未保存、刷新出错或不支持时出现（`pwa.js` 的 `render()`）。离线功能测试用 `npm run preview`（localhost）或 HTTPS。
 
 ## 开发与验证
 
