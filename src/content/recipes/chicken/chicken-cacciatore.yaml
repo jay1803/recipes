@@ -1,0 +1,154 @@
+order: 39
+pageTitle: 意式猎人炖鸡 Chicken Cacciatore
+eyebrow: 意式经典 · 一锅炖 · 4–6 人
+title: 意式猎人炖鸡
+accent: Chicken Cacciatore
+subtitle: '"Cacciatore"是意大利语"猎人"。带骨鸡块在番茄红酒香草酱里炖煮，加蘑菇、彩椒和橄榄。质朴暖心的家常炖菜——牛肉炖菜要几小时的醇厚，鸡肉一小时内就能给你。'
+meta:
+- k: 准备
+  v: 15 分
+- k: 烹饪
+  v: 55 分
+- k: 用鸡
+  v: 带骨带皮
+- k: 风格
+  v: 质朴家常
+credit: 改编自 RecipeTin Eats（Nagi）· <a href="https://www.recipetineats.com/chicken-cacciatore-italian-chicken-stew/">Chicken Cacciatore</a>
+ingredients:
+- icon: 🍗
+  head: 鸡肉
+  items:
+  - name: 带骨鸡腿
+    qty: 4 块
+  - name: 琵琶腿
+    qty: 4 只
+  - name: 盐 · 黑胡椒
+    qty: 适量
+  - name: 橄榄油
+    qty: 1 汤匙
+- icon: 🍄
+  head: 猎人酱
+  items:
+  - name: 洋葱（切丝）
+    qty: 1 个
+  - name: 迷迭香 · 月桂叶
+    qty: 各适量
+  - name: 大蒜（切末）
+    qty: 3 瓣
+  - name: 凤尾鱼
+    opt: 提鲜，可选
+    qty: 3 条
+  - name: 蘑菇（切片）
+    qty: 250 g
+  - name: 红彩椒（切条）
+    qty: 2 个
+  - name: 番茄膏
+    qty: ⅓ 杯
+  - name: 红葡萄酒
+    qty: ¾ 杯
+  - name: 鸡高汤
+    opt: 低钠
+    qty: 2 杯
+  - name: 番茄碎罐头
+    qty: 400 g
+  - name: 卡拉马塔橄榄
+    qty: 16 颗
+  - name: 干牛至
+    qty: 1 茶匙
+- icon: 🥔
+  head: 佐餐
+  items:
+  - name: 薯泥 / 玉米糊（polenta）
+    qty: 适量
+  - name: 欧芹碎
+    qty: 可选
+phases:
+- tag: 第一步
+  title: 煎香鸡块
+  note: 煎香鸡皮是风味地基，也让酱汁吸到鸡油的香。
+  steps:
+  - 鸡块两面抹盐和胡椒。大锅热油大火，鸡腿<b>皮朝下煎约 6 分钟</b>至金黄，翻面煎 1 分钟，盛出。
+  - 琵琶腿尽量<b>煎到各面上色</b>（形状不规则，能煎多少算多少），一起盛出。
+- tag: 第二步
+  title: 炒料 &amp; 起酱
+  note: 凤尾鱼是"秘密武器"——化进酱里增鲜，完全吃不出鱼味。
+  steps:
+  - 倒掉多余油只留约 2 汤匙。中火下<b>洋葱、迷迭香、月桂叶、牛至</b>炒约 3 分钟至软。
+  - 锅中间清空，下<b>蒜末和凤尾鱼</b>，把凤尾鱼压碎炒香，再与洋葱拌匀。
+  - 转大火，下<b>蘑菇和彩椒</b>炒约 5 分钟至软，加番茄膏<b>炒 2 分钟</b>去酸。
+  - 倒红酒<b>收汁约 3/4</b>，再加高汤、番茄碎、盐、胡椒，煮开。
+- tag: 第三步
+  title: 炖煮 &amp; 收浓
+  note: 先盖盖再开盖，让鸡肉熟透、酱汁收浓。
+  steps:
+  - 鸡块<b>皮朝上</b>放回酱里，连盘中肉汁一起。煮开后盖盖中火<b>炖 20 分钟</b>。
+  - 开盖加<b>橄榄</b>，再<b>无盖炖 10 分钟</b>，橄榄融入、酱汁收浓。
+  - 配薯泥或玉米糊，撒欧芹即可。
+tips:
+  title: 厨房备忘
+  lead: 来自 Nagi 的提示
+  items:
+  - title: 带骨带皮最香
+    body: 炖 30 分钟需要耐炖的部位，<b>带骨鸡腿+琵琶腿</b>最佳：更多汁、更有味、还便宜。用去骨/鸡胸要后放、缩短时间。
+  - title: 凤尾鱼别怕
+    body: 它是公认的增鲜利器，用对了<b>完全不腥</b>。实在不接受可用 2 茶匙鱼露，或加 ½ 茶匙盐替代。
+  - title: 橄榄是灵魂
+    body: 用整颗去核<b>卡拉马塔橄榄</b>，盐分和风味都进了酱里，别省。比普通黑橄榄更有味。
+  - title: 彩椒还是茴香
+    body: 彩椒是经典的 cacciatore 风味，但 Nagi 的弟弟更爱<b>茴香</b>（更意式）。两个都好，看你喜欢。
+  - title: 红酒别买贵的
+    body: 用便宜的干红即可，炖完不会有酒味。不喝酒就用额外鸡高汤替代。
+  - title: 配什么
+    body: 配<b>薯泥或玉米糊</b>最经典，也可配米饭或脆面包蘸酱，再来一份绿叶沙拉。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 蛋白足 · 看部位
+  body:
+  - p: 每份（约 1/6）约 <b>37 g 蛋白、30 g 脂肪、15 g 碳水</b>，热量约 495 大卡。蛋白质足、蔬菜多（蘑菇、彩椒、番茄），但用带皮鸡腿+煎油让脂肪偏高。按原方是<b>偏丰盛的家常炖菜</b>。
+  - macros:
+    - v: '495'
+      k: 大卡
+    - v: 37 g
+      k: 蛋白
+    - v: 30 g
+      k: 脂肪
+    - v: 15 g
+      k: 碳水
+  - p: 想日常化：换<b>去皮鸡腿或鸡胸</b>（原菜谱有做法）能砍掉不少脂肪，配蔬菜而非薯泥。这道蔬菜含量本就高，是不错的高蛋白选择。注意钠（每份约 1000 mg，主要来自橄榄和凤尾鱼）。
+  - micro: 数据来自原菜谱营养表（每份按 6 份计，不含薯泥）。仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 非常适合 · 隔天更香
+  body:
+  - p: 炖菜的备餐属性一向好——和其他炖菜一样，cacciatore <b>隔天风味更融合</b>。一锅炖、酱汁浓郁，分批吃几天没问题。
+  - facts:
+    - k: 冷藏保存
+      v: 4 天
+    - k: 冷冻保存
+      v: 3 个月
+    - k: 风味随时间
+      v: 隔天更佳
+    - k: 回热
+      v: 小火 / 微波
+  - p: 很适合周末做一大锅分装。带骨鸡肉耐放不柴。回热小火慢热即可，酱汁太稠加点高汤或水。配的薯泥/玉米糊/米饭<b>分开做、现做</b>口感最好。
+  - micro: 保存时间来自原菜谱。
+foot: 原始食谱 · <a href="https://www.recipetineats.com/chicken-cacciatore-italian-chicken-stew/">RecipeTin Eats — Chicken Cacciatore</a>
+card:
+  emoji: 🍲
+  kicker: 鸡肉 · 意式 · 4–6 人
+  title: 意式猎人炖鸡 Chicken Cacciatore
+  desc: 带骨鸡块在番茄红酒香草酱里炖煮，加蘑菇彩椒和橄榄。一小时的暖心家常炖菜。
+  tags:
+  - 鸡肉
+  - 意式
+  - 炖煮
+  fit:
+    text: 健身 · 蛋白足，看部位
+  prep:
+    text: 备餐 · 非常适合，隔天更香
+  time: 55m
+  timeKind: 炖煮

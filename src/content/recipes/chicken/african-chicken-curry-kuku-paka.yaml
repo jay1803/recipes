@@ -1,0 +1,153 @@
+order: 38
+pageTitle: 非洲椰香咖喱鸡 Kuku Paka
+eyebrow: 非洲-印度 · 一锅炖 · 4–6 人
+title: 非洲椰香咖喱鸡
+accent: Kuku Paka
+subtitle: 号称"世界上最容易的正宗咖喱"。鸡肉在番茄椰浆香料汁里炖煮，味道像印度咖喱，却是非洲菜，而且全部材料超市就能买到。Kuku=斯瓦希里语"鸡"，Paka=旁遮普语"好吃"。
+meta:
+- k: 准备
+  v: 15 分
+- k: 烹饪
+  v: 45 分
+- k: 用鸡
+  v: 带骨带皮
+- k: 辣度
+  v: 可调
+credit: 改编自 RecipeTin Eats（Nagi / Goh）· <a href="https://www.recipetineats.com/african-chicken-curry-kuku-paka/">African Chicken Curry — Kuku Paka</a>
+ingredients:
+- icon: 🍗
+  head: 鸡肉
+  items:
+  - name: 带骨带皮鸡腿
+    qty: 4 块
+  - name: 琵琶腿
+    qty: 4 只
+  - name: 盐 · 黑胡椒
+    qty: 适量
+- icon: 🥥
+  head: 咖喱
+  items:
+  - name: 椰子油 / 植物油
+    qty: 2 汤匙
+  - name: 洋葱（切丁）
+    qty: 1 个
+  - name: 大蒜（末）
+    qty: 3 瓣
+  - name: 姜（末）
+    qty: 2 茶匙
+  - name: 香菜籽粉
+    qty: 1 汤匙
+  - name: 孜然粉
+    qty: ½ 汤匙
+  - name: 姜黄粉
+    qty: ½ 汤匙
+  - name: 辣椒粉 / 卡宴
+    opt: 可调
+    qty: 1 茶匙
+  - name: 椰奶
+    opt: 全脂
+    qty: 400 g
+  - name: 番茄碎罐头
+    qty: 400 g
+  - name: 盐
+    qty: 1¼ 茶匙
+  - name: 柠檬汁
+    qty: 2 汤匙
+  - name: 香菜叶
+    qty: ½ 杯
+- icon: 🍚
+  head: 佐餐
+  items:
+  - name: 印度香米 / 米饭
+    qty: 适量
+  - name: roti / 飞饼
+    qty: 蘸酱用
+phases:
+- tag: 第一步
+  title: 煎鸡 &amp; 炒香料
+  note: 不用鸡高汤——鲜味全靠带骨带皮鸡肉煎香后渗进酱里。
+  steps:
+  - 鸡块擦干、抹盐和胡椒。大锅热油大火，鸡腿<b>皮朝下煎 4–5 分钟</b>金黄，翻面 1 分钟，盛出（内部仍生）。琵琶腿尽量煎各面。
+  - 转中大火，下洋葱炒 1 分钟，加蒜姜炒 30 秒，再下<b>香菜籽粉、孜然、姜黄、辣椒粉炒 30 秒</b>激出香味。
+- tag: 第二步
+  title: 下酱 &amp; 回锅炖
+  note: 鸡肉在酱里炖熟，越炖酱越浓。
+  steps:
+  - 加<b>椰奶、番茄、盐</b>拌匀，把鸡肉连肉汁放回锅里，尽量浸进酱中（露出一点没关系，会蒸熟）。
+  - 煮开后转小火，<b>盖盖炖 10 分钟</b>，再<b>开盖炖 20 分钟</b>收浓，其间偶尔搅一下防粘底。
+- tag: 第三步
+  title: 收尾上桌
+  note: 柠檬汁提亮整锅咖喱。
+  steps:
+  - 上桌前拌入<b>柠檬汁和一半香菜</b>。
+  - 盛入碗中，撒上剩下的香菜，配米饭和 roti 蘸酱。
+tips:
+  title: 厨房备忘
+  lead: 来自 Nagi 的提示
+  items:
+  - title: 带骨带皮最香
+    body: 这道<b>不放鸡高汤</b>，鲜味全靠鸡肉。带骨带皮鸡腿/琵琶腿最佳。去骨/鸡胸也行但酱不如那么香。
+  - title: 椰奶看含量
+    body: 选<b>≥80% 椰子</b>的全脂椰奶（如 Ayam 89%）。低脂椰奶酱会偏稀，可加点淀粉水增稠。
+  - title: 辣度自己调
+    body: 不太辣，但担心的话<b>先少放辣椒粉</b>，最后再一点点加到合口。注意"纯辣椒粉"≠美式 chili powder。
+  - title: 用椰子油更香
+    body: 用<b>椰子油</b>煎能添椰香，普通油也行。
+  - title: 柠檬别省
+    body: 最后的柠檬汁<b>提亮</b>整锅味道，没有就用苹果醋。
+  - title: roti 绝配
+    body: 配<b>冷冻飞饼/roti</b>（超市有，从冷冻直接煎）蘸酱一流，米饭也少不了。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 蛋白高 · 脂肪偏高
+    level: rich
+  body:
+  - p: 蛋白质很足（每份约 <b>38 g</b>），但<b>椰奶+带皮鸡腿</b>让脂肪和热量偏高：每份约 <b>631 大卡、49 g 脂肪（含 25 g 饱和脂肪）、12 g 碳水</b>。低碳但属于<b>偏丰盛的咖喱</b>，更适合增肌期或偶尔吃。
+  - macros:
+    - v: '631'
+      k: 大卡
+    - v: 38 g
+      k: 蛋白
+    - v: 49 g
+      k: 脂肪
+    - v: 12 g
+      k: 碳水
+  - p: 想轻一点：换<b>去皮鸡腿或鸡胸</b>、用<b>低脂椰奶</b>（加点淀粉水增稠）能明显降脂。配米饭注意总量，多搭蔬菜。脂肪主要是椰奶的饱和脂肪，控制量即可。
+  - micro: 数据来自原菜谱营养表（每份按 6 份计，不含米饭/roti）。仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 很适合 · 咖喱越放越香
+  body:
+  - p: 咖喱类备餐很在行——隔天香料更融合更入味。一锅炖、带骨鸡肉耐放，很适合做一大锅分批吃。
+  - facts:
+    - k: 冷藏保存
+      v: 3–4 天
+    - k: 冷冻保存
+      v: 可冷冻
+    - k: 风味随时间
+      v: 越放越香
+    - k: 回热
+      v: 小火 / 微波
+  - p: 周末做一大锅、分装单份冷藏冷冻很合适。回热小火慢热，太稠加点水或椰奶。米饭和 roti <b>分开、现做</b>口感最佳。带骨鸡肉复热不易柴，是稳妥的口粮。
+  - micro: 保存时间来自原菜谱。
+foot: 原始食谱 · <a href="https://www.recipetineats.com/african-chicken-curry-kuku-paka/">RecipeTin Eats — Kuku Paka</a>
+card:
+  emoji: 🥥
+  kicker: 鸡肉 · 非洲 · 4–6 人
+  title: 非洲椰香咖喱鸡 Kuku Paka
+  desc: 号称最容易的正宗咖喱，鸡肉在番茄椰浆香料汁里炖煮，超市材料就能做。
+  tags:
+  - 鸡肉
+  - 非洲
+  - 咖喱
+  fit:
+    text: 健身 · 蛋白高，脂肪偏高
+    level: rich
+  prep:
+    text: 备餐 · 很适合，越放越香
+  time: 1h
+  timeKind: 咖喱

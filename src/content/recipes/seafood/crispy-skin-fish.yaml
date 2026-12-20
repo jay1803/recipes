@@ -1,0 +1,124 @@
+order: 33
+pageTitle: 脆皮煎鱼 Crispy Skin Fish
+eyebrow: 快手主菜 · 平底锅 · 2 人份
+title: 脆皮煎鱼
+accent: Crispy Skin Fish
+subtitle: 煎出脆皮是最美味也最快的煮鱼方式之一。要每次都做出玻璃般酥脆的鱼皮，只需三件事：皮要干、油要热、下锅轻压。这里用的是澳洲盲曹鱼（barramundi），但任何皮能煎脆的鱼都适用。
+meta:
+- k: 准备
+  v: 3 分
+- k: 烹饪
+  v: ~12 分
+- k: 中心温度
+  v: 55°C
+- k: 关键
+  v: 皮干油热
+credit: 改编自 RecipeTin Eats（Nagi）· <a href="https://www.recipetineats.com/how-to-cook-fish-with-crispy-skin/">Crispy Skin Fish</a>
+ingredients:
+- icon: 🐟
+  head: 材料
+  items:
+  - name: 带皮鱼柳
+    opt: 去骨，皮能煎脆的鱼
+    qty: 2 × 180 g
+  - name: 橄榄油
+    qty: 2 汤匙
+  - name: 盐
+    qty: ¾ 茶匙
+  - name: 黑胡椒
+    qty: ¼ 茶匙
+  - name: 酱汁 &amp; 配菜
+    qty: 自选
+phases:
+- tag: 第一步
+  title: 擦干 &amp; 划皮
+  note: 皮越干越脆——水分必须先蒸发，脆才开始。
+  steps:
+  - 用厨房纸把鱼皮<b>彻底擦干</b>。越干越脆。
+  - 厚鱼柳建议<b>在皮上划几道浅口</b>（约 4 cm 长、1 cm 间隔、3 mm 深，切透皮、稍进肉），防止鱼皮卷缩、受热更均匀。
+  - <b>下锅前才</b>两面撒盐和胡椒（提前撒会出水、影响脆皮）。
+- tag: 第二步
+  title: 热油 &amp; 轻压
+  note: 油热到冒烟丝再下鱼，轻压 10 秒让整张皮贴住锅面。
+  steps:
+  - 不粘锅放油中大火烧到<b>油面闪光、起烟丝</b>，鱼<b>皮朝下</b>放入。
+  - 用铲子<b>轻压鱼身 10 秒</b>，让整张皮接触锅面、定型防卷。
+  - 皮朝下<b>煎 2–3 分钟</b>至浅金、相当脆（厚鱼柳之后进烤箱继续）。
+- tag: 第三步
+  title: 入炉 / 翻面 &amp; 静置
+  note: 厚鱼柳进烤箱让肉均匀熟透，薄的直接翻面煎熟。
+  steps:
+  - <b>厚鱼柳</b>：连锅入烤箱<b>烤约 10 分钟</b>（不翻面，皮朝下），至中心 <span class="temp">55°C（131°F）</span>。<b>薄鱼柳</b>：直接翻面在锅里煎熟。
+  - 鱼<b>皮朝上放烤架静置 3 分钟</b>，让肉汁回吸，即可上桌。
+tips:
+  title: 厨房备忘
+  lead: 来自 Nagi 的提示
+  items:
+  - title: 皮要干、油要热
+    body: 这两点是脆皮的<b>核心</b>。湿皮、温油都煎不脆——水分得先蒸发掉。
+  - title: 不是所有鱼都能脆
+    body: 要用<b>皮能煎脆的鱼</b>（如盲曹鱼）。有些鱼皮怎么煎都不脆。
+  - title: 别用黄油
+    body: 黄油含约 15% 水，<b>煎不脆</b>。要用油；酥油/澄清黄油可以（无水分还增香）。
+  - title: 轻压防卷
+    body: 下锅后<b>轻压 10 秒</b>让皮贴锅定型，是防止鱼皮卷缩、受热不均的关键。
+  - title: 盐别提前撒
+    body: 盐会<b>吸出鱼皮水分</b>，所以一定<b>下锅前才撒</b>。盐也帮助皮变脆。
+  - title: 厚的进烤箱
+    body: 厚鱼柳用<b>炉转烤箱</b>法，肉熟得更均匀、皮更脆；薄的整片在锅里搞定。三文鱼请用专门的脆皮三文鱼做法。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 极其友好 · 干净瘦蛋白
+    level: lean
+  body:
+  - p: 非常干净：每份约 <b>36 g 蛋白、14 g 脂肪、仅 1 g 碳水</b>，热量仅约 266 大卡。白鱼是极瘦的优质蛋白，调味只有盐、胡椒和煎油，<b>减脂期的理想主菜</b>，几分钟搞定。
+  - macros:
+    - v: '266'
+      k: 大卡
+    - v: 36 g
+      k: 蛋白
+    - v: 14 g
+      k: 脂肪
+    - v: 1 g
+      k: 碳水
+  - p: 几乎不用改就很干净。脂肪主要来自煎油，想更低就<b>少放油</b>（但会影响脆度）。配蔬菜和一份复合碳水就是完美训练餐。钠约 1000 mg，盐量可自控。
+  - micro: 数据来自原菜谱营养表（每份）。仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 低 · 现煎现吃
+    level: low
+  body:
+  - p: 这道<b>完全是现做现吃</b>的菜——脆皮放一会儿就回潮，复热更不可能保住那层脆。它的价值在于<b>3 分钟准备、快煎即成</b>，不需要备餐。
+  - facts:
+    - k: 脆皮
+      v: 出锅即吃
+    - k: 复热
+      v: 不建议（皮回潮）
+    - k: 准备
+      v: 仅 3 分钟
+    - k: 最佳
+      v: 现煎现吃
+  - p: 没有什么可提前的——它本来就快。如果你想要"快速现做"而非"批量备餐"，这道是完美选择：买好鱼柳，回家擦干、3 分钟下锅。想做一周口粮，本合集里的炖菜、咖喱、手撕肉类更合适。
+  - micro: 基于烹饪方式的判断；脆皮类不适合提前做。
+foot: 原始食谱 · <a href="https://www.recipetineats.com/how-to-cook-fish-with-crispy-skin/">RecipeTin Eats — Crispy Skin Fish</a>
+card:
+  emoji: 🍳
+  kicker: 鱼 · 快手主菜 · 2 人
+  title: 脆皮煎鱼 Crispy Skin Fish
+  desc: 皮干、油热、下锅轻压，每次都做出玻璃般酥脆的鱼皮。最快最香的煮鱼法。
+  tags:
+  - 鱼/海鲜
+  - 快手
+  - 主菜
+  fit:
+    text: 健身 · 极友好，干净瘦蛋白
+    level: lean
+  prep:
+    text: 备餐 · 低，现煎现吃
+    level: low
+  time: 15m
+  timeKind: 快手

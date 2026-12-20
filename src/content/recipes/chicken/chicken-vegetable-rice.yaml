@@ -1,0 +1,141 @@
+order: 29
+pageTitle: 一锅鸡肉时蔬饭
+eyebrow: 一锅出 · 完整一餐 · 4–6 人
+title: 一锅
+accent: 鸡肉时蔬饭
+subtitle: 真正"一锅成一餐"的抓饭——塞满蔬菜，蛋白蔬菜均衡，碳水适量。撒上费塔奶酪的咸香、挤上柠檬提鲜，无意间还很健康，每份仅约 330 大卡。22 分钟搞定。
+meta:
+- k: 准备
+  v: 7 分
+- k: 烹饪
+  v: 15 分
+- k: 用鸡
+  v: 鸡胸
+- k: 特点
+  v: 完整一餐
+credit: 改编自 RecipeTin Eats（Nagi）· <a href="https://www.recipetineats.com/chicken-green-vegetable-pilaf-one-pot-dinner/">Chicken &amp; Vegetable Rice (One Pot)</a>
+ingredients:
+- icon: 🍗
+  head: 主料
+  items:
+  - name: 鸡胸
+    opt: 1 大块
+    qty: 300 g
+  - name: 橄榄油
+    qty: 2 汤匙
+  - name: 洋葱（丁）· 大蒜（末）
+    qty: 各适量
+- icon: 🥒
+  head: 蔬菜 &amp; 米
+  items:
+  - name: 西葫芦（切丁）
+    qty: 3 个
+  - name: 芦笋（切段）
+    qty: 3 把
+  - name: 冷冻青豆
+    qty: 2 杯
+  - name: 长粒米 / 印度香米
+    opt: 生米
+    qty: 1 杯
+  - name: 鸡高汤
+    qty: 1¾ 杯
+  - name: 盐 · 黑胡椒
+    qty: 适量
+- icon: 🧀
+  head: 收尾
+  items:
+  - name: 费塔奶酪（捏碎）
+    qty: 60 g
+  - name: 柠檬
+    qty: 1 个
+  - name: 欧芹 · 柠檬角
+    qty: 可选
+phases:
+- tag: 第一步
+  title: 炒料 &amp; 下米
+  note: 分批加蔬菜，让它们刚好熟而不过烂。
+  steps:
+  - 大锅（最好不粘）中大火热油，<b>蒜和洋葱炒约 2 分钟</b>至软微焦。
+  - 下<b>米</b>拌匀裹油，加鸡高汤煮开后转中小火。
+  - 鸡胸放米上（半浸），盖盖<b>煮 5 分钟</b>。
+- tag: 第二步
+  title: 分批加蔬菜
+  note: 不搅拌，只铺在表面，靠蒸汽焖熟保持脆嫩。
+  steps:
+  - 揭盖加<b>青豆和西葫芦</b>（铺面别搅），盖盖再<b>煮 5–8 分钟</b>至水快收干、米将熟。
+  - 取出鸡胸静置几分钟。表面铺<b>芦笋</b>，盖盖煮 1–2 分钟至米弹牙，离火焖 5 分钟。
+- tag: 第三步
+  title: 撕鸡 &amp; 拌匀上桌
+  note: 费塔和柠檬是点睛——咸香加清新。
+  steps:
+  - 鸡胸<b>撕丝</b>放回锅里，加盐胡椒调味，<b>挤上整个柠檬汁</b>。
+  - 轻轻拌松，盛盘，撒<b>费塔和欧芹</b>，配柠檬角。
+tips:
+  title: 厨房备忘
+  lead: 来自 Nagi 的提示
+  items:
+  - title: 真正的一锅一餐
+    body: 大多一锅菜碳水和肉为主、要另配沙拉。这道<b>塞满蔬菜</b>，蛋白蔬菜均衡，真正完整。
+  - title: 用对米
+    body: <b>长粒米/印度香米</b>不黏最好。糙米、茉莉香米、中粒米也行；短粒会偏黏；<b>别用</b>意式烩饭米。
+  - title: 分批加菜
+    body: 不同蔬菜<b>分时段加</b>，才能都刚好熟而不过烂。芦笋最后放。
+  - title: 费塔可换
+    body: 丹麦/希腊/普通费塔都行，<b>山羊奶酪</b>也很赞。
+  - title: 小鸡胸早点取
+    body: 用 2 块小鸡胸的话<b>早几分钟取出</b>，否则会过熟变柴。
+  - title: 可加菠菜
+    body: 想更多绿色可加<b>冷冻菠菜</b>（解冻挤干水）。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 极其友好 · 均衡轻盈
+    level: lean
+  body:
+  - p: '"无意间很健康"——每份（约 1/6）约 <b>24 g 蛋白、仅 8 g 脂肪、41 g 碳水、6 g 纤维</b>，热量约 328 大卡，钠也低（约 434 mg）。鸡胸瘦、蔬菜多、碳水适量，是<b>非常均衡轻盈的一餐</b>，减脂期友好。'
+  - macros:
+    - v: '328'
+      k: 大卡
+    - v: 24 g
+      k: 蛋白
+    - v: 8 g
+      k: 脂肪
+    - v: 41 g
+      k: 碳水
+  - p: 几乎不用改就很干净。想增加蛋白可<b>多放鸡胸</b>；想控碳水就减米、多加蔬菜。脂肪低、钠低、蔬菜量大，是合集里最"清爽"的主食餐之一。
+  - micro: 数据来自原菜谱营养表（每份按 6 份计）。仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 适合 · 一锅成餐盒
+  body:
+  - p: 一锅就是完整一餐，<b>很适合做成备餐盒</b>——蛋白、蔬菜、主食齐全。份量大（一锅做很多），分装即走。
+  - facts:
+    - k: 冷藏保存
+      v: 约 2–3 天
+    - k: 回热
+      v: 微波（米饭可能略变）
+    - k: 优势
+      v: 一盒搞定一餐
+    - k: 费塔/柠檬
+      v: 现加更好
+  - p: 适合<b>做好分成几天的工作日午餐</b>，微波即食，蔬菜本就熟、复热没问题。费塔和柠檬建议<b>吃前现加</b>口感最佳。米饭冷藏几天没问题，但和所有米饭一样现做最香。
+  - micro: 基于配料和保存惯例的判断，仅供参考。
+foot: 原始食谱 · <a href="https://www.recipetineats.com/chicken-green-vegetable-pilaf-one-pot-dinner/">RecipeTin Eats — Chicken &amp; Vegetable Rice (One Pot)</a>
+card:
+  emoji: 🍚
+  kicker: 鸡肉 · 一锅出 · 4–6 人
+  title: 一锅鸡肉时蔬饭
+  desc: 塞满蔬菜的抓饭，蛋白蔬菜均衡、碳水适量，撒费塔挤柠檬。22 分钟一锅成一餐。
+  tags:
+  - 鸡肉
+  - 一锅出
+  fit:
+    text: 健身 · 极友好，均衡轻盈
+    level: lean
+  prep:
+    text: 备餐 · 适合，一锅成餐盒
+  time: 22m
+  timeKind: 一锅出

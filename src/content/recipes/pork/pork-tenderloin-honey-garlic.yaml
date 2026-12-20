@@ -1,0 +1,133 @@
+order: 24
+pageTitle: 蜂蜜蒜香猪柳
+eyebrow: 快手主菜 · 煎+烤 · 5 人份
+title: 蜂蜜蒜香
+accent: 猪柳
+subtitle: 猪里脊抹上简单干料、煎到金黄，再裹着惊艳的蜂蜜蒜香酱入炉烤——外表黏亮、内里多汁。低投入高回报的快手猪柳，万一烤过一点，这酱也好吃到没人会怪你。
+meta:
+- k: 准备
+  v: 10 分
+- k: 烹饪
+  v: 25 分
+- k: 烤箱
+  v: 180°C
+- k: 中心温度
+  v: 68°C
+credit: 改编自 RecipeTin Eats（Nagi）· <a href="https://www.recipetineats.com/pork-tenderloin-with-honey-garlic-sauce/">Pork Tenderloin with Honey Garlic Sauce</a>
+ingredients:
+- icon: 🐖
+  head: 主料
+  items:
+  - name: 猪里脊（猪柳）<span class="opt">去银皮</span>
+    qty: 2 条 / 1 kg
+  - name: 橄榄油 / 黄油
+    qty: 1½ 汤匙
+  - name: 大蒜（切末）
+    qty: 3 瓣
+- icon: 🧂
+  head: 干料
+  items:
+  - name: 蒜粉 · 红椒粉
+    qty: 各 ½ 茶匙
+  - name: 盐 · 黑胡椒
+    qty: 各 ½ 茶匙
+- icon: 🍯
+  head: 蜂蜜蒜香酱
+  items:
+  - name: 苹果醋
+    qty: 3 汤匙
+  - name: 生抽 / 普通酱油
+    qty: 1½ 汤匙
+  - name: 蜂蜜
+    opt: 或枫糖浆
+    qty: ½ 杯
+phases:
+- tag: 第一步
+  title: 调味 &amp; 煎封
+  note: 先煎出焦香外壳——色泽=风味。
+  steps:
+  - 烤箱预热 <span class="temp">180°C（350°F）</span>。酱料拌匀；干料拌匀撒在猪柳上。
+  - 可入炉的大煎锅大火热油，猪柳<b>各面煎金黄</b>。快煎好时推到一边，下蒜末炒香。
+- tag: 第二步
+  title: 下酱入炉
+  note: 猪里脊瘦、易过熟——中心 68°C 即可，靠酱补足风味。
+  steps:
+  - 倒入酱汁，猪柳翻一次面后<b>立刻连锅入炉</b>。
+  - <b>烤 15–18 分钟</b>至中心 <span class="temp">68°C（155°F）</span>。
+  - 猪柳取出盖锡纸<b>静置 5 分钟</b>。
+- tag: 第三步
+  title: 收酱 &amp; 上桌
+  note: 把锅里的酱收成糖浆，裹回猪柳。
+  steps:
+  - 煎锅上炉中大火<b>收汁 3 分钟</b>成稀糖浆状。
+  - 离火，猪柳放回<b>翻面裹酱</b>，厚切上桌，配薯泥/花椰菜泥蘸酱。
+tips:
+  title: 厨房备忘
+  lead: 来自 Nagi 的提示
+  items:
+  - title: 去银皮
+    body: 猪柳上若有透明的"银皮"<b>最好切掉</b>再煮（不切影响也不大）。多余肥可选择性修掉。
+  - title: 煎+烤最佳
+    body: 炉上煎出壳、烤箱烤熟，<b>均匀又上色</b>。全程煎容易外圈过熟，全烤则缺焦香。
+  - title: 万能蜂蜜蒜香酱
+    body: 这酱配三文鱼、鸡胸、鸡翅都赞，是<b>百搭口袋酱</b>。几样东西收一下就香气四溢。
+  - title: 别烤过头
+    body: 瘦猪柳<b>中心 68°C</b>就好，过了会干。但有这酱，稍微过一点也吃不太出来。
+  - title: 配什么
+    body: 配薯泥、花椰菜泥或面包蘸酱；再来份蔬菜或沙拉就齐了。
+  - title: 剩肉妙用
+    body: 隔天切片夹米纸卷超好吃。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 瘦肉很好 · 酱含糖
+    level: lean
+  body:
+  - p: 猪里脊和鸡胸一样是<b>极瘦的高蛋白部位</b>：每份约 <b>38 g 蛋白、仅 9 g 脂肪</b>，热量约 360 大卡。唯一的"负担"是蜂蜜酱带来的 <b>28 g 糖</b>。肉本身非常适合健身，<b>酱是甜味来源</b>。
+  - macros:
+    - v: '360'
+      k: 大卡
+    - v: 38 g
+      k: 蛋白
+    - v: 9 g
+      k: 脂肪
+    - v: 29 g
+      k: 碳水
+  - p: 想减糖：<b>蜂蜜减半或单独蘸</b>，单吃猪柳就是超瘦高蛋白。训练后想补点快碳水时，这份甜酱反而是加分项。配蔬菜均衡即可。
+  - micro: 数据来自原菜谱营养表（每份含酱）。仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 尚可 · 瘦肉易干
+  body:
+  - p: 猪里脊瘦、复热容易偏干，不是最理想的备餐肉。但快（35 分钟）、剩肉用得上。读者提到<b>隔天切片做米纸卷</b>很赞。
+  - facts:
+    - k: 冷藏保存
+      v: 3–4 天
+    - k: 复热
+      v: 温和、易偏干
+    - k: 最佳
+      v: 现做现吃
+    - k: 剩肉
+      v: 冷切做卷/三明治
+  - p: 聪明用法：与其复热，不如<b>剩肉冷切</b>夹卷、做三明治或拌沙拉，避免回热变干。酱可单独冷藏、用时回热。想做一周口粮，本合集的炖菜、手撕肉类更合适。
+  - micro: 基于配料和读者反馈的判断，仅供参考。
+foot: 原始食谱 · <a href="https://www.recipetineats.com/pork-tenderloin-with-honey-garlic-sauce/">RecipeTin Eats — Pork Tenderloin with Honey Garlic Sauce</a>
+card:
+  emoji: 🍯
+  kicker: 猪肉 · 快手主菜 · 5 人
+  title: 蜂蜜蒜香猪柳
+  desc: 猪里脊煎香后裹蜂蜜蒜香酱入炉，外黏亮内多汁。低投入高回报的快手猪柳。
+  tags:
+  - 猪肉
+  - 快手
+  - 主菜
+  fit:
+    text: 健身 · 瘦肉好，酱含糖
+    level: lean
+  prep:
+    text: 备餐 · 尚可，瘦肉易干
+  time: 35m
+  timeKind: 煎+烤

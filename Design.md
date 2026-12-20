@@ -8,10 +8,10 @@
 
 ## 一、家族共用的部分（不要单独改）
 
-- **顶栏**：`maxOS` 字标 + 家族导航（首页 / 产品 / 读书 / 文章 / MaxAI / 阅读 / 菜谱 / 关于）+ 外观按钮。由 `scripts/site_chrome.py` 生成到每页的 `<!-- site-chrome -->` 块，尺寸与博客、阅读站一致。导航列表改动要几站同步。
-- **外观**：`theme.js` 读写 `.maxoxo.me` 上的 `maxos-theme` Cookie（light | dark | system），按钮三态顺序与博客相同：跟随系统 → 浅色 → 深色。
+- **顶栏**：`maxOS` 字标 + 家族导航（首页 / 产品 / 读书 / 文章 / MaxAI / 阅读 / 菜谱 / 关于）+ 外观按钮。在 `src/components/Topbar.astro`，尺寸与博客、阅读站一致。导航列表改动要几站同步。
+- **外观**：`public/theme.js` 读写 `.maxoxo.me` 上的 `maxos-theme` Cookie（light | dark | system），按钮三态顺序与博客相同：跟随系统 → 浅色 → 深色。
 - **中性色 token**：`--bg`、`--surface`、`--ink`、`--text`、`--ink-2`、`--ink-3`、`--rule`、`--rule-strong`、`--deco`、`--num`、`--mark`，名字和浅 / 深两套值与博客一致。不要硬编码颜色。
-- **字体**：拉丁字母用自托管的 Geist（`fonts/`，`font-display: optional`），中文用系统字体（苹方 → Noto Sans SC → 雅黑）。不加载外部字体或 CDN。
+- **字体**：拉丁字母用自托管的 Geist（`public/fonts/`，`font-display: optional`），中文用系统字体（苹方 → Noto Sans SC → 雅黑）。不加载外部字体或 CDN。
 
 ## 二、菜谱自己的语义色
 
@@ -44,7 +44,7 @@
 
 ## 五、组件速查
 
-class 名沿用原有结构（见 AGENTS.md「页面结构」），样式都在 `styles.css`：
+页面结构由 `src/pages/[category]/[slug].astro` 生成，class 名固定，样式都在 `public/styles.css`：
 
 - `header.hero`：`.eyebrow` → `h1.title`（含 `.accent`）→ `.subtitle` → `.meta-strip` → `.credit`
 - `.body-grid`：`aside.ingredients`（`.ing-block` > `.ing-head` + `ul.ing-list`）+ `main.steps`（`.phase` > `.phase-tag` + `h2` + `.note` + `ol.step-list`）
@@ -62,8 +62,7 @@ class 名沿用原有结构（见 AGENTS.md「页面结构」），样式都在 
 
 - ❌ 引入外部字体 / CDN / JS 库 / 图标库。
 - ❌ 硬编码颜色；或把语义色用作大面积底色、正文颜色。
-- ❌ 手改 `<!-- site-chrome -->` / `<!-- site-head -->` 块，改 `scripts/site_chrome.py` 再运行。
-- ❌ 在菜谱页内嵌 `<style>`（个别页专用样式写进 `styles.css` 并注释用途，如 `.alt*` / `.bonus*` 仅勃艮第炖牛肉用）。
+- ❌ 在组件里写 `<style>`（个别页专用样式写进 `public/styles.css` 并注释用途，如 `.alt*` / `.bonus*` 仅勃艮第炖牛肉用）。
 - ❌ 省掉底部双视角模块或页脚出处。
 
 ## 八、自查清单
@@ -71,5 +70,5 @@ class 名沿用原有结构（见 AGENTS.md「页面结构」），样式都在 
 - [ ] 浅色、深色都看过一遍，没有看不清的文字
 - [ ] 只用了 `:root` 里的变量
 - [ ] 语义色只在小圆点 / 徽章上
-- [ ] 顶栏是 `site_chrome.py` 生成的，与博客顶栏对齐
+- [ ] 顶栏与博客顶栏对齐（`Topbar.astro`）
 - [ ] 桌面 1280px 和手机 390px 都检查过

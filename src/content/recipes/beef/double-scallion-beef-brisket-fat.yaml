@@ -1,0 +1,174 @@
+order: 8
+pageTitle: 双葱炒牛胸油
+eyebrow: 中式网红菜 · 镬气快炒 · 份量适量
+title: 双葱
+accent: 炒牛胸油
+subtitle: 牛胸油（靠近牛心脏的一层脂肪膜）切薄片，加头葱、淀粉和清水抓拌；嫩牛肉按通用处理法另外腌制。两者分别下锅处理后，与洋葱彩椒配菜合炒，淋上一杯糖、蚝油、头抽、生粉调成的芡汁收尾，口感爽脆带奶香。
+meta:
+- k: 主料
+  v: 牛胸油 · 嫩牛肉
+- k: 配菜
+  v: 洋葱 · 彩椒 · 葱段
+- k: 份量
+  v: 适量
+- k: 时长
+  v: 未核实
+credit: 整理自 馬蹄廚房 / Martin's Cuisine · <a href="https://youtu.be/HlSWuAQkNqk">《10道经典牛肉食谱，肉质嫩滑鲜香下饭！beef recipes》</a>。据视频介绍为网红菜，餐厅一个月能卖三千份。依据视频音频转录整理；视频未给出精确克数和比例，食材统一写「适量」，不作推测。
+ingredients:
+- icon: 🥩
+  head: 主料
+  items:
+  - name: 牛胸油
+    opt: 靠近牛心脏的一层脂肪膜，切薄片
+    qty: 适量
+  - name: 牛肉
+    opt: 选吊龙、雪花、肥胼或花仔等嫩牛肉部位，逆纹切薄片（约 2 mm 以内）
+    qty: 适量
+- icon: 🧂
+  head: 牛胸油腌料
+  items:
+  - name: 头葱
+    opt: 切段
+    qty: 适量
+  - name: 淀粉
+    qty: 适量
+  - name: 清水
+    qty: 适量
+- icon: 🧂
+  head: 牛肉腌料 · 通用嫩牛肉处理法
+  items:
+  - name: 糖
+    qty: 适量
+  - name: 蚝油
+    qty: 适量
+  - name: 生抽
+    qty: 适量
+  - name: 胡椒粉
+    qty: 适量
+  - name: 清水
+    qty: 适量
+  - name: 生粉
+    qty: 适量
+  - name: 花生油
+    opt: 最后封面，防止水分蒸发
+    qty: 适量
+- icon: 🥬
+  head: 配菜
+  items:
+  - name: 葱段
+    qty: 适量
+  - name: 洋葱
+    qty: 适量
+  - name: 彩椒
+    qty: 适量
+  - name: 姜
+    qty: 适量
+  - name: 蒜
+    qty: 适量
+  - name: 盐
+    qty: 适量
+- icon: 🥫
+  head: 芡汁
+  items:
+  - name: 糖
+    qty: 适量
+  - name: 蚝油
+    qty: 适量
+  - name: 头抽
+    qty: 适量
+  - name: 生粉
+    qty: 适量
+  - name: 清水
+    qty: 适量
+phases:
+- tag: 第一步
+  title: 处理牛胸油，腌牛肉
+  note: 牛胸油和牛肉分别处理，是这道菜的关键区别。
+  steps:
+  - 牛胸油<b>切成薄片</b>，加入<b>头葱、淀粉和清水一起抓拌均匀</b>。
+  - prep: beef-general
+    params:
+      part: 吊龙、雪花、肥胼或花仔
+      extra_prep: ''
+      rest: 按需腌制，视频未给出具体时间
+      after: 后续下锅煎至五六成熟盛出，与配菜和芡汁合炒回锅。
+  - 配菜用的<b>葱段、洋葱、彩椒</b>切好，姜蒜切好备用。
+- tag: 第二步
+  title: 牛胸油快炒变形，牛肉煎至五六成熟
+  note: 牛胸油先下锅快速翻炒至变形，牛肉两面煎到变色即可盛出。
+  steps:
+  - 先把牛胸油<b>下锅快速翻炒到变形</b>，盛出待用。
+  - prep: batch-beef
+    params:
+      heat: 热锅放油
+      oil: 接着把牛肉下锅
+      method: 两面煎到变色
+      done: ''
+      after: 盛出，把锅抹干净准备炒配菜。
+- tag: 第三步
+  title: 炒配菜，合炒淋芡汁
+  note: 芡汁边翻炒边淋，让菜品表面裹一层粘液，入口更嫩滑。
+  steps:
+  - 把锅抹干净放油，<b>姜蒜爆香</b>，配菜下锅，加少许盐调味，<b>大火快炒</b>。
+  - 把牛肉和牛胸油<b>回锅</b>，和配菜一起翻炒。
+  - 准备好的<b>芡汁（糖、蚝油、头抽、生粉、清水调成）</b>，一边翻炒一边淋上去，让菜品表面<b>裹一层粘液</b>，入口更嫩滑，炒匀即可出锅。
+tips:
+  title: 厨房备忘
+  lead: 来自视频的实用提示
+  items:
+  - title: 牛胸油口感爽脆带奶香
+    body: 外表看似油腻，实际<b>口感爽脆</b>，带淡淡奶香，是这道菜的特色所在。
+  - title: 牛胸油与牛肉分别腌制
+    body: 牛胸油用<b>头葱、淀粉、清水</b>抓拌；牛肉用通用嫩牛肉处理法单独腌制，两者不要混用腌料。
+  - title: 芡汁边炒边淋
+    body: 芡汁要<b>一边翻炒一边淋上去</b>，才能均匀裹住食材表面，形成嫩滑口感。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 偏丰盛 · 牛胸油脂肪含量高
+    level: rich
+  body:
+  - p: 牛胸油是脂肪膜，<b>脂肪含量明显偏高</b>；搭配的瘦嫩牛肉提供蛋白，整道菜更适合<b>偶尔当作风味菜</b>，而非日常高频主菜。
+  - p: 芡汁含糖、蚝油和头抽，<b>钠和糖分有一定量</b>，吃的时候不需要再额外加调味。
+  - micro: 视频未提供营养数据，以上为基于食材和做法的定性判断，仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 有限 · 现炒更好
+    level: low
+  body:
+  - p: 牛胸油炒后的爽脆口感、芡汁裹住的嫩滑感<b>现炒现吃最佳</b>，复热后口感和芡汁状态都会打折扣。
+  - facts:
+    - k: 最佳赏味
+      v: 炒好即吃
+    - k: 剩菜安排
+      v: 及时冷藏，尽快吃完
+    - k: 复热口感
+      v: 脆感和芡汁光泽都会下降
+    - k: 建议
+      v: 按当餐份量准备，不建议大量备餐
+  - p: 剩菜装浅盒，<b>2 小时内冷藏</b>；环境超过 <span class="temp">32°C / 90°F</span> 时，缩短至 1 小时内。冰箱保持 <span class="temp">4°C / 40°F</span> 以下，微波复热中心达到 <span class="temp">74°C / 165°F</span>。
+  - micro: 口感判断为本页编辑建议；冷藏与微波复热参考 <a href="https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety">FoodSafety.gov 食品安全指引</a>，不属于原视频内容。
+foot: |-
+  做法来源 · 馬蹄廚房 / Martin's Cuisine · <a href="https://youtu.be/HlSWuAQkNqk">《10道经典牛肉食谱，肉质嫩滑鲜香下饭！beef recipes》</a><br/>
+      依据视频音频转录（AssemblyAI）整理；视频未给出精确克数和比例，食材统一写「适量」，不作推测。
+card:
+  emoji: 🔥
+  kicker: 牛肉 · 中式网红菜 · 份量适量
+  title: 双葱炒牛胸油
+  desc: 牛胸油切薄片单独腌，嫩牛肉另炒，配洋葱彩椒合炒，一杯芡汁边炒边淋，爽脆带奶香，入口嫩滑。
+  tags:
+  - 牛肉
+  - 中式
+  - 快手
+  - 主菜
+  fit:
+    text: 健身 · 偏丰盛，牛胸油脂肪含量高
+    level: mid
+  prep:
+    text: 备餐 · 有限，现炒更好
+    level: low
+  time: 时长未核实
+  timeKind: 做法记录

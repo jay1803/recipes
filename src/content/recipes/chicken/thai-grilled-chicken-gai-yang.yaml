@@ -1,0 +1,137 @@
+order: 22
+pageTitle: 泰式烤鸡 Gai Yang
+eyebrow: 泰式 · 腌烤 · 5 人份
+title: 泰式烤鸡
+accent: Gai Yang
+subtitle: 在家做泰国街头名菜 Gai Yang 的简易版。香茅蒜香腌料做出街边摊般的美味——不用石臼捣酱、不用点炭、不用对付整鸡。用去骨鸡腿、料理棒、平底锅或 BBQ 就能搞定。配椰浆饭，绝。
+meta:
+- k: 准备
+  v: 8 分
+- k: 烹饪
+  v: 12 分
+- k: 腌制
+  v: 隔夜最佳
+- k: 用鸡
+  v: 去骨鸡腿
+credit: 改编自 RecipeTin Eats（Nagi）· <a href="https://www.recipetineats.com/thai-grilled-chicken-gai-yang/">Thai Chicken (Gai Yang)</a>
+ingredients:
+- icon: 🍗
+  head: 鸡肉
+  items:
+  - name: 去骨去皮鸡腿
+    qty: 1 kg
+- icon: 🌿
+  head: 腌料
+  items:
+  - name: 香茅
+    opt: 只用白色部分，切片
+    qty: 1 大根
+  - name: 大蒜
+    qty: 数瓣
+  - name: 鱼露
+    qty: 2½ 汤匙
+  - name: 生抽
+    opt: 或普通酱油
+    qty: 1 汤匙
+  - name: 老抽
+    opt: 上色，别多放
+    qty: 2 茶匙
+  - name: 红糖 / 棕榈糖
+    qty: 3 汤匙
+  - name: 中性油
+    qty: 2 汤匙
+- icon: 🥢
+  head: 蘸酱 &amp; 佐餐
+  items:
+  - name: Nam Jim Jaew
+    opt: 传统蘸酱
+    qty: 推荐
+  - name: 椰浆饭 · 青柠 · 香菜
+    qty: 适量
+phases:
+- tag: 第一步
+  title: 打腌料 &amp; 腌制
+  note: 炉灶/BBQ 没有炭火的烟熏味，所以把腌料风味调足来补。
+  steps:
+  - 除油外的腌料材料用<b>料理棒打到香茅、大蒜完全成泥</b>（香茅硬，咬到大块不好吃）。没料理棒就把香茅蒜磨细。
+  - 倒入碗中加油拌匀，放鸡肉裹满，<b>冷藏腌隔夜</b>（最少 3 小时；没时间就切条裹酱直接当炒菜做）。
+- tag: 第二步
+  title: 煎/烤鸡
+  note: BBQ 能带点街头摊的烟熏味，一次烤一批，夏天聚会绝配。
+  steps:
+  - 炉灶或 BBQ <b>煎/烤到边缘焦糖化、熟透</b>（去骨鸡腿约 12 分钟）。
+  - 出锅<b>静置 3 分钟</b>。
+- tag: 第三步
+  title: 配饭上桌
+  note: 配传统蘸酱 Nam Jim Jaew 最地道。
+  steps:
+  - 配一堆热<b>椰浆饭</b>、青柠角，撒香菜和辣椒，蘸 Nam Jim Jaew。
+tips:
+  title: 厨房备忘
+  lead: 来自 Nagi 的提示
+  items:
+  - title: 鸡腿最香
+    body: 去骨鸡腿<b>最嫩、最吸味、边缘焦糖化最美</b>。鸡胸/鸡柳也行，横切两半或拍平以免薄端过熟。
+  - title: 香茅是灵魂
+    body: 香茅的<b>清柠檬土香</b>是 Gai Yang 的标志，让它不只是普通的酱油糖腌料。只用白色部分（约 15 cm）。
+  - title: 两种酱油
+    body: 生抽给咸、老抽<b>只用 2 茶匙上色</b>。可用生抽替代老抽，但<b>别反过来</b>——老抽太冲会盖味。
+  - title: 没料理棒
+    body: 把<b>香茅和蒜磨细</b>再拌进酱里即可。香茅管装泥也行（约 1 汤匙，味淡些）。
+  - title: 没时间腌
+    body: 把鸡<b>切条裹酱直接炒</b>，加点蔬菜就是一道炒菜。
+  - title: 万能腌料
+    body: 这腌料腌<b>大虾</b>烤串也超赞，读者实测。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 很友好 · 高蛋白低碳
+    level: lean
+  body:
+  - p: 对健身很友好：每份约 <b>39 g 蛋白、11 g 脂肪、仅 4 g 碳水</b>，热量约 280 大卡，钠也不高（约 596 mg）。鸡腿的脂肪带来多汁和焦边，调味主要是腌料，<b>高蛋白、低碳</b>，适合日常。
+  - macros:
+    - v: '280'
+      k: 大卡
+    - v: 39 g
+      k: 蛋白
+    - v: 11 g
+      k: 脂肪
+    - v: 4 g
+      k: 碳水
+  - p: 鸡肉本身很干净。碳水主要来自配的椰浆饭——想控碳就配普通米饭或多配蔬菜。想更精瘦换鸡胸。腌料的糖大多留在锅里没全吸收。整体是清爽的高蛋白主菜。
+  - micro: 数据来自原菜谱营养表（每份，仅鸡肉不含饭/酱）。仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 很适合 · 可冷冻腌制
+  body:
+  - p: 很适合备餐——鸡腿耐放不柴，读者常<b>翻倍做当便当</b>、剩的冷吃拌沙拉也好。腌料和生鸡可装袋冷冻，解冻即腌。
+  - facts:
+    - k: 煮好冷藏
+      v: 3–4 天
+    - k: 腌料+生鸡冷冻
+      v: 解冻即腌
+    - k: 复热
+      v: 尚可（鸡腿耐放）
+    - k: 用法
+      v: 配饭 / 沙拉 / 饭碗
+  - p: 读者爱用法："Thai bowls"——米饭+烤鸡+牛油果+青柠+胡萝卜丝+葱+花生+香菜+花生酱。<b>生鸡分袋腌料冷冻</b>，前一晚解冻、当天煎。煮熟的冷藏几天没问题，冷吃也好。适合周中快速出餐。
+  - micro: 基于配料与读者反馈的判断，仅供参考。
+foot: 原始食谱 · <a href="https://www.recipetineats.com/thai-grilled-chicken-gai-yang/">RecipeTin Eats — Thai Chicken (Gai Yang)</a>
+card:
+  emoji: 🍢
+  kicker: 鸡肉 · 泰式 · 5 人
+  title: 泰式烤鸡 Gai Yang
+  desc: 香茅蒜香腌料做出街头摊般的泰式烤鸡，配椰浆饭和 Nam Jim Jaew 蘸酱。
+  tags:
+  - 鸡肉
+  - 泰式
+  fit:
+    text: 健身 · 很友好，高蛋白低碳
+    level: lean
+  prep:
+    text: 备餐 · 很适合，可冷冻腌制
+  time: 12m
+  timeKind: 腌烤

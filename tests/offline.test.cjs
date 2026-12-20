@@ -3,9 +3,9 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
-const { execFileSync } = require('node:child_process');
 
-const root = path.resolve(__dirname, '..');
+// Built site: run `npm run build` first (npm test does).
+const root = path.resolve(__dirname, '../dist');
 const source = fs.readFileSync(path.join(root, 'sw.js'), 'utf8');
 const recipeLinks = [...fs.readFileSync(path.join(root, 'index.html'), 'utf8')
   .matchAll(/class="recipe-card" href="([^"]+)"/g)].map((match) => match[1]);
@@ -66,8 +66,9 @@ function worker(code = source, caches = storage()) {
   };
 }
 
-test('offline inventory/version is current and every reading page includes app metadata', () => {
-  execFileSync('python3', ['scripts/update-offline.py', '--check'], { cwd: root });
+test('offline inventory/version is current and every reading page includes app metadata', async () => {
+  const { serviceWorker } = await import('../src/integrations/offline.mjs');
+  assert.equal((await serviceWorker(root)).source, source, 'dist/sw.js is stale: rebuild');
   const manifest = JSON.parse(fs.readFileSync(path.join(root, 'manifest.webmanifest')));
   assert.equal(manifest.display, 'standalone');
   manifest.icons.forEach((icon) => assert.ok(fs.existsSync(path.join(root, icon.src))));

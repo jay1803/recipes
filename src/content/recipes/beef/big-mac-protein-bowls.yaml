@@ -1,0 +1,181 @@
+order: 25
+pageTitle: 巨无霸风味高蛋白便当碗
+eyebrow: 美式快手 · 备餐神器 · 5 人份
+title: 巨无霸风味
+accent: 高蛋白便当碗
+subtitle: 瘦牛肉糜煎出焦香，配一份用希腊酸奶减脂的巨无霸风味酱，铺上米饭生菜番茄腌黄瓜——快餐的味道，宏量却干净得多，一次做五份管一周。
+meta:
+- k: 准备
+  v: 10 分
+- k: 烹饪
+  v: 25 分
+- k: 总计
+  v: 35 分
+- k: 产量
+  v: 5 份便当碗
+credit: 改编自 Chef Jack Ovens · <a href="https://chefjackovens.com/big-mac-protein-bowls/">Big Mac Protein Bowls</a>
+ingredients:
+- icon: 🥩
+  head: 牛肉调味
+  items:
+  - name: 瘦牛肉糜
+    opt: 脂肪 5%
+    qty: 1 kg
+  - name: 洋葱粉
+    qty: 4 g（约 1 茶匙）
+  - name: 蒜粉
+    qty: 4 g（约 1 茶匙）
+  - name: 烟熏红椒粉
+    qty: 4 g（约 1 茶匙）
+  - name: 盐 · 黑胡椒
+    qty: 适量
+- icon: 🥫
+  head: 巨无霸风味酱（低卡版）
+  items:
+  - name: 低脂蛋黄酱
+    qty: 150 g
+  - name: 高蛋白希腊酸奶
+    qty: 150 g
+  - name: 番茄酱
+    qty: 30 g（约 1½ 汤匙）
+  - name: 黄芥末酱
+    opt: 美式
+    qty: 20 g（约 1 汤匙）
+  - name: 腌黄瓜
+    opt: 切碎
+    qty: 2 片
+  - name: 腌黄瓜汁或白醋
+    qty: 15 ml（约 3 茶匙）
+  - name: 烟熏红椒粉
+    qty: 4 g（约 1 茶匙）
+  - name: 盐 · 黑胡椒
+    qty: 适量
+- icon: 🍚
+  head: 糙米饭
+  items:
+  - name: 糙米
+    qty: 300 g
+  - name: 冷水
+    qty: 600 ml
+  - name: 盐
+    qty: 一小撮
+- icon: 🥬
+  head: 新鲜配菜
+  items:
+  - name: 罗马生菜
+    opt: 切细丝
+    qty: 300 g
+  - name: 圣女果
+    opt: 对半切
+    qty: 200 g
+  - name: 腌黄瓜
+    opt: 切碎
+    qty: 2–3 片
+  - name: 白 / 红洋葱
+    opt: 切碎
+    qty: 半个
+phases:
+- tag: 第一步
+  title: 煮糙米饭
+  note: 糙米比白米耐煮，冲洗去掉多余淀粉，饭粒才不会黏成一坨。
+  steps:
+  - 糙米<b>冲洗至水变清</b>，去除多余淀粉。
+  - 放入锅中，加<b>冷水和一小撮盐</b>，大火煮沸后转小火，<b>加盖焖煮 25–28 分钟</b>。
+  - 关火后<b>加盖再焖 5 分钟</b>，用叉子打散备用。
+- tag: 第二步
+  title: 煎炒牛肉糜
+  note: 先煎出焦香再调味，肉才不会出太多水，口感更扎实。
+  steps:
+  - 平底锅<b>中大火</b>加热，喷薄薄一层油，下牛肉糜煎 <b>1–2 分钟</b>至开始滋滋作响。
+  - 用铲子把肉打散，撒入洋葱粉、蒜粉、烟熏红椒粉、盐和黑胡椒。
+  - 继续翻炒 <b>6–8 分钟</b>至完全变色熟透，<b>倒掉多余油脂</b>。
+- tag: 第三步
+  title: 调巨无霸风味酱
+  note: 蛋黄酱与希腊酸奶 1:1 替掉传统酱一半的脂肪，泡菜汁负责提酸提香。
+  steps:
+  - 碗中混合蛋黄酱、希腊酸奶、番茄酱、芥末酱、白醋（或腌黄瓜汁）、切碎的腌黄瓜、烟熏红椒粉和一小撮盐。
+  - <b>搅打至顺滑</b>，按口味微调咸淡。
+- tag: 第四步
+  title: 处理蔬菜
+  note: 现切现拌，脆感和颜色都更好看。
+  steps:
+  - 生菜<b>切细丝</b>，圣女果<b>对半切</b>，腌黄瓜和洋葱<b>切碎</b>备用。
+- tag: 第五步
+  title: 组装便当碗
+  note: 现做现吃口感最好；要备餐的话，蔬菜和酱料建议分开存放，吃前再组装。
+  steps:
+  - 5 个备餐盒中<b>平均分装糙米饭</b>。
+  - 铺上炒好的<b>牛肉糜</b>。
+  - 加一层<b>生菜丝、圣女果、洋葱碎和腌黄瓜</b>。
+  - 淋上调好的<b>巨无霸风味酱</b>即可。
+tips:
+  title: 厨房备忘
+  lead: 来自原作者的实用提示
+  items:
+  - title: 酱料黄金比例
+    body: '蛋黄酱 : 希腊酸奶 = 1:1，再用腌黄瓜汁提酸，风味接近原版巨无霸酱，脂肪却省下一大截。'
+  - title: 腌黄瓜切碎更好拌
+    body: 切碎比切丝更容易在酱料里分散均匀，不会一口全是腌黄瓜。
+  - title: 备餐分装规格
+    body: 建议用 5×750ml 餐盒分装，冷藏可放约 4 天，冷冻可存约 3 个月。
+  - title: 酱料吃前再回温
+    body: 冷藏后的酱会变稠，吃前可以稍微回温再淋，口感更顺滑。
+  - title: 蔬菜现切现拌
+    body: 生菜、圣女果、洋葱等新鲜配菜建议单独存放、不预热，避免出水变软影响口感。
+  - title: 米饭冲洗到位
+    body: 糙米冲洗至水清能明显减少黏连，饭粒更松散不结块。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 友好 · 高蛋白高性价比
+    level: lean
+  body:
+  - p: 每份（约 400 g）<b>560 大卡、50 g 蛋白质</b>，蛋白质密度很高，很适合训练日或增肌期当正餐。脂肪控制主要靠瘦牛肉糜（95/5）和低脂版酱料完成，是"吃着像快餐、宏量友好得多"的典型例子。
+  - macros:
+    - v: '560'
+      k: 大卡
+    - v: 50 g
+      k: 蛋白质
+    - v: 14 g
+      k: 脂肪
+    - v: 59 g
+      k: 碳水
+  - p: 钠含量约 566 mg/份，主要来自腌黄瓜和调味酱，属中等水平，不算离谱但不必再额外加盐。
+  - micro: 数据来自原菜谱营养表（每份约 400 g），仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 高 · 为备餐而生
+  body:
+  - p: 这道菜从设计上就是<b>备餐餐</b>——一次做 5 份，分装进保鲜盒就能解决一周的几顿正餐，是合集里最"直给"的备餐选择之一。
+  - facts:
+    - k: 保存容器
+      v: 5×750ml 餐盒
+    - k: 冷藏
+      v: 约 4 天
+    - k: 冷冻
+      v: 约 3 个月
+    - k: 酱料 / 蔬菜
+      v: 建议单独存放
+  - p: 米饭、牛肉、酱料都可以提前批量做好；生菜、圣女果等新鲜配菜不预热、现切现拌，能避免出水影响口感。酱料冷藏后会变稠，吃前可以稍微回温再淋。
+  - micro: 保存建议基于原作说明与备餐常规做法，仅供参考。
+foot: 做法来源 · Chef Jack Ovens《Big Mac Bowls for Fat Loss &amp; Muscle Gain | High Protein Meal Prep》 · <a href="https://chefjackovens.com/big-mac-protein-bowls/">chefjackovens.com/big-mac-protein-bowls</a>
+card:
+  emoji: 🍔
+  kicker: 牛肉 · 美式备餐 · 5 人份
+  title: 巨无霸风味高蛋白便当碗
+  desc: 瘦牛肉糜配希腊酸奶版巨无霸酱、糙米与生菜番茄，快餐的味道、干净得多的宏量，一次做五份。
+  tags:
+  - 牛肉
+  - 美式
+  - 快手
+  - 主菜
+  fit:
+    text: 健身 · 高蛋白高性价比
+    level: lean
+  prep:
+    text: 备餐 · 高，为此而生
+  time: 35m
+  timeKind: 快手

@@ -1,0 +1,150 @@
+order: 41
+pageTitle: 烤牛里脊 配奶油蘑菇酱
+eyebrow: 节庆大菜 · 低温慢烤 · 4–5 人
+title: 烤牛里脊
+accent: 配奶油蘑菇酱
+subtitle: 逢年过节的隆重主菜。简单却极有效的做法，让这块嫩肉由边到心都是均匀的粉红。裹上蒜香百里香黄油，配一锅梦幻的奶油蘑菇酱——说"美味"都嫌轻描淡写。低风险、高回报。
+meta:
+- k: 准备
+  v: 15 分
+- k: 烤箱
+  v: 120°C
+- k: 慢烤
+  v: 40–50 分
+- k: 起锅温度
+  v: 53°C 三分熟
+credit: 改编自 RecipeTin Eats（Nagi）· <a href="https://www.recipetineats.com/beef-tenderloin-roast/">A magnificent Roast Beef Tenderloin</a>
+ingredients:
+- icon: 🥩
+  head: 牛肉
+  items:
+  - name: 中段牛里脊
+    opt: eye fillet，扎好
+    qty: 1–1.25 kg
+  - name: 盐
+    qty: 1½ 茶匙
+  - name: 黑胡椒
+    qty: ½ 茶匙
+  - name: 植物油
+    qty: 1 汤匙
+- icon: 🧈
+  head: 蒜香百里香黄油
+  items:
+  - name: 无盐黄油（软化）
+    qty: 75 g
+  - name: 大蒜（磨蓉）
+    qty: 1 茶匙
+  - name: 新鲜百里香（碎）
+    qty: 1 茶匙
+  - name: 盐 · 黑胡椒
+    qty: 各 ¼ 茶匙
+- icon: 🍄
+  head: 奶油蘑菇酱
+  items:
+  - name: 白蘑菇（切片）
+    qty: 150 g
+  - name: 大蒜（末）· 百里香枝
+    qty: 适量
+  - name: 玛莎拉酒（marsala）
+    qty: ¾ 杯
+  - name: 鸡高汤
+    opt: 低钠
+    qty: ½ 杯
+  - name: 淡奶油（heavy cream）
+    qty: ¾ 杯
+  - name: 黑胡椒
+    qty: ¼ 茶匙
+phases:
+- tag: 第一步
+  title: （可选）隔夜抹盐 &amp; 煎封
+  note: 提前一晚抹盐让味道进到肉心，是出最佳效果的推荐步骤。
+  steps:
+  - <b>可选但推荐</b>：前一晚把牛肉抹盐，不盖冷藏过夜，给肉由内调味。
+  - 烤箱预热 <span class="temp">120°C（250°F）</span>。牛肉抹油，热锅<b>各面煎到上色</b>。
+  - 蒜香百里香黄油材料拌匀备用。
+- tag: 第二步
+  title: 低温慢烤到 53°C
+  note: 低温让这块小而嫩的肉由边到心均匀粉红，不会有一圈灰色过熟肉，也更不容易烤过。
+  steps:
+  - 牛肉入锅<b>烤 15 分钟</b>，取出抹上剩余黄油。
+  - 再<b>烤 25–35 分钟</b>（共 40–50 分钟），至中心 <span class="temp">53°C（127°F）</span>三分熟。
+  - 取出<b>静置 10 分钟</b>，中心升到 56–58°C，正好三分熟。厚切上桌。
+- tag: 第三步
+  title: 奶油蘑菇酱
+  note: 里脊出油少做不出好 gravy，所以用一锅梦幻蘑菇酱——它配得上这块贵肉。
+  steps:
+  - 用锅里的黄油大火<b>炒蘑菇</b>出水，加蒜和百里香再炒 2 分钟至软。
+  - 倒入<b>玛莎拉酒和鸡高汤</b>，刮起锅底精华，收一会儿。
+  - 加<b>淡奶油</b>煮到顺滑略稠，黑胡椒调味，浇在切好的牛肉上。
+tips:
+  title: 厨房备忘
+  lead: 来自 Nagi 的提示
+  items:
+  - title: 用中段
+    body: 里脊（eye fillet）<b>中段</b>形状均匀、受热一致，最适合烤。约 1–1.25 kg。
+  - title: 低温更稳
+    body: 120°C 让小块肉<b>由边到心均匀粉红</b>，且不会一分钟内从完美变过熟——比高温更安全。
+  - title: 隔夜抹盐
+    body: 前一晚抹盐冷藏，<b>把味道送进肉心</b>。是出最佳效果的推荐步骤。
+  - title: 三分熟最佳
+    body: 起锅 53°C、静置后升到 56–58°C 是<b>最多汁的三分熟</b>，也是餐厅默认熟度。
+  - title: 为什么配蘑菇酱
+    body: 里脊太瘦太小，<b>出油不够做 gravy</b>。蘑菇酱用玛莎拉酒和奶油补足风味，配得上这块肉。
+  - title: 经济版
+    body: 买整条里脊自己<b>修整、扎绳</b>可省 60–70%；或用尾段。质量好的里脊几乎入口即化。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 瘦肉本身好 · 酱很重
+    level: rich
+  body:
+  - p: 牛里脊本身是<b>极瘦的高蛋白部位</b>，但这道的热量几乎全来自<b>那一大块黄油和奶油蘑菇酱</b>：每份约 <b>845 大卡、72 g 脂肪（含 34 g 饱和脂肪）</b>，蛋白约 39 g、碳水仅 4 g。是典型的<b>节庆大菜</b>，不是日常餐。
+  - macros:
+    - v: '845'
+      k: 大卡
+    - v: 39 g
+      k: 蛋白
+    - v: 72 g
+      k: 脂肪
+    - v: 4 g
+      k: 碳水
+  - p: 想日常化很简单：<b>黄油大幅减量、蘑菇酱少浇或省略奶油</b>，单吃里脊就是超瘦的高蛋白肉（脂肪很低）。配蔬菜即可。但这道的灵魂在那份浓酱——<b>当作节庆犒赏</b>去享受更值。
+  - micro: 数据来自原菜谱营养表（每份含黄油和蘑菇酱）。仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 低 · 现烤现吃
+    level: low
+  body:
+  - p: 这道<b>不适合批量备餐</b>。精准三分熟的嫩里脊一旦复热就会过熟变干，原菜谱也说<b>不建议冷冻</b>。它是为特殊场合现烤现切的隆重主菜。
+  - facts:
+    - k: 冷藏保存
+      v: 3 天
+    - k: 冷冻
+      v: 不建议
+    - k: 复热
+      v: 不建议（会过熟）
+    - k: 剩肉妙用
+      v: 冷切做三明治
+  - p: 如有剩，最佳吃法是 Nagi 的建议：<b>冷的薄切、抹芥末夹黑麦面包</b>，做一年里最好的烤牛肉三明治。蘑菇酱可单独复热。想做一周口粮，本合集的炖菜、手撕肉类更合适。
+  - micro: 保存与复热建议来自原菜谱。
+foot: 原始食谱 · <a href="https://www.recipetineats.com/beef-tenderloin-roast/">RecipeTin Eats — Roast Beef Tenderloin</a>
+card:
+  emoji: 🥩
+  kicker: 牛肉 · 节庆大菜 · 4–5 人
+  title: 烤牛里脊 配奶油蘑菇酱
+  desc: 低温慢烤出由边到心均匀粉红的嫩里脊，裹蒜香黄油、配梦幻奶油蘑菇酱。逢年过节的隆重主菜。
+  tags:
+  - 牛肉
+  - 慢烤
+  - 主菜
+  fit:
+    text: 健身 · 瘦肉好，酱很重
+    level: rich
+  prep:
+    text: 备餐 · 现烤现吃
+    level: low
+  time: 1h
+  timeKind: 慢烤

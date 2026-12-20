@@ -1,0 +1,141 @@
+order: 35
+pageTitle: 柠檬蒜香三文鱼烤盘
+eyebrow: 一盘烤 · 快手健康 · 4 人份
+title: 柠檬蒜香
+accent: 三文鱼烤盘
+subtitle: 简单又健康的一盘烤。三文鱼抹上浓郁的柠檬蒜泥酱，和帕玛森芦笋、爆汁小番茄一起，11 分钟搞定。不用看炉子、不溅油——同一个烤盘一顿全包。
+meta:
+- k: 准备
+  v: 10 分
+- k: 烹饪
+  v: 11 分
+- k: 方式
+  v: 上火烤
+- k: 中心温度
+  v: 50°C
+credit: 改编自 RecipeTin Eats（Nagi）· <a href="https://www.recipetineats.com/lemon-garlic-salmon-tray-bake-easy-healthy/">Lemon Garlic Salmon Tray Bake</a>
+ingredients:
+- icon: 🐟
+  head: 主料
+  items:
+  - name: 三文鱼柳
+    opt: 带皮无皮均可
+    qty: 4 × 180 g
+- icon: 🍋
+  head: 柠檬蒜泥酱
+  items:
+  - name: 柠檬皮屑
+    qty: 1 茶匙
+  - name: 柠檬汁
+    qty: 1 汤匙
+  - name: 特级初榨橄榄油
+    qty: 2 汤匙
+  - name: 第戎芥末
+    qty: 1 茶匙
+  - name: 大蒜（磨蓉）
+    qty: 2 瓣
+  - name: 盐 · 黑胡椒
+    qty: 适量
+- icon: 🥦
+  head: 蔬菜 &amp; 收尾
+  items:
+  - name: 芦笋
+    opt: 折掉老根
+    qty: 3 把
+  - name: 小番茄
+    qty: 200 g
+  - name: 橄榄油 · 盐胡椒
+    qty: 适量
+  - name: 帕玛森（擦碎）
+    qty: 适量
+  - name: 橄榄油喷雾 · 柠檬角
+    qty: 适量
+phases:
+- tag: 第一步
+  title: 抹酱 &amp; 备盘
+  note: 浓稠的酱能挂在鱼上，即使不腌也很有味。
+  steps:
+  - 柠檬蒜泥酱所有材料拌匀，<b>厚厚抹在三文鱼表面和侧面</b>（底面不用抹）。有时间腌 1 小时更入味，没时间直接下一步。
+  - 上火（broiler）预热到 <span class="temp">280°C（525°F）</span>或最高档，层架放在距热源约 20 cm 处。
+  - 芦笋和小番茄用橄榄油、盐、胡椒拌匀，铺在大烤盘上，中间空出位置放三文鱼，鱼面喷点油。
+- tag: 第二步
+  title: 11 分钟烤好
+  note: 三文鱼拉出温度 50°C 最多汁。芦笋同时熟、小番茄爆皮。
+  steps:
+  - 上火<b>烤 11 分钟</b>，至鱼肉能用叉子分层、中心 <span class="temp">50°C（122°F）</span>（静置后升到约 53°C，三分熟最多汁）。
+  - 这时芦笋已熟、小番茄起皱出现焦点。
+- tag: 第三步
+  title: 装盘
+  note: 出炉撒帕玛森、挤柠檬，立刻吃。
+  steps:
+  - 把鱼和蔬菜装盘，蔬菜上<b>擦帕玛森</b>，鱼上<b>挤柠檬汁</b>、撒欧芹。
+  - 想吃饱可配一片烤面包蘸爆番茄汁；想清爽就多放蔬菜、跳过主食。
+tips:
+  title: 厨房备忘
+  lead: 来自 Nagi 的提示
+  items:
+  - title: 鱼皮不会脆
+    body: 这做法鱼皮不会变脆，介意的话直接吃皮上的肉即可。这个食谱用<b>鳟鱼也完美</b>。
+  - title: 第戎是关键
+    body: 第戎芥末把酱<b>调成能挂住鱼的糊状</b>，还带一点芥末香（其实吃不太出来）。
+  - title: 蒜要磨蓉
+    body: 用<b>磨蓉</b>而非切末，能融进酱里、不会在鱼上烤出焦黑小粒。
+  - title: 芦笋徒手折
+    body: 芦笋老根会<b>自然在该断处折断</b>，不用刀切（除非太蔫）。太细的芦笋中途再放。
+  - title: 换什么蔬菜
+    body: 能和鱼同时熟的都行：四季豆、细西兰花（花球会变脆）。厚芦笋更耐烤。
+  - title: 可冷冻保存
+    body: 抹好酱后可<b>冷冻</b>：留间隔冻硬再包好，解冻时反向操作不掉酱。无需冻前腌制。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 极其友好 · 减脂首选
+    level: lean
+  body:
+  - p: 几乎是为健身量身定做：每份（鱼+蔬菜）约 <b>37 g 蛋白、22 g 脂肪、仅 3 g 碳水</b>，热量约 364 大卡，钠也低（约 536 mg）。高蛋白、超低碳，脂肪还是三文鱼的<b>优质 omega-3</b>，蔬菜量足。<b>减脂期的理想餐</b>。
+  - macros:
+    - v: '364'
+      k: 大卡
+    - v: 37 g
+      k: 蛋白
+    - v: 22 g
+      k: 脂肪
+    - v: 3 g
+      k: 碳水
+  - p: 几乎不用改就很干净。增肌期想补碳水就配一份红薯/米饭/全麦面包。脂肪虽不低，但都是健康脂肪，没什么需要顾虑的。
+  - micro: 数据来自原菜谱营养表（每份含鱼和蔬菜）。仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 尚可 · 鱼快做更好
+  body:
+  - p: 鱼类备餐属性中等：能冷藏几天，但<b>三文鱼现烤口感最佳</b>，复热容易偏干。它的优势在于<b>快</b>——11 分钟一盘出，与其备餐不如随时现做。
+  - facts:
+    - k: 冷藏保存
+      v: 3–4 天
+    - k: 冷冻（生鱼抹酱）
+      v: 可冷冻
+    - k: 复热
+      v: 温和、易偏干
+    - k: 最佳
+      v: 现烤现吃
+  - p: 更聪明的备餐法：<b>抹好酱的生鱼冷冻</b>（留间隔冻硬再包），想吃时解冻直接烤，11 分钟搞定——相当于"半成品备餐"。已烤好的剩鱼冷藏 3–4 天，做沙拉或饭团的蛋白来源也不错。蔬菜现烤更好。
+  - micro: 保存与冷冻建议来自原菜谱。
+foot: 原始食谱 · <a href="https://www.recipetineats.com/lemon-garlic-salmon-tray-bake-easy-healthy/">RecipeTin Eats — Lemon Garlic Salmon Tray Bake</a>
+card:
+  emoji: 🐟
+  kicker: 鱼 · 一盘烤 · 4 人
+  title: 柠檬蒜香三文鱼烤盘
+  desc: 三文鱼抹柠檬蒜泥酱，配帕玛森芦笋和爆汁番茄，11 分钟一盘搞定。简单又健康。
+  tags:
+  - 鱼/海鲜
+  - 快手
+  fit:
+    text: 健身 · 极友好，减脂首选
+    level: lean
+  prep:
+    text: 备餐 · 尚可，鱼快做更好
+  time: 11m
+  timeKind: 快手

@@ -1,0 +1,142 @@
+order: 19
+pageTitle: 香煎蘑菇鸡肉高蛋白意面
+eyebrow: 鸡肉 · 备餐正餐 · 5 人份
+title: 香煎蘑菇鸡肉
+accent: 高蛋白意面
+subtitle: 自己用鸡腿肉打成肉糜代替市售肉糜，蘑菇煎到深金不出水，用鸡高汤收成浓稠亮泽的酱汁，最后离火拌入柠檬皮汁、香葱和帕玛森。四十分钟一锅，冷藏几天依然湿润入味。
+meta:
+- k: 准备
+  v: 15 分
+- k: 烹饪
+  v: 25 分
+- k: 总计
+  v: 40 分
+- k: 产量
+  v: 5 份
+credit: 改编自 Chef Jack Ovens · <a href="https://chefjackovens.com/chicken-mushroom-protein-pasta/">Chicken &amp; Mushroom Pasta</a>
+ingredients:
+- icon: 🍗
+  head: 鸡肉蘑菇酱
+  items:
+  - name: 鸡腿肉
+    opt: 去骨去皮，打成肉糜
+    qty: 1 kg
+  - name: 瑞士棕蘑菇
+    opt: 切碎
+    qty: 400 g
+  - name: 黄洋葱
+    opt: 切丁
+    qty: 1 个
+  - name: 大蒜
+    opt: 擦泥
+    qty: 6 瓣
+  - name: 橄榄油
+    qty: 15 ml
+  - name: 鸡高汤浓缩块
+    qty: 1–2 个
+  - name: 鸡高汤
+    qty: 500 ml
+  - name: 柠檬
+    opt: 擦皮榨汁
+    qty: 1 个
+  - name: 香葱
+    opt: 切段
+    qty: 20 g
+  - name: 帕玛森芝士
+    opt: 擦碎
+    qty: 80 g
+  - name: 盐 · 黑胡椒
+    qty: 适量
+- icon: 🍝
+  head: 意面
+  items:
+  - name: 意大利面 Spaghetti
+    qty: 450 g
+  - name: 留用煮面水
+    qty: 适量
+phases:
+- tag: 第一步
+  title: 煎鸡肉糜
+  note: 先煎出焦香再收汁，肉才不会出太多水，口感更扎实。
+  steps:
+  - 大锅加盐水煮沸备用。鸡腿肉放入料理机<b>打成肉糜</b>，撒足量黑胡椒调味。
+  - 宽平底锅中大火加热橄榄油，下鸡肉糜<b>静置煎 3–4 分钟</b>至底部形成金黄脆壳，再打散继续煮至完全变色、中心温度达 <span class="temp">74°C（165°F）</span>。取出备用。
+- tag: 第二步
+  title: 煎蘑菇 · 收汁
+  note: 蘑菇要静置不动才会上色，太早翻动只会闷出灰扑扑的水汽。
+  steps:
+  - 同一锅中，蘑菇<b>平铺单层静置煎 3–4 分钟</b>至一面深金，翻炒至水分完全蒸发、上色均匀。加洋葱炒 3 分钟，再加大蒜炒 1 分钟。
+  - 鸡肉糜倒回锅中，加入高汤浓缩块，倒入鸡高汤，搅拌溶解，<b>小火收汁 5–6 分钟</b>至浓稠有光泽。
+- tag: 第三步
+  title: 拌面 · 分装
+  note: 柠檬和芝士一定要离火加，酱汁才够丝滑明亮。
+  steps:
+  - 意面下盐水锅按包装时间煮熟，捞出前<b>留一大杯煮面水</b>。
+  - 沥干的意面直接倒入酱汁锅，分次加入煮面水，边加边翻拌至<b>酱汁裹满每根面条</b>。离火拌入帕玛森、柠檬皮、柠檬汁和香葱，搅拌至芝士完全融化，尝味调整。
+  - 分装进备餐盒，撒额外帕玛森和香葱收尾。
+tips:
+  title: 厨房备忘
+  lead: 来自原作者的实用提示
+  items:
+  - title: 自己打肉糜更好吃
+    body: 鸡腿肉自己打糜，保留的脂肪让肉质冷藏几天后依然湿润有风味，市售鸡胸肉糜做不到这点。
+  - title: 蘑菇别急着翻
+    body: 蘑菇需要先失去水分才能上色，太早翻炒只会闷出灰扑扑、湿哒哒的蘑菇，而不是深金色。
+  - title: 柠檬离火加
+    body: 柠檬皮和柠檬汁一定要离火后拌入——高温会迅速带走柑橘的明亮香气。
+  - title: 煮面水是灵魂
+    body: 分次加入煮面水边拌边收，才能让酱汁丝滑裹住每一根面条，而不是浮在表面。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 友好 · 高蛋白高性价比
+    level: lean
+  body:
+  - p: 每份（450 g）<b>667 大卡、60 g 蛋白质</b>，蛋白质密度是这批菜谱里数一数二的，训练日当正餐很扎实。脂肪主要来自帕玛森和少量煎油，控制得当；碳水来自意面本身，热量不算低但换算下来性价比很高。
+  - macros:
+    - v: '667'
+      k: 大卡
+    - v: 60 g
+      k: 蛋白质
+    - v: 17.2 g
+      k: 脂肪
+    - v: 74.5 g
+      k: 碳水
+  - p: 钠含量约 525 mg/份，中等水平，不需要再额外加盐。膳食纤维也有 10.4 g，属于这批里营养密度比较均衡的一道。
+  - micro: 数据来自原菜谱营养表（每份约 450 g），仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 高 · 专为备餐设计
+  body:
+  - p: 鸡肉、蘑菇、酱汁、意面一起装盒即可，是少有的"整锅拌好也不怕"的意面型备餐餐，隔夜风味反而更融合。
+  - facts:
+    - k: 冷藏
+      v: 约 4 天
+    - k: 冷冻
+      v: 约 2 个月
+    - k: 复热
+      v: 微波 2–3 分钟，中途搅拌
+    - k: 复热提示
+      v: 面偏干可加点水
+  - p: 解冻建议冷藏室过夜后再复热，微波时中途搅拌一次让受热均匀，面条略干时补一小勺水即可恢复顺滑。
+  - micro: 保存建议来自原菜谱。
+foot: 做法来源 · Chef Jack Ovens《Chicken &amp; Mushroom Pasta》 · <a href="https://chefjackovens.com/chicken-mushroom-protein-pasta/">chefjackovens.com/chicken-mushroom-protein-pasta</a>
+card:
+  emoji: 🍝
+  kicker: 鸡肉 · 备餐正餐 · 5 人
+  title: 香煎蘑菇鸡肉高蛋白意面
+  desc: 自打鸡腿肉糜配深煎蘑菇，鸡高汤收出浓稠亮泽酱汁，离火拌柠檬帕玛森，高蛋白又不寡淡。
+  tags:
+  - 鸡肉
+  - 快手
+  - 主菜
+  fit:
+    text: 健身 · 很友好，高蛋白高性价比
+    level: lean
+  prep:
+    text: 备餐 · 专为备餐设计
+  time: 40m
+  timeKind: 快手

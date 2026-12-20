@@ -1,0 +1,153 @@
+order: 28
+pageTitle: 慢炖锅墨西哥鸡肉汤
+eyebrow: 慢炖锅 · 汤 · 7–8 人
+title: 慢炖锅
+accent: 墨西哥鸡肉汤
+subtitle: 味道像鸡肉 enchilada，却省事得多。10 分钟备料（主要是开罐头），扔进慢炖锅，回家就有满锅暖心的浓汤。扎实、有料、健康、超好吃——配料是精华，别省！
+meta:
+- k: 准备
+  v: 10 分
+- k: 慢炖
+  v: 6–8 小时
+- k: 用鸡
+  v: 鸡胸
+- k: 特点
+  v: 健康一锅
+credit: 改编自 RecipeTin Eats（Nagi）· <a href="https://www.recipetineats.com/slow-cooker-mexican-chicken-soup/">Slow Cooker Mexican Chicken Soup</a>
+ingredients:
+- icon: 🍲
+  head: 汤底
+  items:
+  - name: 橄榄油
+    qty: 1 汤匙
+  - name: 洋葱（丁）
+    qty: 1 个
+  - name: 红彩椒（丁）
+    qty: 1 个
+  - name: 大蒜（末）
+    qty: 3 瓣
+  - name: 鸡高汤
+    opt: 低钠
+    qty: 3 杯
+  - name: 黑豆罐头
+    opt: 沥干
+    qty: 800 g
+  - name: 玉米罐头
+    opt: 沥干
+    qty: 800 g
+  - name: 番茄碎 / passata
+    qty: 800 g
+  - name: 鸡胸
+    qty: 500 g
+- icon: 🌶️
+  head: 香料
+  items:
+  - name: 干牛至
+    qty: 1 汤匙
+  - name: 孜然粉 · 红椒粉
+    qty: 各 2 茶匙
+  - name: 洋葱粉 · 蒜粉
+    qty: 各 1 茶匙
+  - name: 卡宴辣椒
+    opt: 可选
+    qty: 1 茶匙
+  - name: 盐 · 黑胡椒
+    qty: 各 1 茶匙
+- icon: 🧀
+  head: 配料（必加）
+  items:
+  - name: 擦丝奶酪 · 酸奶油
+    qty: 推荐
+  - name: 香菜 · 青柠角
+    qty: 推荐
+  - name: 牛油果 · 玉米片
+    qty: 加分
+phases:
+- tag: 第一步
+  title: 炒料
+  note: 先炒香蔬菜底（用 Instant Pot 可在煎炒功能里做）。
+  steps:
+  - 大煎锅中火热油，<b>洋葱、彩椒、蒜炒约 5 分钟</b>至半透明。
+  - 加一点鸡高汤煮开，全部倒进慢炖锅。
+- tag: 第二步
+  title: 下料慢炖
+  note: 几乎全是开罐头。鸡胸慢炖到能撕、豆子吸饱味、汤自然变浓。
+  steps:
+  - 加入<b>剩下的高汤、所有香料、玉米、黑豆和番茄</b>，拌匀，鸡胸压进去浸没。
+  - <b>低温慢炖 6–8 小时</b>（高压锅 25 分钟；炉灶见小贴士）。
+- tag: 第三步
+  title: 撕鸡 &amp; 配料上桌
+  note: 配料不是可选项——是把好汤变成"天啊太好吃"的关键。
+  steps:
+  - 鸡胸捞出<b>两叉撕丝</b>，放回锅里拌匀，尝味补盐。
+  - 盛碗，撒上<b>奶酪、酸奶油、香菜、挤青柠</b>，再加牛油果丁和玉米片蘸着吃更绝。
+tips:
+  title: 厨房备忘
+  lead: 来自 Nagi 的提示
+  items:
+  - title: 鸡胸正合适
+    body: 慢炖 6–8 小时刚好让鸡胸<b>软到能撕</b>，也是汤味融合、变浓所需的时间。也可用鸡腿。
+  - title: 配料是精华
+    body: 奶酪、酸奶油、香菜、青柠是<b>最低配置</b>。加牛油果和玉米片蘸着吃会上一个台阶。
+  - title: 炉灶版
+    body: 没有慢炖锅：炉上中小火<b>炖 40 分钟</b>，捞出鸡撕丝，汤再炖 20 分钟，鸡放回即可。
+  - title: 辣度可调
+    body: 卡宴辣椒可省或减量。这汤本来不太辣。
+  - title: 份量很大
+    body: 这食谱<b>做很多</b>，正好适合一家人或备餐冷冻。
+  - title: 隔天更香
+    body: 和多数汤一样，<b>隔天味道更好</b>。多做点留着。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 极其友好 · 高蛋白高纤维
+    level: lean
+  body:
+  - p: 非常健身友好：每份约 <b>28 g 蛋白、仅 7 g 脂肪、46 g 碳水、11 g 纤维</b>，热量约 352 大卡。鸡胸瘦、黑豆提供蛋白+纤维，<b>低脂、高饱腹、营养均衡</b>，减脂期理想的暖心一餐。
+  - macros:
+    - v: '352'
+      k: 大卡
+    - v: 28 g
+      k: 蛋白
+    - v: 7 g
+      k: 脂肪
+    - v: 46 g
+      k: 碳水
+  - p: 汤本身几乎无需调整就很干净。注意<b>配料</b>会加脂肪和热量——奶酪、酸奶油、玉米片适量。日常多用香菜、青柠、少许牛油果即可。钠偏高（约 1200 mg），用低钠高汤可降低。
+  - micro: 数据来自原菜谱营养表（每份，不含配料）。仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 极其适合 · 冷冻完美
+  body:
+  - p: 汤类备餐天花板之一——原菜谱明确<b>冷藏 5 天、冷冻 3 个月、冻起来完美</b>。慢炖锅一开就是一大锅，分装即走，是合集里最省心的备餐选择之一。
+  - facts:
+    - k: 冷藏保存
+      v: 5 天
+    - k: 冷冻保存
+      v: 3 个月（完美）
+    - k: 风味随时间
+      v: 隔天更好
+    - k: 回热
+      v: 炉上 / 微波
+  - p: 做一大锅<b>分装单份冷藏/冷冻</b>（汤本身冷冻，配料现加）。回热小火即可。工作日午餐、忙碌晚餐随时有热汤。配料分开备好，吃前现撒，口感最佳。
+  - micro: 保存与冷冻建议来自原菜谱。
+foot: 原始食谱 · <a href="https://www.recipetineats.com/slow-cooker-mexican-chicken-soup/">RecipeTin Eats — Slow Cooker Mexican Chicken Soup</a>
+card:
+  emoji: 🥣
+  kicker: 鸡肉 · 汤 · 7–8 人
+  title: 慢炖锅墨西哥鸡肉汤
+  desc: 味道像鸡肉 enchilada，10 分钟备料丢进慢炖锅。扎实有料又健康，配料是精华。
+  tags:
+  - 鸡肉
+  - 墨西哥
+  - 汤
+  fit:
+    text: 健身 · 极友好，高蛋白高纤维
+    level: lean
+  prep:
+    text: 备餐 · 极适合，冷冻完美
+  time: 8h
+  timeKind: 慢炖

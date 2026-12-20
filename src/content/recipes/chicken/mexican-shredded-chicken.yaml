@@ -1,0 +1,132 @@
+order: 21
+pageTitle: 墨西哥手撕鸡 Mexican Shredded Chicken
+eyebrow: 墨西哥 · 慢炖锅 · 5–6 人
+title: 墨西哥手撕鸡
+accent: Shredded Chicken
+subtitle: 鸡胸丝裹在一款杀手级墨西哥酱里，满是烟熏奇波雷风味。5 分钟备料，慢炖锅、高压锅或炉灶都能做。塔可、卷饼、芝士薄饼、汤、配饭……用途无穷。
+meta:
+- k: 准备
+  v: 5–10 分
+- k: 慢炖
+  v: 4 小时
+- k: 用鸡
+  v: 鸡胸
+- k: 特点
+  v: 百搭备餐
+credit: 改编自 RecipeTin Eats（Nagi）· <a href="https://www.recipetineats.com/mexican-shredded-chicken/">Mexican Shredded Chicken</a>
+ingredients:
+- icon: 🍗
+  head: 鸡 &amp; 酱
+  items:
+  - name: 鸡胸
+    opt: 去骨去皮
+    qty: 750 g
+  - name: 奇波雷辣椒（adobo 酱）<span class="opt">4 根+酱</span>
+    qty: ½ 杯
+  - name: 番茄碎罐头
+    qty: 400 g
+  - name: 大蒜（压碎）
+    qty: 2 瓣
+  - name: 干牛至 · 孜然粉 · 洋葱粉
+    qty: 各 1 茶匙
+  - name: 糖
+    qty: 2 茶匙
+  - name: 盐 · 黑胡椒
+    qty: ¾ 茶匙 / 适量
+- icon: 🍳
+  head: 收尾
+  items:
+  - name: 橄榄油
+    opt: 煎香用
+    qty: 3 汤匙
+  - name: 青柠汁
+    qty: 2 汤匙
+phases:
+- tag: 第一步
+  title: 炖鸡
+  note: 慢炖锅、高压锅、炉灶都行。注意别炖到糊烂。
+  steps:
+  - <b>慢炖锅</b>：鸡和酱所有材料放入，<b>低温 4 小时</b>至能撕开（别过烂）。
+  - <b>高压锅</b>：高压 35 分钟。<b>炉灶</b>：加 1 杯水，加盖中小火炖 40–50 分钟。
+- tag: 第二步
+  title: 撕鸡 &amp; 打酱
+  note: 把炖出的汤打成浓酱。
+  steps:
+  - 鸡肉捞出<b>撕丝</b>备用。
+  - 酱里加<b>青柠汁和 1 汤匙油</b>，用料理棒<b>打成泥</b>，尝味调整，约得 2 杯酱。
+- tag: 第三步
+  title: 煎香 &amp; 上桌
+  note: 煎出焦脆边是精华——也是提前做时的复热方式。
+  steps:
+  - 大煎锅放 1 汤匙油大火，鸡丝分批下锅<b>一面煎到深金</b>，翻面略煎即出（每批用 1 汤匙油）。
+  - 鸡丝<b>拌入酱</b>或酱另配，用于塔可、卷饼、配饭、芝士薄饼、汤等。
+tips:
+  title: 厨房备忘
+  lead: 来自 Nagi 的提示
+  items:
+  - title: 奇波雷是灵魂
+    body: '"奇波雷 adobo 酱"之于墨西哥菜，如同酱油之于亚洲菜——烟熏、微辣、带点甜的红酱。一罐约 $3，<b>冷冻保存极好</b>，掰一块用。'
+  - title: 别炖糊
+    body: 鸡胸能撕开即可，<b>别炖到糊烂</b>（过熟）。慢炖锅低温 4 小时刚好。
+  - title: 煎香值得
+    body: 额外煎出<b>焦脆边</b>是最好吃的部分——增味增口感。提前做的话，煎就是复热方式。
+  - title: 辣度看品牌
+    body: 奇波雷各品牌辣度不同，先<b>尝一下</b>。隔夜后辣味会减弱。
+  - title: 份量大
+    body: 这食谱<b>做很多</b>（酱难做少量），耐放、好用，正好备餐。
+  - title: 用途无穷
+    body: 塔可、卷饼、芝士薄饼、墨西哥饭、汤、滑块汉堡……一锅百搭。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 极其友好 · 高蛋白低脂
+    level: lean
+  body:
+  - p: 非常健身友好：每份约 <b>41.5 g 蛋白、12 g 脂肪、仅 6 g 碳水</b>，热量约 297 大卡。鸡胸瘦、酱低糖低脂，<b>高蛋白、低碳</b>，增肌减脂都合适，还烟熏够味不寡淡。
+  - macros:
+    - v: '297'
+      k: 大卡
+    - v: 42 g
+      k: 蛋白
+    - v: 12 g
+      k: 脂肪
+    - v: 6 g
+      k: 碳水
+  - p: 本身就很干净。碳水主要看你怎么配——单吃或配米饭、生菜很清爽；塔可/芝士薄饼会叠上碳水脂肪。日常多用<b>鸡肉+蔬菜+少量主食</b>。煎用的油可减量。钠约 800 mg。
+  - micro: 数据来自原菜谱营养表（每份，仅鸡肉含酱）。仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 极其适合 · 冷冻完美
+  body:
+  - p: 备餐神器——原菜谱明确<b>冷藏 3 天、冷冻完美</b>。一锅做很多，鸡丝和酱分开冻、用时煎香（煎就是复热）。百搭到一周不重样。
+  - facts:
+    - k: 冷藏保存
+      v: 3 天
+    - k: 冷冻保存
+      v: 完美（肉酱分开）
+    - k: 复热
+      v: 煎香即复热
+    - k: 用法
+      v: 塔可/饭/卷/汤
+  - p: Nagi 的备餐法：<b>鸡丝和酱分开冷冻</b>，解冻后鸡丝按食谱煎香、酱单独回热。这样比拌好了冻口感更好。做一大锅分装，整周的墨西哥风味蛋白就有了。
+  - micro: 保存与冷冻建议来自原菜谱。
+foot: 原始食谱 · <a href="https://www.recipetineats.com/mexican-shredded-chicken/">RecipeTin Eats — Mexican Shredded Chicken</a>
+card:
+  emoji: 🌯
+  kicker: 鸡肉 · 墨西哥 · 5–6 人
+  title: 墨西哥手撕鸡 Shredded Chicken
+  desc: 鸡胸丝裹在烟熏奇波雷酱里，慢炖锅 5 分钟备料。塔可卷饼配饭百搭，超适合备餐。
+  tags:
+  - 鸡肉
+  - 墨西哥
+  - 炖煮
+  fit:
+    text: 健身 · 极友好，高蛋白低脂
+    level: lean
+  prep:
+    text: 备餐 · 极适合，冷冻完美
+  time: 4h
+  timeKind: 慢炖

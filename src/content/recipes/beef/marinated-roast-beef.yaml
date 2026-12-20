@@ -1,0 +1,140 @@
+order: 26
+pageTitle: 腌烤牛肉 Marinated Roast Beef
+eyebrow: 省钱大菜 · 腌+烤 · 6–8 人
+title: 腌烤牛肉
+accent: Marinated Roast Beef
+subtitle: 把便宜的牛肉块变成大菜：用香草蒜味腌料注入风味、增汁、嫩化。出炉时深金焦壳、内里粉红、多汁爆香。专为经济部位设计的腌料——别浪费在高价肉上。
+meta:
+- k: 腌制
+  v: 2–3 天
+- k: 烹饪
+  v: ~70 分
+- k: 起步温度
+  v: 240°C
+- k: 静置后
+  v: 52°C 三分熟
+credit: 改编自 RecipeTin Eats（Nagi）· <a href="https://www.recipetineats.com/marinated-roast-beef/">Marinated Roast Beef</a>
+ingredients:
+- icon: 🥩
+  head: 主料
+  items:
+  - name: 经济牛肉块
+    opt: 板腱/牛臀/眼肉外脊等
+    qty: 1.5 kg
+  - name: 橄榄油
+    qty: 1 汤匙
+- icon: 🌿
+  head: 腌料
+  items:
+  - name: 大蒜（末）
+    qty: 3 瓣
+  - name: 伍斯特酱
+    qty: 1 汤匙
+  - name: 第戎芥末
+    qty: 2 汤匙
+  - name: 意大利黑醋
+    qty: 2½ 汤匙
+  - name: 酱油
+    opt: 作盐水增味
+    qty: ½ 杯
+  - name: 橄榄油
+    qty: ¼ 杯
+  - name: 白糖
+    qty: 1 汤匙
+  - name: 洋葱粉
+    qty: 2 茶匙
+  - name: 黑胡椒
+    qty: 1 茶匙
+  - name: 干百里香
+    qty: 2 茶匙
+  - name: 干迷迭香
+    qty: 1 茶匙
+phases:
+- tag: 第一步
+  title: 腌 2–3 天
+  note: 这块肉比鸡胸大得多，腌足 2–3 天效果最好。酱油在这里是"盐水"，往肉里送盐。
+  steps:
+  - 腌料所有材料拌匀，把牛肉<b>裹满腌料</b>装袋。
+  - 冷藏<b>腌 2–3 天</b>（少于 24 小时也比不腌好，但效果差些）。
+  - 烤前<b>提前 1 小时</b>从冰箱取出，去掉核心的凉气、利于均匀受热。
+- tag: 第二步
+  title: 先高温后低温烤
+  note: 高温起壳、低温烤透——粉红多汁。
+  steps:
+  - 牛肉抹油（可在四周铺蔬菜一起烤），先 <span class="temp">240°C（450°F）</span>高温烤出焦壳。
+  - 转 <span class="temp">180°C（350°F，风扇 160°C）</span>继续烤，<b>提前在到目标熟度前出炉</b>——静置时中心还会升约 8°C。
+- tag: 第三步
+  title: 静置 &amp; 逆纹薄切
+  note: 最重要的一步：静置 20–30 分钟，否则一切肉汁全流光。
+  steps:
+  - 牛肉出炉盖锡纸<b>静置 20–30 分钟</b>，中心升到 <span class="temp">52°C（125°F）</span>正好三分熟。
+  - <b>逆纹切薄片</b>（无论什么部位都逆纹切才嫩），配蔬菜和肉汁上桌。
+tips:
+  title: 厨房备忘
+  lead: 来自 Nagi 的提示
+  items:
+  - title: 专为便宜肉
+    body: 这腌料是<b>给经济部位</b>（板腱、牛臀、眼肉外脊、银边等）增味嫩化的。<b>别用</b>在肋眼、里脊、臀盖等高价肉上——浪费了。
+  - title: 腌足 2–3 天
+    body: 大块肉<b>腌 2–3 天</b>效果最好。少于 24 小时也行但差些。
+  - title: 提前回温
+    body: 烤前<b>提前 1 小时取出</b>，去核心凉气，受热更均匀。
+  - title: 静置最关键
+    body: 务必<b>静置 20–30 分钟</b>！否则切开肉汁全流，肉就不嫩了。中心还会升约 8°C。
+  - title: 逆纹薄切
+    body: 不管什么部位，<b>逆纹切薄</b>才最嫩——顺着肌肉纤维方向 90° 切。
+  - title: 炖煮部位别用
+    body: 牛腩、牛肩、肋排等<b>需要慢炖</b>的部位别用这腌料，它们靠慢炖入味。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 蛋白超高 · 留意钠
+    level: lean
+  body:
+  - p: 蛋白质惊人——每份约 <b>63 g 蛋白、17 g 脂肪</b>（含配的蔬菜），热量约 518 大卡。用瘦的经济牛肉部位，<b>极高蛋白、脂肪适中</b>，很适合健身。碳水来自配菜蔬菜，纤维也不错。
+  - macros:
+    - v: '518'
+      k: 大卡
+    - v: 63 g
+      k: 蛋白
+    - v: 17 g
+      k: 脂肪
+    - v: 23 g
+      k: 碳水
+  - p: 要留意<b>钠</b>：腌料用了半杯酱油，每份约 1366 mg（不少进了腌料、未必全吸收）。想减钠可<b>用低钠酱油</b>。瘦部位+逆纹薄切就是很干净的高蛋白红肉。
+  - micro: 数据来自原菜谱营养表（每份按 8 份计，含配菜蔬菜）。仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 不错 · 冷切最佳
+  body:
+  - p: 烤牛肉做备餐有个诀窍：<b>瘦红肉复热容易变干、变灰</b>，但冷切表现极好。一大块烤好整块冷藏，吃时薄切，做三明治、沙拉、配饭都行。
+  - facts:
+    - k: 冷藏保存
+      v: 整块 3–4 天
+    - k: 复热
+      v: 不建议（会变灰）
+    - k: 最佳吃法
+      v: 冷切薄片
+    - k: 前期
+      v: 腌 2–3 天
+  - p: 聪明用法：烤好后<b>整块冷藏、吃时再切</b>。冷的薄切牛肉做三明治、卷饼、沙拉都很赞，避免复热变干。前期需要 2–3 天腌制，所以适合"提前规划"而非临时备餐。想要随时热口粮，本合集的炖菜更合适。
+  - micro: 基于配料与红肉特性的判断，仅供参考。
+foot: 原始食谱 · <a href="https://www.recipetineats.com/marinated-roast-beef/">RecipeTin Eats — Marinated Roast Beef</a>
+card:
+  emoji: 🥩
+  kicker: 牛肉 · 省钱大菜 · 6–8 人
+  title: 腌烤牛肉 Marinated Roast Beef
+  desc: 用香草蒜味腌料把便宜牛肉块变大菜，深金焦壳、内里粉红多汁。专为经济部位设计。
+  tags:
+  - 牛肉
+  - 慢烤
+  fit:
+    text: 健身 · 蛋白超高，留意钠
+    level: lean
+  prep:
+    text: 备餐 · 不错，冷切最佳
+  time: 2–3d
+  timeKind: 腌烤

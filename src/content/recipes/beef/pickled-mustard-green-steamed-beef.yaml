@@ -1,0 +1,123 @@
+order: 7
+pageTitle: 榨菜心蒸牛肉 · 10分钟搞定
+eyebrow: 中式家常 · 清蒸快手 · 10 分钟搞定
+title: 榨菜心
+accent: 蒸牛肉
+subtitle: 五花仔薄切提前按通用嫩牛肉处理法腌制，加入一包榨菜心和姜丝抓拌均匀，平铺上锅蒸。蒸菜秘诀是火大水多气足，出锅撒一点葱段，十分钟就能搞定一道菜。
+meta:
+- k: 主料
+  v: 牛肉（五花仔） · 榨菜心
+- k: 蒸制
+  v: 铜盘约 3 分，陶瓷盘约多 1 分
+- k: 份量
+  v: 适量
+- k: 总时长
+  v: 约 10 分钟
+credit: 整理自 馬蹄廚房 / Martin's Cuisine · <a href="https://youtu.be/HlSWuAQkNqk">《10道经典牛肉食谱，肉质嫩滑鲜香下饭！beef recipes》</a>。依据视频音频转录整理；视频未给出精确克数和比例，食材统一写「适量」，不作推测。
+ingredients:
+- icon: 🥩
+  head: 主料
+  items:
+  - name: 牛肉
+    opt: 五花仔，逆纹切薄片（约 2 mm 以内）
+    qty: 适量
+  - name: 榨菜心
+    opt: 一包
+    qty: 1 包
+  - name: 姜丝
+    qty: 适量
+  - name: 葱段
+    opt: 出锅撒点缀
+    qty: 适量
+- icon: 🧂
+  head: 牛肉腌料 · 通用嫩牛肉处理法
+  items:
+  - name: 糖
+    qty: 适量
+  - name: 蚝油
+    qty: 适量
+  - name: 生抽
+    qty: 适量
+  - name: 胡椒粉
+    qty: 适量
+  - name: 清水
+    qty: 适量
+  - name: 生粉
+    qty: 适量
+  - name: 花生油
+    opt: 最后封面，防止水分蒸发
+    qty: 适量
+phases:
+- tag: 第一步
+  title: 腌牛肉，拌入榨菜心姜丝
+  note: 这道菜不需要提前煎牛肉，腌好直接上锅蒸。
+  steps:
+  - prep: beef-general
+    params:
+      part: 五花仔
+      extra_prep: ''
+      rest: 提前腌制，视频未给出具体时间
+      after: 腌好后不需要先煎，直接进行下一步。
+  - 上锅蒸之前，加入<b>一包榨菜心和一点姜丝</b>，与腌好的牛肉<b>全部抓拌均匀</b>，平铺到盘子上。
+- tag: 第二步
+  title: 大火蒸熟，撒葱出锅
+  note: 蒸菜秘诀：火大水多气足。铜盘导热好，陶瓷盘要多蒸一会。
+  steps:
+  - 上锅<b>大火蒸</b>，蒸菜秘诀是<b>火大水多气足</b>。用<b>铜盘</b>导热好，约 <b>3 分钟</b>出炉；<b>陶瓷盘</b>导热较慢，约多蒸 <b>1 分钟</b>。
+  - 出锅后撒一点<b>葱段</b>即可。
+tips:
+  title: 厨房备忘
+  lead: 来自视频的实用提示
+  items:
+  - title: 蒸菜秘诀：火大水多气足
+    body: 保证蒸锅里<b>大火、充足水量、充足蒸汽</b>，才能在短时间内把薄切牛肉蒸熟入味。
+  - title: 盘具影响蒸制时间
+    body: <b>铜盘导热好</b>，约 3 分钟即可；换成<b>陶瓷盘</b>导热较慢，要多蒸约 1 分钟，具体以食材熟透为准。
+  - title: 十分钟搞定一道菜
+    body: 牛肉提前腌好、榨菜心和姜丝一起拌匀铺盘，上锅蒸几分钟即成，<b>快手又省事</b>。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 较友好 · 高蛋白，脂肪视部位而定
+  body:
+  - p: 清蒸不额外加油，整道菜<b>烹调用油量低</b>；牛肉提供蛋白质，脂肪含量取决于五花仔这个部位本身的肥瘦比例。
+  - p: 榨菜心本身带咸味，<b>钠含量可能偏高</b>，吃的时候不需要额外加盐。
+  - micro: 视频未提供营养数据，以上为基于食材和做法的定性判断，仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 可分装 · 复热方便
+  body:
+  - p: 清蒸菜本身<b>适合提前做好分装</b>，复热只需回蒸或微波，操作简单，风味变化也不大。
+  - facts:
+    - k: 最佳赏味
+      v: 蒸好即吃，次日复热也不错
+    - k: 剩菜安排
+      v: 冷藏可存 1–2 天
+    - k: 冷冻口感
+      v: 可冷冻，但牛肉口感会变硬一些
+    - k: 复热
+      v: 回蒸或微波至热透即可
+  - p: 分装浅盒，<b>2 小时内冷藏</b>；炎热环境超过 <span class="temp">32°C / 90°F</span> 时，缩短至 1 小时内。冰箱保持 <span class="temp">4°C / 40°F</span> 以下。微波复热中途翻拌，中心达到 <span class="temp">74°C / 165°F</span>。
+  - micro: 冷藏天数与冷冻建议是本页的口感判断；冷藏与微波复热参考 <a href="https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety">FoodSafety.gov 食品安全指引</a>，不属于原视频内容。
+foot: |-
+  做法来源 · 馬蹄廚房 / Martin's Cuisine · <a href="https://youtu.be/HlSWuAQkNqk">《10道经典牛肉食谱，肉质嫩滑鲜香下饭！beef recipes》</a><br/>
+      依据视频音频转录（AssemblyAI）整理；视频未给出精确克数和比例，食材统一写「适量」，不作推测。
+card:
+  emoji: 🍲
+  kicker: 牛肉 · 中式清蒸 · 10 分钟搞定
+  title: 榨菜心蒸牛肉
+  desc: 五花仔腌好后拌入一包榨菜心和姜丝平铺，大火蒸三四分钟即可，出锅撒葱段，十分钟搞定一道菜。
+  tags:
+  - 牛肉
+  - 中式
+  - 快手
+  - 主菜
+  fit:
+    text: 健身 · 较友好，清蒸少油
+  prep:
+    text: 备餐 · 可分装，复热方便
+  time: 约 10m
+  timeKind: 含蒸制

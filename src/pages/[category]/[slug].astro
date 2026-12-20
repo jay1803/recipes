@@ -1,0 +1,91 @@
+---
+import { getCollection, type CollectionEntry } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Lens from '../../components/Lens.astro';
+import { preparationSteps } from '../../lib/preparations';
+
+export async function getStaticPaths() {
+  const recipes = await getCollection('recipes');
+  return recipes.map((recipe) => {
+    const [category, slug] = recipe.id.split('/');
+    return { params: { category, slug }, props: { recipe } };
+  });
+}
+
+interface Props { recipe: CollectionEntry<'recipes'> }
+const r = Astro.props.recipe.data;
+const steps = (list: typeof r.phases[number]['steps']) =>
+  list.flatMap((step) => typeof step === 'string' ? [step] : preparationSteps(step.prep, step.params));
+// 只有带变体标记的菜谱（勃艮第红酒炖牛肉）需要展开脚本
+const hasVariants = r.phases.some((phase) => phase.steps.some((step) => typeof step === 'string' && step.includes('class="alt"')));
+---
+<Base title={r.pageTitle} prefix="../" reminders>
+  <a class="back" href="../index.html">← 返回菜谱合集</a>
+
+  <header class="hero">
+    <div class="eyebrow" set:html={r.eyebrow} />
+    <h1 class="title"><Fragment set:html={r.title} /><br><span class="accent" set:html={r.accent} /></h1>
+    <p class="subtitle" set:html={r.subtitle} />
+    <div class="meta-strip">
+      {r.meta.map((m) => <div class="meta-item"><span class="k" set:html={m.k} /><span class="v" set:html={m.v} /></div>)}
+    </div>
+    <p class="credit" set:html={r.credit} />
+  </header>
+
+  <div class="body-grid">
+    <aside class="ingredients">
+      {r.ingredients.map((block) => (
+        <div class="ing-block">
+          <div class="ing-head"><span class="ico">{block.icon}</span> <Fragment set:html={block.head} /></div>
+          <ul class="ing-list">
+            {block.items.map((item) => (
+              <li><span class="name"><Fragment set:html={item.name} />{item.opt && <> <span class="opt" set:html={item.opt} /></>}</span><span class="qty" set:html={item.qty} /></li>
+            ))}
+          </ul>
+          {block.note && <p class="micro" set:html={block.note} />}
+        </div>
+      ))}
+    </aside>
+
+    <main class="steps">
+      {r.legend && <p class="alt-legend" set:html={r.legend} />}
+      {r.phases.map((phase) => (
+        <div class="phase">
+          <span class="phase-tag" set:html={phase.tag} />
+          <h2 set:html={phase.title} />
+          <p class="note" set:html={phase.note} />
+          <ol class="step-list">
+            {steps(phase.steps).map((step) => <li set:html={step} />)}
+          </ol>
+        </div>
+      ))}
+    </main>
+  </div>
+
+  <section class="tips">
+    <h2 set:html={r.tips.title} />
+    <p class="lead" set:html={r.tips.lead} />
+    <div class="tip-grid">
+      {r.tips.items.map((tip) => <div class="tip"><h3 set:html={tip.title} /><p set:html={tip.body} /></div>)}
+    </div>
+  </section>
+
+  {r.bonus && <section class="bonus" set:html={r.bonus} />}
+
+  <div class="lens-row">
+    <Lens kind="fitness" lens={r.fitness} />
+    <Lens kind="prep" lens={r.prep} />
+  </div>
+
+  <footer class="foot" set:html={r.foot} />
+
+  {hasVariants && <script is:inline slot="after">
+  document.querySelectorAll('.alt').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var panel = btn.nextElementSibling;
+      var open = panel.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+  </script>}
+</Base>

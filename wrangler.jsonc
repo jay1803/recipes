@@ -1,0 +1,18 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  // 静态站：页面都在 dist/。src/worker/index.js 只处理找不到文件的请求（目录地址补 index.html）。
+  "name": "recipes-maxoxo-me",
+  "main": "src/worker/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./dist",
+    // 网址保持迁移前的 /{类别}/{文件名}.html，不做去扩展名的跳转：
+    // service worker 预缓存的就是这些地址，跳转后的响应不能用于离线导航。
+    "html_handling": "none",
+    "not_found_handling": "none",
+    "binding": "ASSETS"
+  },
+  // 切换域名（recipes.maxoxo.me 绑到这个 Worker）要 Max 确认后再加 routes。
+  "workers_dev": true,
+  "preview_urls": true
+}

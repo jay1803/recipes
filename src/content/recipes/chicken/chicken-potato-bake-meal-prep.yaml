@@ -1,0 +1,151 @@
+order: 3
+pageTitle: 奶油鸡肉土豆焗烤备餐
+eyebrow: 法式家常 · 备餐正餐 · 6 人份
+title: 奶油鸡肉
+accent: 土豆焗烤备餐
+subtitle: 鸡腿肉先煎去多余水分，土豆薄切叠层，浇上蒜香奶油奶酪酱，覆铺马苏里拉和帕玛森进烤箱烤到金黄冒泡。静置十分钟再切，才能切出干净利落的一份份。
+meta:
+- k: 准备
+  v: 25 分
+- k: 烹饪
+  v: 45 分
+- k: 总计
+  v: 约 1 小时 10 分
+- k: 产量
+  v: 6 份
+credit: 改编自 Chef Jack Ovens · <a href="https://chefjackovens.com/chicken-potato-bake-meal-prep/">Chicken Potato Bake Meal Prep</a>
+ingredients:
+- icon: 🍗
+  head: 鸡肉
+  items:
+  - name: 鸡腿肉
+    opt: 去骨去皮，切块
+    qty: 900 g
+  - name: 蒜粉
+    qty: 4 g
+  - name: 橄榄油
+    qty: 5 ml
+  - name: 盐 · 黑胡椒
+    qty: 适量
+- icon: 🥔
+  head: 土豆
+  items:
+  - name: 全能型土豆
+    opt: 切薄片
+    qty: 1 kg
+  - name: 盐 · 黑胡椒
+    qty: 适量
+- icon: 🥫
+  head: 奶油酱
+  items:
+  - name: 浓稠鲜奶油
+    qty: 300 ml
+  - name: 低脂奶油奶酪
+    qty: 150 g
+  - name: 大蒜
+    opt: 擦泥
+    qty: 3 瓣
+  - name: 烟熏红椒粉
+    qty: 2 g
+  - name: 盐 · 黑胡椒
+    qty: 适量
+- icon: 🧀
+  head: 芝士顶层
+  items:
+  - name: 马苏里拉芝士
+    opt: 擦碎
+    qty: 120 g
+  - name: 帕玛森芝士
+    opt: 擦碎
+    qty: 40 g
+- icon: 🌿
+  head: 装盘
+  items:
+  - name: 扁叶欧芹
+    opt: 切碎
+    qty: 适量
+phases:
+- tag: 第一步
+  title: 预处理鸡肉与土豆
+  note: 鸡肉不要煎熟，只求逼出多余水分，避免焗烤出水。
+  steps:
+  - 预热烤箱至 <span class="temp">200°C（400°F）</span>热风。
+  - 鸡肉用盐、黑胡椒、蒜粉调味，热油中大火煎 3–4 分钟至微微上色、多余水分蒸发，<b>不要完全煎熟</b>，取出并倒掉多余汤汁。
+  - 土豆<b>切成薄而均匀</b>的片，拌少许盐。
+- tag: 第二步
+  title: 调奶油酱 · 分层叠放
+  note: 分两层叠放，确保每一层都覆盖到奶油酱，受热才均匀。
+  steps:
+  - 鲜奶油、奶油奶酪、蒜泥、黑胡椒、烟熏红椒粉<b>搅打至顺滑</b>。
+  - 烤盘中先铺一半土豆，接着一半鸡肉，浇一半奶油酱抹匀；重复铺第二层土豆、鸡肉和奶油酱，确保完全覆盖。
+- tag: 第三步
+  title: 烘烤 · 静置分装
+  note: 出炉后一定要静置，切早了会散掉不成形。
+  steps:
+  - 锡纸<b>密封覆盖</b>，烤 30 分钟。揭去锡纸，撒马苏里拉和帕玛森，不覆盖再烤 15 分钟至金黄冒泡、鸡肉熟透中心达 <span class="temp">74°C（165°F）</span>。
+  - 出炉后<b>静置 10–15 分钟</b>定型，再切分成 6 份，撒欧芹碎收尾。
+tips:
+  title: 厨房备忘
+  lead: 来自原作者的实用提示
+  items:
+  - title: 土豆切薄且均匀
+    body: 用切片器能更省力，也保证每片受热一致、同时熟透。
+  - title: 鸡肉先煎去水
+    body: 不需要煎熟，只要逼出多余水分，否则焗烤过程中会渗出汤汁让土豆软烂发水。
+  - title: 出炉必须静置
+    body: 整份焗烤需要完整的 10–15 分钟定型，切早了会直接散开，耐心等一等切出来才干净利落。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 中等 · 蛋白够但奶油脂肪不低
+    level: mid
+  body:
+  - p: 每份（422 g）<b>605 大卡、45 g 蛋白质</b>，脂肪 31.7 g 里近一半是饱和脂肪，主要来自鲜奶油、奶油奶酪和两种芝士，属于偏丰盛的"周末犒赏型"焗烤而非日常轻食。
+  - macros:
+    - v: '605'
+      k: 大卡
+    - v: 45 g
+      k: 蛋白质
+    - v: 31.7 g
+      k: 脂肪
+    - v: 34.7 g
+      k: 碳水
+  - p: 钠含量约 615 mg/份中等，膳食纤维 3.7 g 不算高；训练日搭配沙拉一起吃能平衡这道菜偏重的脂肪密度。
+  - micro: 数据来自原菜谱营养表（每份约 422 g），仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 中等 · 不建议冷冻
+    level: low
+  body:
+  - p: 冷藏保存表现不错，但原作者明确不建议冷冻——奶油土豆焗烤解冻后质地会变水变粉，不适合长期囤货。
+  - facts:
+    - k: 冷藏
+      v: 约 4 天，放凉后再封盖
+    - k: 冷冻
+      v: 不建议
+    - k: 复热
+      v: 微波 2–3 分钟，中途搅拌
+    - k: 脆顶复热
+      v: 烤箱 180°C 10–12 分钟
+  - p: 适合当周内吃完的备餐菜，不建议做太多囤进冰箱；想要表面重新变脆，用烤箱复热比微波效果更好。
+  - micro: 保存建议来自原菜谱。
+foot: 做法来源 · Chef Jack Ovens《Chicken Potato Bake Meal Prep》 · <a href="https://chefjackovens.com/chicken-potato-bake-meal-prep/">chefjackovens.com/chicken-potato-bake-meal-prep</a>
+card:
+  emoji: 🥔
+  kicker: 鸡肉 · 法式家常 · 6 人
+  title: 奶油鸡肉土豆焗烤备餐
+  desc: 鸡腿肉煎去水分，土豆薄切叠层浇蒜香奶油奶酪酱，覆芝士烤到金黄冒泡，静置定型后切出干净一份份。
+  tags:
+  - 鸡肉
+  - 法式
+  fit:
+    text: 健身 · 蛋白够，奶油脂肪不低
+    level: mid
+  prep:
+    text: 备餐 · 中等，不建议冷冻
+    level: low
+  time: 1h 10m
+  timeKind: 烘烤
