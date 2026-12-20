@@ -7,6 +7,8 @@ import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 
 const TEMPLATE = new URL('./sw-template.js', import.meta.url);
+// 菜谱类别 = src/content/recipes 下的文件夹；只有这些文件夹里的页面计入菜谱数量。
+const CONTENT = new URL('../content/recipes/', import.meta.url);
 // 不预缓存：service worker 自己，以及只给托管平台看的配置文件。
 const SKIP = new Set(['sw.js', '_headers', '_redirects', '.assetsignore']);
 
@@ -20,18 +22,20 @@ async function walk(dir, base = dir) {
   return out;
 }
 
-/** Order: the home page first, then shared assets, recipes and technique pages. */
-function rank(file) {
+/** Order: the home page first, then shared assets, recipes and other pages. */
+function rank(file, categories) {
   if (file === 'index.html') return 0;
-  if (!file.includes('/') || !file.endsWith('.html')) return 1;
-  return file.startsWith('techniques/') ? 3 : 2;
+  if (!file.endsWith('.html')) return 1;
+  return categories.has(file.split('/')[0]) && file.split('/').length === 2 ? 2 : 3;
 }
 
 /** sw.js source for a built site, without writing it. */
 export async function serviceWorker(dist) {
+  const categories = new Set((await readdir(CONTENT, { withFileTypes: true }))
+    .filter((entry) => entry.isDirectory()).map((entry) => entry.name));
   const files = (await walk(dist)).filter((file) => !SKIP.has(file))
-    .sort((a, b) => rank(a) - rank(b) || (a < b ? -1 : a > b ? 1 : 0));
-  const recipes = files.filter((file) => rank(file) === 2);
+    .sort((a, b) => rank(a, categories) - rank(b, categories) || (a < b ? -1 : a > b ? 1 : 0));
+  const recipes = files.filter((file) => rank(file, categories) === 2);
   const template = await readFile(TEMPLATE, 'utf8');
   const digest = createHash('sha256').update(template);
   for (const file of files) digest.update(file + '\0').update(await readFile(path.join(dist, file))).update('\0');

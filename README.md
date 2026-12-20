@@ -8,7 +8,7 @@
 
 ## 特色
 
-- **50 道菜谱**，覆盖牛 / 鸡 / 猪 / 羊 / 鱼海鲜 / 蔬菜六大类。
+- **55 道菜谱**，覆盖牛 / 鸡 / 猪 / 羊 / 鱼海鲜 / 蔬菜六大类。
 - **每道菜两个实用视角**（页面底部并排显示）：
   - 💪 **健身视角** —— 宏量营养判断（热量 / 蛋白 / 脂肪 / 碳水），落在「日常 vs 偶尔」维度，不简单贴「能不能吃」的标签。
   - 🥡 **备餐友好度** —— 能否一次做、冷藏 / 冷冻、分批吃，附保存时间速查。
@@ -122,7 +122,7 @@ npm run preview    # 用 wrangler 在本地按 Cloudflare 的方式提供 dist/
 
 ## 离线阅读与安装
 
-1. 联网访问 [recipes.maxoxo.me](https://recipes.maxoxo.me)，保持页面打开，等状态显示「已保存 50 道菜谱，可离线阅读」。从任意菜谱页打开也会保存整个合集。
+1. 联网访问 [recipes.maxoxo.me](https://recipes.maxoxo.me)，保持页面打开，等状态显示「已保存 55 道菜谱，可离线阅读」。从任意菜谱页打开也会保存整个合集。
 2. iPhone / iPad：在 Safari 分享菜单中选择「添加到主屏幕」，如有「作为网页 App 打开」选项，请开启。Android / 电脑：点击出现的「安装菜谱合集」按钮，或使用浏览器菜单中的安装选项。
 3. 无网络时打开主屏幕上的菜谱合集或浏览器中原来的地址，即可筛选和阅读全部已保存的菜谱。不安装也可以离线阅读。
 
@@ -162,7 +162,7 @@ npm run preview    # 用 wrangler 在本地按 Cloudflare 的方式提供 dist/
 
 ## 部署
 
-推送到 `main` 后，Cloudflare Workers Builds 构建（`npm run build`）并部署 `dist/`（配置见 `wrangler.jsonc`）；其他分支和 PR 会得到预览地址。
+推送到 `main` 后，Cloudflare Workers Builds 构建（`npm run build`）并部署 `dist/`（配置见 `wrangler.jsonc`）；其他分支和 PR 会得到预览地址。构建用的 Node 版本由 `.node-version` 指定（Astro 7 需要 22.23 以上）。
 
 ## 设计约定
 

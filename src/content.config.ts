@@ -67,7 +67,8 @@ const recipes = defineCollection({
     // 双视角必填
     fitness: lens(['lean', 'mid', 'rich']),
     prep: lens(['low']),
-    foot: z.string(),
+    // 页脚：原始出处链接
+    foot: html,
     card: z.object({
       emoji: z.string(),
       kicker: html,
