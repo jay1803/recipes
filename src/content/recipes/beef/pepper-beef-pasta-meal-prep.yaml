@@ -1,0 +1,148 @@
+order: 13
+pageTitle: 黑椒牛肉奶油意面
+eyebrow: 意式融合 · 备餐正餐 · 5 人份
+title: 黑椒牛肉
+accent: 奶油意面
+subtitle: 瘦牛肉糜煎到焦香收干，番茄膏炒出深度，鲜奶油与黑椒收成浓郁酱汁，离火拌帕玛森。三十五分钟一锅出五份，冷藏后风味依然扎实。
+meta:
+- k: 准备
+  v: 15 分
+- k: 烹饪
+  v: 20 分
+- k: 总计
+  v: 35 分
+- k: 产量
+  v: 5 份
+credit: 改编自 Chef Jack Ovens · <a href="https://chefjackovens.com/pepper-beef-pasta-meal-prep/">Pepper Beef Pasta Meal Prep</a>
+ingredients:
+- icon: 🥩
+  head: 牛肉
+  items:
+  - name: 牛肉糜
+    opt: 脂肪 10%
+    qty: 750 g
+  - name: 橄榄油
+    qty: 15 ml
+  - name: 盐 · 黑胡椒
+    qty: 适量
+- icon: 🍝
+  head: 意面
+  items:
+  - name: 笔尖面或螺旋面
+    qty: 300 g
+  - name: 盐水
+    opt: 煮面用
+    qty: 适量
+- icon: 🥫
+  head: 黑椒奶油酱
+  items:
+  - name: 黄洋葱
+    opt: 切丁
+    qty: 1 个
+  - name: 大蒜
+    opt: 切碎
+    qty: 3 瓣
+  - name: 番茄膏
+    qty: 15 g
+  - name: 牛高汤
+    qty: 300 ml
+  - name: 浓稠鲜奶油
+    qty: 180 ml
+  - name: 烟熏或甜红椒粉
+    qty: 2 g
+  - name: 帕玛森芝士
+    opt: 擦碎
+    qty: 40 g
+  - name: 盐 · 黑胡椒
+    qty: 适量
+- icon: 🌿
+  head: 装盘
+  items:
+  - name: 扁叶欧芹
+    opt: 切碎
+    qty: 适量
+phases:
+- tag: 第一步
+  title: 煮面 · 煎牛肉糜
+  note: 面煮到刚过八分熟，后面还会在酱汁里继续吸收煮透。
+  steps:
+  - 大锅盐水煮沸，意面煮至<b>刚过八分熟</b>，捞出沥干备用。
+  - 宽平底锅中大火加热橄榄油，牛肉糜调味后下锅<b>煎 5–6 分钟</b>，边煎边打散，煮至水分蒸发、开始焦糖化，中心温度达 <span class="temp">71°C（160°F）</span>。
+- tag: 第二步
+  title: 炒香底料 · 收酱
+  note: 番茄膏要单独炒出深色再加高汤，风味才够厚。
+  steps:
+  - 加洋葱和大蒜炒 2–3 分钟至软出香，拌入番茄膏<b>炒 1–2 分钟</b>加深风味。
+  - 倒入牛高汤煮 3–4 分钟略微收汁，转小火加入鲜奶油、现磨黑胡椒和红椒粉，搅匀<b>煮 2–3 分钟</b>至浓稠。
+- tag: 第三步
+  title: 拌面 · 分装
+  note: 帕玛森一定要离火加，锅太热芝士会结块而不是融化。
+  steps:
+  - 煮好的意面倒入酱汁锅拌匀，让每根面条都裹上酱，离火拌入帕玛森至完全融化光亮。
+  - 分装进 5 个容器，撒欧芹碎收尾。
+tips:
+  title: 厨房备忘
+  lead: 来自原作者的实用提示
+  items:
+  - title: 牛肉别急着动
+    body: 让水分先充分蒸发，牛肉边缘开始焦糖化，是这道酱汁风味深度的来源。
+  - title: 番茄膏单独炒香
+    body: 先炒一两分钟让番茄膏本身的甜味和酸味转化，再加高汤，风味会比直接下锅深很多。
+  - title: 芝士离火拌
+    body: 锅太热时加帕玛森容易结块而不是顺滑融化，离火操作才能保证酱汁质地。
+  - title: 面煮到八分熟
+    body: 意面留一点硬芯捞出，接下来在酱汁里坐一会会继续吸汁变软，避免分装后过软。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 中等 · 蛋白足但奶油带来较多脂肪
+    level: mid
+  body:
+  - p: 每份（350 g）<b>617 大卡、45.2 g 蛋白质</b>，脂肪 26.6 g 里近一半是饱和脂肪，主要来自鲜奶油和帕玛森。适合当训练日的浓郁正餐，不建议天天当主力选择。
+  - macros:
+    - v: '617'
+      k: 大卡
+    - v: 45.2 g
+      k: 蛋白质
+    - v: 26.6 g
+      k: 脂肪
+    - v: 50.7 g
+      k: 碳水
+  - p: 钠含量约 382 mg/份不算高，是这道菜的优点；主要取舍点在奶油和芝士带来的饱和脂肪，可视训练强度调整频率。
+  - micro: 数据来自原菜谱营养表（每份约 350 g），仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 高 · 整锅拌好也稳
+  body:
+  - p: 奶油酱裹住意面后不容易分离，是这批意面型菜谱里同样"整锅拌好直接分装"的一道，冷藏几天风味依然扎实。
+  - facts:
+    - k: 冷藏
+      v: 约 4 天，放凉后再封盖
+    - k: 冷冻
+      v: 约 2 个月
+    - k: 复热
+      v: 微波 2–3 分钟，中途搅拌
+    - k: 复热提示
+      v: 面偏干可加点水松弛酱汁
+  - p: 解冻建议冷藏室过夜再复热；面条如果吸汁变干，复热前补一点水能让奶油酱重新变顺滑。
+  - micro: 保存建议来自原菜谱。
+foot: 做法来源 · Chef Jack Ovens《Pepper Beef Pasta Meal Prep》 · <a href="https://chefjackovens.com/pepper-beef-pasta-meal-prep/">chefjackovens.com/pepper-beef-pasta-meal-prep</a>
+card:
+  emoji: 🍝
+  kicker: 牛肉 · 意式融合 · 5 人
+  title: 黑椒牛肉奶油意面
+  desc: 牛肉糜煎到焦香收干，番茄膏炒出深度，鲜奶油黑椒收成浓郁酱汁，离火拌帕玛森，冷藏后风味依然扎实。
+  tags:
+  - 牛肉
+  - 快手
+  - 主菜
+  fit:
+    text: 健身 · 蛋白足，奶油带来较多脂肪
+    level: mid
+  prep:
+    text: 备餐 · 高，整锅拌好也稳
+  time: 35m
+  timeKind: 快手

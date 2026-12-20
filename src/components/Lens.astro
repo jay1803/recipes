@@ -1,0 +1,16 @@
+---
+interface Block { p?: string; micro?: string; macros?: { v: string; k: string }[]; facts?: { k: string; v: string }[] }
+interface Props {
+  kind: 'fitness' | 'prep';
+  lens: { icon: string; title: string; verdict: { text: string; level?: string }; body: Block[] };
+}
+const { kind, lens } = Astro.props;
+---
+<section class={kind}>
+  <div class="lens-top"><span class="ico">{lens.icon}</span><h2>{lens.title}</h2><span class:list={['lens-verdict', lens.verdict.level]} set:html={lens.verdict.text} /></div>
+  {lens.body.map((block) =>
+    block.p !== undefined ? <p set:html={block.p} />
+    : block.micro !== undefined ? <p class="micro" set:html={block.micro} />
+    : block.macros ? <div class="macro-row">{block.macros.map((m) => <div class="macro"><div class="mv" set:html={m.v} /><div class="mk" set:html={m.k} /></div>)}</div>
+    : <ul class="prep-facts">{block.facts!.map((f) => <li><span class="pk" set:html={f.k} /><span class="pv" set:html={f.v} /></li>)}</ul>)}
+</section>

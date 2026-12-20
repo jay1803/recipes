@@ -1,0 +1,143 @@
+order: 9
+pageTitle: 姜葱炒牛肉
+eyebrow: 中式家常 · 三分钟快炒 · 份量适量
+title: 姜葱
+accent: 炒牛肉
+subtitle: 牛肉按通用嫩牛肉处理法腌好、煎至五六成熟，葱白连姜先爆香，牛肉回锅蘸一点米酒翻炒，淋淀粉水勾芡，最后撒葱绿兜匀，整个合炒过程不超过三分钟。
+meta:
+- k: 主料
+  v: 牛肉 · 姜 · 葱
+- k: 合炒时长
+  v: 不超过 3 分钟
+- k: 份量
+  v: 适量
+- k: 时长
+  v: 未核实
+credit: 整理自 馬蹄廚房 / Martin's Cuisine · <a href="https://youtu.be/HlSWuAQkNqk">《10道经典牛肉食谱，肉质嫩滑鲜香下饭！beef recipes》</a>。依据视频音频转录整理；视频未给出精确克数和比例，食材统一写「适量」，不作推测。
+ingredients:
+- icon: 🥩
+  head: 主料
+  items:
+  - name: 牛肉
+    opt: 选吊龙、雪花、肥胼或花仔等嫩牛肉部位，逆纹切薄片（约 2 mm 以内）
+    qty: 适量
+  - name: 姜
+    opt: 切片，与葱白同炒
+    qty: 适量
+  - name: 葱
+    opt: 葱白与葱绿分开
+    qty: 适量
+- icon: 🧂
+  head: 牛肉腌料 · 通用嫩牛肉处理法
+  items:
+  - name: 糖
+    qty: 适量
+  - name: 蚝油
+    qty: 适量
+  - name: 生抽
+    qty: 适量
+  - name: 胡椒粉
+    qty: 适量
+  - name: 清水
+    qty: 适量
+  - name: 生粉
+    qty: 适量
+  - name: 花生油
+    opt: 最后封面，防止水分蒸发
+    qty: 适量
+- icon: 🍶
+  head: 合炒调味
+  items:
+  - name: 米酒
+    opt: 牛肉回锅时蘸入
+    qty: 适量
+  - name: 淀粉水
+    opt: 勾芡用
+    qty: 适量
+phases:
+- tag: 第一步
+  title: 腌牛肉，切配姜葱
+  note: 牛肉薄切快腌，是这道菜嫩滑的根本。
+  steps:
+  - prep: beef-general
+    params:
+      part: 吊龙、雪花、肥胼或花仔
+      extra_prep: ''
+      rest: 按需腌制，视频未给出具体时间
+      after: 后续下锅煎至五六成熟盛出，爆香姜葱后回锅合炒。
+  - 把<b>葱白和葱绿分开</b>，姜切片备用。
+- tag: 第二步
+  title: 牛肉煎至五六成熟
+  note: 牛肉切得很薄，加热一定要快，先摊平受热均匀再翻面。
+  steps:
+  - prep: batch-beef
+    params:
+      heat: 热锅放油，烧热
+      oil: 下腌好的牛肉
+      method: 先摊平受热均匀，再翻面煎至两面焦香、约五六成熟
+      done: 随即
+      after: 爆香姜葱后回锅合炒，不用等到全熟。
+- tag: 第三步
+  title: 姜葱爆香，牛肉回锅勾芡
+  note: 整个合炒过程不超过三分钟，动作要快。
+  steps:
+  - 锅中<b>葱白连同姜片先下锅炒出香味</b>。
+  - 牛肉<b>回锅</b>，蘸一点<b>米酒</b>继续翻炒均匀。
+  - 淋入少许<b>淀粉水勾芡</b>，最后撒上<b>葱绿</b>，兜匀出锅。整个过程<b>不超过三分钟</b>。
+tips:
+  title: 厨房备忘
+  lead: 来自视频的实用提示
+  items:
+  - title: 简单处理也很好吃
+    body: 牛肉处理得当，简简单单用姜葱炒一下就很好吃，不需要复杂配料。
+  - title: 葱白葱绿分开用
+    body: 葱白连姜一起爆香打底，葱绿留到最后撒，保留香气和颜色。
+  - title: 合炒动作要快
+    body: 牛肉已经提前煎到五六成熟，回锅合炒<b>不超过三分钟</b>，避免二次加热过头变老。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 较友好 · 高蛋白，脂肪视部位而定
+    level: lean
+  body:
+  - p: 这道菜主料几乎只有牛肉、姜葱，<b>高蛋白、低碳水</b>，脂肪含量取决于所选牛肉部位（吊龙偏瘦，肥胼脂肪更高）。
+  - p: 调味简单，<b>钠含量相对可控</b>，适合日常配饭。
+  - micro: 视频未提供营养数据，以上为基于食材和做法的定性判断，仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 可分装 · 复热味道依然不错
+  body:
+  - p: 做法简单、调味清淡，<b>适合提前做好分装</b>；牛肉复热后口感会稍微变紧实，但整体风味不受太大影响。
+  - facts:
+    - k: 最佳赏味
+      v: 炒好即吃，次日复热也不错
+    - k: 剩菜安排
+      v: 冷藏可存 1–2 天
+    - k: 冷冻口感
+      v: 可冷冻，但牛肉口感会变硬一些
+    - k: 复热
+      v: 小火或微波加热至热透即可
+  - p: 分装浅盒，<b>2 小时内冷藏</b>；炎热环境超过 <span class="temp">32°C / 90°F</span> 时，缩短至 1 小时内。冰箱保持 <span class="temp">4°C / 40°F</span> 以下。微波复热中途翻拌，中心达到 <span class="temp">74°C / 165°F</span>。
+  - micro: 冷藏天数与冷冻建议是本页的口感判断；冷藏与微波复热参考 <a href="https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety">FoodSafety.gov 食品安全指引</a>，不属于原视频内容。
+foot: |-
+  做法来源 · 馬蹄廚房 / Martin's Cuisine · <a href="https://youtu.be/HlSWuAQkNqk">《10道经典牛肉食谱，肉质嫩滑鲜香下饭！beef recipes》</a><br/>
+      依据视频音频转录（AssemblyAI）整理；视频未给出精确克数和比例，食材统一写「适量」，不作推测。
+card:
+  emoji: 🥩
+  kicker: 牛肉 · 中式快炒 · 份量适量
+  title: 姜葱炒牛肉
+  desc: 牛肉煎至五六成熟，葱白连姜先爆香，牛肉回锅蘸米酒勾芡，撒葱绿兜匀，整个合炒不超过三分钟。
+  tags:
+  - 牛肉
+  - 中式
+  - 快手
+  - 主菜
+  fit:
+    text: 健身 · 较友好，高蛋白脂肪视部位
+  prep:
+    text: 备餐 · 可分装，复热味道不错
+  time: 时长未核实
+  timeKind: 做法记录

@@ -1,0 +1,169 @@
+order: 14
+pageTitle: 照烧海鲜酱牛肉备餐碗
+eyebrow: 中式快炒 · 备餐正餐 · 5 人份
+title: 照烧海鲜酱
+accent: 牛肉备餐碗
+subtitle: 牛肉用生粉小苏打嫩化后大火分批煎香，裹进海鲜酱、蚝油和蜂蜜调出的浓稠酱汁，配一锅茉莉香米饭，二十分钟出锅、五份管一周。
+meta:
+- k: 准备
+  v: 20 分
+- k: 烹饪
+  v: 15 分
+- k: 总计
+  v: 35 分
+- k: 产量
+  v: 5 份
+credit: 改编自 Chef Jack Ovens · <a href="https://chefjackovens.com/sticky-hoisin-beef-bowls/">Sticky Hoisin Beef Bowls</a>
+ingredients:
+- icon: 🥩
+  head: 牛肉
+  items:
+  - name: 牛臀肉或西冷
+    opt: 切薄片
+    qty: 800 g
+  - name: 中性油
+    qty: 15 ml
+  - name: 生抽
+    qty: 10 ml
+  - name: 玉米淀粉
+    qty: 2 g
+  - name: 小苏打
+    qty: 1 g
+  - name: 大蒜
+    opt: 擦泥
+    qty: 3 瓣
+  - name: 姜
+    opt: 擦泥
+    qty: 15 g
+- icon: 🥫
+  head: 海鲜酱汁
+  items:
+  - name: 海鲜酱（Hoisin）
+    qty: 60 g
+  - name: 生抽
+    qty: 30 ml
+  - name: 蚝油
+    qty: 15 ml
+  - name: 蜂蜜
+    qty: 20 g
+  - name: 芝麻油
+    qty: 5 ml
+  - name: 鸡高汤
+    qty: 30 ml
+  - name: 盐 · 白胡椒
+    qty: 适量
+- icon: 🍚
+  head: 米饭
+  items:
+  - name: 茉莉香米
+    opt: 洗净
+    qty: 300 g
+  - name: 鸡高汤
+    qty: 550 ml
+- icon: 🌿
+  head: 装盘
+  items:
+  - name: 葱花
+    qty: 适量
+  - name: 白芝麻
+    opt: 可选
+    qty: 适量
+phases:
+- tag: 第一步
+  title: 煮饭 · 腌牛肉
+  note: 用鸡高汤煮饭能让米饭本身也带一点鲜味底。
+  steps:
+  - prep: pot-rice
+    params:
+      liquid: 鸡高汤
+      seasoning: ''
+      rest: 12 分钟
+      during: ''
+      after: 打散备用
+  - prep: beef-soda
+    params:
+      extra: 、蒜姜泥
+      rest: 静置 10–15 分钟
+      after: 中性油留给煎炒。
+- tag: 第二步
+  title: 分批煎牛肉
+  note: 分批煎、别挤锅，才能真正煎出焦香。
+  steps:
+  - prep: batch-beef
+    params:
+      heat: 大锅或炒锅大火
+      oil: 下中性油
+      method: 分批煎至充分上色
+      done: 上色后
+      after: 不要挤锅，再做下方海鲜酱汁。
+- tag: 第三步
+  title: 收酱 · 分装
+  note: 酱汁要煮到能挂在勺背上的浓稠度，牛肉裹上去才不会汤汤水水。
+  steps:
+  - 锅内加入海鲜酱、生抽、蚝油、蜂蜜、芝麻油、黑胡椒和鸡高汤，搅匀后煮至微沸。
+  - 牛肉倒回酱汁中翻拌，<b>煮 2–3 分钟</b>至酱汁浓稠光亮、完全裹住牛肉。
+  - 米饭均匀分装进 5 个容器，铺上照烧牛肉，撒葱花和白芝麻收尾。
+tips:
+  title: 厨房备忘
+  lead: 来自原作者的实用提示
+  items:
+  - title: 小苏打+淀粉腌 10–15 分钟
+    body: 足够的静置时间能让牛肉更嫩，喷香锁汁，切勿省略这一步或缩短时间。
+  - title: 分批煎不挤锅
+    body: 牛肉挤在一起下锅会让锅温骤降变成蒸煮，分批煎才能保持焦香。
+  - title: 酱汁挂勺才算收好
+    body: 酱汁能挂在勺子背面、不轻易滑落，才是理想的浓稠度，这样牛肉裹上去才不会稀汤寡水。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 很友好 · 高蛋白适中脂肪
+    level: lean
+  body:
+  - p: 每份（380 g）<b>556 大卡、46 g 蛋白质</b>，脂肪 13 g 属于适中偏低，碳水主要来自米饭，是这批里性价比很高的一道日常正餐。
+  - macros:
+    - v: '556'
+      k: 大卡
+    - v: 46 g
+      k: 蛋白质
+    - v: 13 g
+      k: 脂肪
+    - v: 62.5 g
+      k: 碳水
+  - p: 钠含量约 866 mg/份中等水平，来自海鲜酱、生抽和蚝油的叠加，日常吃不需要再额外加盐。
+  - micro: 数据来自原菜谱营养表（每份约 380 g），仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 高 · 一次做一周
+  body:
+  - p: 浓稠的照烧酱本身就是天然的"防水防干"锁鲜层，米饭牛肉一起分装冷藏冷冻都表现稳定。
+  - facts:
+    - k: 冷藏
+      v: 约 4 天
+    - k: 冷冻
+      v: 约 2 个月
+    - k: 复热
+      v: 微波至滚烫，中途搅拌
+    - k: 解冻
+      v: 冷藏室过夜
+  - p: 冷冻后建议冷藏室过夜解冻再复热，微波时中途搅拌一次能让受热更均匀，酱汁不会局部结块。
+  - micro: 保存建议来自原菜谱。
+foot: 做法来源 · Chef Jack Ovens《Sticky Hoisin Beef Bowls》 · <a href="https://chefjackovens.com/sticky-hoisin-beef-bowls/">chefjackovens.com/sticky-hoisin-beef-bowls</a>
+card:
+  emoji: 🥡
+  kicker: 牛肉 · 中式快炒 · 5 人
+  title: 照烧海鲜酱牛肉备餐碗
+  desc: 牛肉嫩化分批煎香，裹进海鲜酱蚝油蜂蜜调的浓稠照烧酱，配鸡高汤煮的香米饭，性价比很高的日常正餐。
+  tags:
+  - 牛肉
+  - 快手
+  - 主菜
+  fit:
+    text: 健身 · 很友好，脂肪适中
+    level: lean
+  prep:
+    text: 备餐 · 高，一次做一周
+  time: 35m
+  timeKind: 快炒

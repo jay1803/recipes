@@ -4,7 +4,7 @@ const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
 
-const source = fs.readFileSync(path.join(__dirname, '../pwa.js'), 'utf8');
+const source = fs.readFileSync(path.join(__dirname, '../public/pwa.js'), 'utf8');
 const tick = () => new Promise((resolve) => setImmediate(resolve));
 
 function element() {

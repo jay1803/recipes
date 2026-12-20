@@ -4,120 +4,119 @@
 
 ## 项目是什么
 
-一个纯静态的中文菜谱合集网站，无构建步骤、无依赖、无 JavaScript 框架。
-入口是根目录的 `index.html`（菜谱索引），每道菜是一个独立的 HTML 页面，按食材主类别分文件夹存放。
+一个中文菜谱合集网站（recipes.maxoxo.me），用 Astro 生成纯静态页面，部署在 Cloudflare Workers。每道菜是一个 YAML 内容文件，构建成独立的 HTML 页面；页面不依赖前端框架、CDN 或外部字体。
 所有菜谱改编自 RecipeTin Eats、Adam Ragusea、Julia Child 等公开来源，页脚均注明出处链接。
 
 ## 目录结构
 
 ```
-recipes_site/
-├── index.html          ← 菜谱索引（首页），自带内嵌 <style>（卡片/标签样式，与菜谱页不同）
-├── styles.css          ← 全局共用样式，所有菜谱页都链接它
-├── AGENT.md            ← 本文件
-├── beef/               ← 牛肉
-├── chicken/            ← 鸡肉
-├── pork/               ← 猪肉
-├── lamb/               ← 羊肉
-└── seafood/            ← 鱼 / 海鲜
+src/
+├── content/recipes/{类别}/{文件名}.yaml   ← 每道菜一个文件 → /{类别}/{文件名}.html
+├── content.config.ts                     ← 菜谱字段 schema（必填项缺失时构建失败）
+├── pages/
+│   ├── index.astro                       ← 首页：卡片、计数、筛选都从内容生成；筛选分组在 FILTERS
+│   ├── [category]/[slug].astro           ← 菜谱详情页模板
+│   ├── techniques/*.astro                ← 公共步骤页（正文是手写 HTML）
+│   └── offline.astro                     ← service worker 的离线兜底页
+├── layouts/Base.astro                    ← 所有页面的 <head> 和外壳
+├── components/Topbar.astro, Lens.astro   ← maxOS 顶栏、健身 / 备餐卡片
+├── lib/preparations.ts                   ← 展开公共步骤
+├── techniques/steps.json                 ← 公共步骤模板
+├── integrations/offline.mjs, sw-template.js ← 构建后生成 dist/sw.js
+└── worker/index.js                       ← Cloudflare：目录地址补 index.html，其余 404
+public/                                   ← 原样输出：styles.css、index.css、pwa.css/js、reminders.js、theme.js、fonts/、icons/、manifest、shortcuts/
+tests/                                    ← node 测试，针对构建产物 dist/
 ```
 
-- 菜谱页都在「某个类别文件夹」里，深度固定为一层。
-- 文件名用英文 kebab-case，对应菜名（如 `beef/beef-tataki.html`）。
+- 类别文件夹：`beef`/`chicken`/`pork`/`lamb`/`seafood`/`vegetable`。文件名用英文 kebab-case，对应菜名（如 `beef/beef-tataki.yaml`）。
+- 网址与迁移前一致，**不要改已有文件名**：已收藏的链接和已安装 App 的离线缓存都认这些地址。
 
 ## 添加一道新菜谱
 
-1. **确定类别**，放进对应文件夹（`beef`/`chicken`/`pork`/`lamb`/`seafood`）。没有合适类别时再新建文件夹，并在 index 的标签和（如需要）说明里同步。
-2. **复制一个同类现有页面作模板**，改内容即可。新页面必做三件事：
-   - `<head>` 里链接全局样式：`<link rel="stylesheet" href="../styles.css">`（注意是 `../`，因为页面在子文件夹里）
-   - 顶部返回链接：`<a class="back" href="../index.html">← 返回菜谱合集</a>`
-   - **不要内嵌 `<style>`**。所有样式都在 `styles.css` 里。若某页确实需要独有样式（极少见），把通用部分留在 `styles.css`，把独有类加进 `styles.css` 并注明用途（见下方「全局样式」）。
-3. **页面结构**（class 名固定，已由 styles.css 定义，照搬即可）：
-   - `header.hero`：`.eyebrow` / `h1.title`（可含 `.accent`）/ `.subtitle` / `.meta-strip`（内含若干 `.meta-item` > `.k`+`.v`）/ `.credit`（含出处链接）
-   - `.body-grid`：左 `aside.ingredients`（若干 `.ing-block` > `.ing-head` + `ul.ing-list`），右 `main.steps`（若干 `.phase` > `.phase-tag` + `h2` + `.note` + `ol.step-list`）
-   - `section.tips`：`h2` + `.lead` + `.tip-grid`（若干 `.tip`）
-   - `.lens-row`：两栏 —— `section.fitness`（健身视角）+ `section.prep`（备餐友好度），见下方「双视角模块」
-   - `footer.foot`：出处链接
-4. **更新 `index.html`**：
-   - 顶部计数 `<div class="count"><b>N</b> 道菜谱</div>` 加一
-   - 如有新类别/菜系，在 `.tags` 里加 `.tag-pill`
-   - 在 `<ul class="recipe-list">` 里加一张 `.recipe-card`，`href` 指向 `类别/文件名.html`，包含 emoji、`.r-kicker`、`h2`、`.r-desc`，以及两个 `.r-tags`（健身 + 备餐标签，class 见下）
-  
+1. **确定类别**，复制同类菜谱的 YAML 到对应文件夹，改内容即可。没有合适类别时再新建文件夹。
+2. **字段**（完整定义见 `src/content.config.ts`，标着「html」的字段可写内联 `<b>`、`<span class="temp">`、`<a>`）：
+   - `order`：首页排序，数字大的在前。新菜填当前最大值 + 1。
+   - `pageTitle`（浏览器标题）、`eyebrow`、`title` + `accent`（菜名和副标题，换行显示）、`subtitle`、`meta`（若干 `k`/`v`）、`credit`（出处，含链接）
+   - `ingredients`：若干分组，每组 `icon`、`head`、`items`（`name`、可选 `opt` 说明、`qty`），可选 `note` 小字
+   - `phases`：若干阶段，每段 `tag`、`title`、`note`、`steps`；步骤是 HTML 字符串，或公共步骤 `{ prep, params }`（见下）
+   - `tips`：`title`、`lead`、`items`（`title` + `body`）
+   - `fitness` / `prep`：双视角（见下），**必填**
+   - `foot`：页脚出处链接
+   - `card`：首页卡片 —— `emoji`、`kicker`、`title`、`desc`、`tags`、`fit`、`prep`、`time`、`timeKind`
+3. `card.tags` 里的标签要出现在 `src/pages/index.astro` 的 `FILTERS` 某一组里，否则那道菜点不出来（构建会警告）。新菜系 / 做法就在 `FILTERS` 里加。
+4. 运行 `npm test`。首页计数、卡片、离线清单都会自动更新，不需要手改。
+
 ### 食材数量
 
 - 数量未知、缺失、来源未标注或尚未确认时，数量字段统一写「适量」，不要写「用量未标」「个数未标」「未确认」，也不要猜测或编造数字。
 - 已知数量保留实际用量和单位。
 - Apple 提醒事项子任务只写「食材 x 数量」，例如「鸡腿肉 x 900 g」「盐 x 适量」。不添加食材分组或 `.opt` 中的处理、可选说明。
 
-
-## 全局样式（styles.css）
+## 样式（public/styles.css）
 
 - 视觉跟 maxOS 家族（maxoxo.me 博客）一致，规范见 [Design.md](Design.md)。
-- 所有页面（含首页）共用根目录 `styles.css`：token、顶栏、详情页与公共步骤页样式都在这里，**改样式只改这一个文件**。
+- 所有页面共用 `public/styles.css`：token、顶栏、详情页与公共步骤页样式都在这里。首页专属的筛选条和列表样式在 `public/index.css`。
 - 配色用 CSS 变量（`:root` 里，浅色 / 深色两套）：中性色 `--bg`、`--surface`、`--ink`、`--text`、`--ink-2`、`--ink-3`、`--rule` 等与博客同名同值；菜谱语义色 `--fit`、`--prep`、`--mid`、`--warn` 只用于小圆点和徽章。不要硬编码颜色。
 - 字体：`--sans`（自托管 Geist 拉丁子集 + 系统中文字体），别引入外部字体或 CDN。
-- 文件里带注释标明了哪些样式是个别页面专用（如 `.alt*` / `.bonus*` 仅勃艮第炖牛肉的"变体标记"和"四个版本速览"用），新增专用样式时也请加注释说明用途。
-- `index.html` 链接 `styles.css`，另有一段内嵌 `<style>` 只放首页专属的筛选条和菜谱列表样式。若要改首页列表外观，改 index 内嵌样式。
+- 个别页面专用的样式要注释用途（如 `.alt*` / `.bonus*` 仅勃艮第炖牛肉的「变体标记」和「四个版本速览」用）。
+- 组件里不写 `<style>`、不用 Astro 打包的脚本：资源一律放 `public/` 并用相对路径引用，离线清单才能覆盖全部文件。
 
-## 家族顶栏与外观（site_chrome.py / theme.js）
+## 家族顶栏与外观（Topbar.astro / theme.js）
 
-- 每页 `<head>` 有 `<!-- site-head -->` 块（theme-color、字体预加载、同步加载的 `theme.js`），`<body>` 开头有 `<!-- site-chrome -->` 块（maxOS 顶栏 + 外观按钮）。两块都由 `scripts/site_chrome.py` 生成，不要手改；新页面复制模板后运行 `python3 scripts/update-offline.py` 会自动补上。
-- 导航列表在 `site_chrome.py` 的 `NAV`，与博客 `src/config/site.ts` 的 `nav` 对应，改动要几站同步。
-- `theme.js` 读写 `.maxoxo.me` 上共享的 `maxos-theme` Cookie（light|dark|system），与博客、MaxAI、阅读同一个外观选择。
-- 菜谱页的顶栏不放公共步骤入口（公共步骤只从首页 `.techniques-link` 进入）。
+- 顶栏在 `src/components/Topbar.astro`，导航列表 `NAV` 与博客 `src/config/site.ts` 的 `nav` 对应，改动要几站同步。
+- `public/theme.js` 读写 `.maxoxo.me` 上共享的 `maxos-theme` Cookie（light|dark|system），与博客、MaxAI、阅读同一个外观选择。
+- 菜谱页不放公共步骤入口（公共步骤只从首页 `.techniques-link` 进入）。
 
 ## 双视角模块（每道菜底部必备）
 
-每道菜谱页底部有一个 `.lens-row`，并排两个评估卡片，措辞避免简单的"适合/不适合"，而是落在"日常 vs 偶尔""能否批量备餐"的维度：
+每道菜谱页底部并排两个评估卡片，措辞避免简单的「适合 / 不适合」，而是落在「日常 vs 偶尔」「能否批量备餐」的维度：
 
-- **`section.fitness`（💪 健身视角）**：宏量营养判断。徽章 class：
-  - `.lens-verdict`（默认金色）/ `.lens-verdict.lean`（橄榄绿=很友好）/ `.lens-verdict.rich`（红色=偏丰盛）
-  - 有营养数据时放 `.macro-row`（4 个 `.macro` > `.mv`+`.mk`：热量/蛋白/脂肪/碳水）
-  - 数据来自原菜谱营养表，结尾用 `.micro` 注明来源「仅供参考」
-- **`section.prep`（🥡 备餐友好度）**：能否一次做、冷藏/冷冻、分批吃。徽章 `.lens-verdict`（青绿，默认）/ `.lens-verdict.low`（红色=不适合批量、现做现吃）。
-  - 用 `.prep-facts`（若干 `li` > `.pk`+`.pv`）列保存时间速查（冷藏/冷冻/复热/风味变化）。
+- **`fitness`（💪 健身视角）**：宏量营养判断。`verdict.level`：不写（中性）/ `lean`（很友好）/ `mid` / `rich`（偏丰盛）。
+  - `body` 依次写段落 `p`、宏量 `macros`（4 个 `v`/`k`：热量 / 蛋白 / 脂肪 / 碳水）、来源小字 `micro`（「仅供参考」）
+- **`prep`（🥡 备餐友好度）**：能否一次做、冷藏 / 冷冻、分批吃。`verdict.level`：不写（正常）/ `low`（不适合批量、现做现吃）。
+  - `body` 里用 `facts`（若干 `k`/`v`）列保存时间速查（冷藏 / 冷冻 / 复热 / 风味变化）。
 
-index 卡片上的对应小标签用 `.r-tag.fit`（可加 `.mid` 琥珀色）和 `.r-tag.prep`（可加 `.low` 红色），与详情页徽章颜色语义一致。
+首页卡片上的 `card.fit.level`（`mid` 琥珀色）和 `card.prep.level`（`low` 红色）与详情页徽章语义一致。
 
 ## 写作与内容规范
 
 - 全中文，专有名词保留英文（如 Picanha、Gai Yang、Shawarma）。
-- 步骤分阶段（`.phase`），每阶段一句 `.note` 点出关键，`ol.step-list` 列步骤，关键动作/温度用 `<b>` 或 `.temp` 高亮。
+- 步骤分阶段，每阶段一句 `note` 点出关键，关键动作 / 温度用 `<b>` 或 `<span class="temp">` 高亮。
 - 温度同时给摄氏和华氏。
-- 「厨房备忘」`.tip` 收原作者的实用提示。
+- 「厨房备忘」`tips` 收原作者的实用提示。
 - 页脚务必保留**原始出处链接**，不要去掉署名。
-
-## 沙盒/环境注意
-
-- 纯静态站点，直接用浏览器打开 `index.html` 即可预览，无需服务器或构建。
-- 不要引入外部 CDN、字体、JS 库（演示环境的 CSP 会静默拦截）。少量交互（如勃艮第页的变体展开）用内联原生 JS，写在该页 `<body>` 末尾的 `<script>` 里。
-- 编辑后若用上传工具预览，记得指向根目录 `recipes_site/`。
-
-## 维护检查清单
-
-### 离线 Web App
-
-- 所有首页 / 菜谱页 `<head>` 保留相对路径引用：`manifest.webmanifest`、`icons/apple-touch-icon.png`、`pwa.css`、带 `defer` 的 `pwa.js`，以及生成的 `<!-- site-head -->` 块（含 `theme-color`）。
-- 新增菜谱、修改页面 / CSS / JS / 图标 / 字体后，运行 `python3 scripts/update-offline.py`（先同步公共步骤和家族顶栏），一起提交生成的 `sw.js`。`python3 scripts/update-offline.py --check` 可验证清单和版本没有过期。
-- Service worker 逻辑维护在 `scripts/sw-template.js`，不要直接改生成文件；每版自动保存整个合集，全部成功后才切换，不依赖用户逐页访问。
-- 离线 / 安装 UI 的共用样式放在 `pwa.css`，保留中文提示、打印隐藏和真实缓存完成状态。离线功能测试用 HTTP localhost / HTTPS，`file://` 不支持。
-- 运行 `node --test tests/*.test.cjs` 验证离线、更新与刷新行为。
-
-修改后自查：
-- [ ] 新页面链接的是 `../styles.css`，没有内嵌 `<style>`
-- [ ] 返回链接是 `../index.html`
-- [ ] index 计数、标签、卡片链接（指向 `类别/文件.html`）都已更新
-- [ ] 健身 + 备餐双模块都在，措辞落在"日常 vs 偶尔/能否备餐"维度
-- [ ] 页脚保留原始出处链接
-- [ ] 没有引入外部依赖
 
 ## 公共步骤维护
 
-- 公共步骤放在 `techniques/`，入口为 `techniques/index.html`，复用 `styles.css` 和离线 Web App 元数据，不添加食材导出按钮或菜谱专属双视角模块。
-- 公共页供编写菜谱参考，不在菜谱步骤中要求读者跳转。共同操作的维护源为 `techniques/steps.json`；菜谱的 `<!-- preparation: {"method":"...","params":{...}} -->` 与 `<!-- /preparation -->` 注释间由 `scripts/preparations.py` 生成完整 `<li>`。读者、打印和离线阅读直接使用已提交 HTML。
-- 新菜谱复用已有方法和本菜参数，不重新手写共同操作。添加、省略、替换材料、等待时间与操作顺序差异写进注释参数；参数是普通文字，生成时自动转义。不得把某道菜的比例或熟度升级成通用默认值，也不要直接编辑生成块内的步骤。
-- 牛肉的加油版与小苏打版、猪肉的肉丝版与肉末版分别维护。数量未知写“适量”，不编造比例、腌制时间或来源信息。虾仁清淡家常腌法注明家庭补充，不冒充原视频或原讨论配方。
-- 完整食材和用量保留在各菜谱的 `.ing-list`，食材导出仍读取本页；各菜谱原始出处保持不变。公共页注明适用菜谱并链接回去。
-- 新增公共页时更新供维护者参考的公共步骤索引（`techniques/index.html` 的 `<ul class="technique-list">`），每条 `<li>` 一句话说明该公共页整理了哪些版本/方法、供哪些菜谱使用；公共步骤页本身不添加菜谱卡片、不增加菜谱计数。
-- **首页入口**：首页 `index.html` 顶部 `.bar` 内放一个 `.techniques-link` 按钮（样式写在 index 内嵌 `<style>` 里，复用 `--rule-strong`/`--ink-2` 等已有变量，不新增外部依赖），链接到 `techniques/index.html`，文案类似「厨房技巧 / 公共步骤 →」。这个入口本身不是 `.recipe-card`，不计入 `#visible-count` 菜谱计数，也不参与标签筛选逻辑（筛选脚本只遍历 `.recipe-list > li`，入口按钮在 `.bar` 内不受影响）。新增/调整公共步骤页后，若索引文案或入口文案需要更新，一并同步。
-- `python3 scripts/update-offline.py` 先同步公共步骤，再生成离线清单；`--check` 检查两者是否过期。运行生成、`--check` 与完整 `node --test tests/*.test.cjs`。
+- 公共步骤页在 `src/pages/techniques/`，入口为 `/techniques/index.html`，不添加食材导出按钮或菜谱专属双视角模块。
+- 公共页供编写菜谱参考，不在菜谱步骤中要求读者跳转。共同操作的维护源为 `src/techniques/steps.json`；菜谱步骤写 `- prep: 方法名` 和 `params`，构建时展开成完整的 `<li>`。参数和模板里的 `{占位符}` 必须一一对应，否则构建失败。
+- 新菜谱复用已有方法和本菜参数，不重新手写共同操作。添加、省略、替换材料、等待时间与操作顺序差异写进参数；参数是普通文字，生成时自动转义。不得把某道菜的比例或熟度升级成通用默认值。
+- 牛肉的加油版与小苏打版、猪肉的肉丝版与肉末版分别维护。数量未知写「适量」，不编造比例、腌制时间或来源信息。虾仁清淡家常腌法注明家庭补充，不冒充原视频或原讨论配方。
+- 完整食材和用量保留在各菜谱的 `ingredients`，食材导出仍读取本页；各菜谱原始出处保持不变。公共页注明适用菜谱并链接回去。
+- 新增公共页时更新公共步骤索引（`src/pages/techniques/index.astro` 的 `<ul class="technique-list">`），每条 `<li>` 一句话说明该公共页整理了哪些版本 / 方法、供哪些菜谱使用；公共步骤页不加菜谱卡片、不计入菜谱数量。
+- **首页入口**：首页 `.bar` 内的 `.techniques-link`（「厨房技巧 / 公共步骤 →」）链接到 `techniques/index.html`，不计入 `#visible-count`，也不参与标签筛选。
+
+## 离线 Web App
+
+- `src/layouts/Base.astro` 给每页加上 manifest、图标、`pwa.css`、带 `defer` 的 `pwa.js`、`theme-color`；菜谱页另加 `reminders.js`。资源都用相对路径。
+- `dist/sw.js` 在构建结束时生成：预缓存 `dist/` 里的全部文件，版本号取内容哈希。逻辑在 `src/integrations/sw-template.js`；每版自动保存整个合集，全部成功后才切换，不依赖用户逐页访问。
+- 离线 / 安装 UI 的样式在 `public/pwa.css`，保留中文提示、打印隐藏和真实缓存完成状态。离线功能测试用 `npm run preview`（localhost）或 HTTPS。
+
+## 开发与验证
+
+```bash
+npm install
+npm run dev       # 开发服务器
+npm test          # astro build + 全部测试（离线、刷新、提醒事项、公共步骤、链接）
+npm run check     # astro check（类型检查）
+npm run preview   # wrangler 本地按 Cloudflare 方式提供 dist/
+```
+
+推送到 `main` 后由 Cloudflare Workers Builds 构建并部署（`wrangler.jsonc`）。
+
+修改后自查：
+- [ ] `npm test` 和 `npm run check` 通过
+- [ ] 健身 + 备餐双模块都在，措辞落在「日常 vs 偶尔 / 能否备餐」维度
+- [ ] 页脚保留原始出处链接
+- [ ] 没有引入外部依赖；新资源放在 `public/` 并用相对路径
+- [ ] 没有改已有菜谱的文件名（网址）

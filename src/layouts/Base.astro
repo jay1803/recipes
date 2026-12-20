@@ -1,0 +1,46 @@
+---
+// 所有页面的外壳。资源一律用相对路径（prefix = '' 或 '../'），
+// 站点放在子目录或离线缓存里都能用；不走 Astro 打包，service worker 的清单就是 dist 里的全部文件。
+import Topbar from '../components/Topbar.astro';
+interface Props {
+  title: string;
+  /** '' at the root, '../' one level down */
+  prefix: string;
+  /** offline.html is the service worker's fallback page and loads no app scripts */
+  app?: boolean;
+  /** recipe pages: Apple Reminders export */
+  reminders?: boolean;
+}
+const { title, prefix, app = true, reminders = false } = Astro.props;
+---
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1011" media="(prefers-color-scheme: dark)">
+<link rel="preload" href={`${prefix}fonts/geist-latin-wght-normal.woff2`} as="font" type="font/woff2" crossorigin>
+<script is:inline src={`${prefix}theme.js`}></script>
+{app && <>
+<link rel="manifest" href={`${prefix}manifest.webmanifest`}>
+<link rel="apple-touch-icon" href={`${prefix}icons/apple-touch-icon.png`}>
+<link rel="icon" type="image/png" sizes="192x192" href={`${prefix}icons/icon-192.png`}>
+</>}
+<title>{title}</title>
+<link rel="stylesheet" href={`${prefix}styles.css`}>
+{app && <>
+<link rel="stylesheet" href={`${prefix}pwa.css`}>
+<script is:inline src={`${prefix}pwa.js`} defer></script>
+</>}
+{reminders && <script is:inline src={`${prefix}reminders.js`} defer></script>}
+<slot name="head" />
+</head>
+<body>
+<Topbar prefix={prefix} />
+<div class="sheet">
+<slot />
+</div>
+<slot name="after" />
+</body>
+</html>

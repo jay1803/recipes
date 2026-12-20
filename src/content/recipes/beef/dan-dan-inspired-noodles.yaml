@@ -1,0 +1,157 @@
+order: 12
+pageTitle: 担担风味牛肉拌面
+eyebrow: 川味融合 · 备餐正餐 · 5 人份
+title: 担担风味
+accent: 牛肉拌面
+subtitle: 瘦牛肉糜煎出深褐脆壳，姜葱蒜炒香、绍兴酒收汁；花生酱、辣椒脆、芝麻油调成的担担酱用留用的煮面水拌开，裹住每一根拉面。冰镇的葱绿和黄瓜丝收尾，越放越入味。
+meta:
+- k: 准备
+  v: 15 分
+- k: 烹饪
+  v: 20 分
+- k: 总计
+  v: 35 分
+- k: 产量
+  v: 5 份
+credit: 改编自 Chef Jack Ovens · <a href="https://chefjackovens.com/dan-dan-inspired-noodles/">Dan Dan Inspired Noodles</a>
+ingredients:
+- icon: 🥩
+  head: 牛肉
+  items:
+  - name: 牛肉糜
+    opt: 脂肪 5%
+    qty: 750 g
+  - name: 葱
+    opt: 切段
+    qty: 5 根
+  - name: 姜
+    opt: 擦泥
+    qty: 25 g
+  - name: 绍兴酒
+    qty: 30 ml
+  - name: 低钠生抽
+    qty: 15 ml
+  - name: 低钠老抽
+    qty: 15 ml
+  - name: 牛油果油或中性油
+    qty: 5 ml
+- icon: 🥫
+  head: 担担酱
+  items:
+  - name: 花生酱
+    qty: 48 g
+  - name: 辣椒脆
+    qty: 30 ml
+  - name: 糖
+    qty: 8 g
+  - name: 低钠生抽
+    qty: 30 ml
+  - name: 低钠老抽
+    qty: 15 ml
+  - name: 大蒜
+    opt: 擦泥
+    qty: 5 瓣
+  - name: 芝麻油
+    qty: 5 ml
+  - name: 米醋
+    qty: 15 ml
+  - name: 留用煮面水
+    qty: 50 ml
+- icon: 🍜
+  head: 面条与配菜
+  items:
+  - name: 拉面
+    qty: 450 g
+  - name: 小白菜
+    opt: 对半切
+    qty: 2 颗
+  - name: 黄瓜
+    opt: 切丝
+    qty: 适量
+  - name: 辣椒脆
+    opt: 上桌用
+    qty: 适量
+phases:
+- tag: 第一步
+  title: 调担担酱
+  note: 先把酱调好，后面出锅直接拌，动线更顺。
+  steps:
+  - 大锅盐水煮沸备用。大蒜擦泥入碗，加花生酱、辣椒脆、糖、两种酱油、芝麻油、米醋，<b>搅打至完全顺滑</b>备用。
+  - 姜擦泥，葱白部分<b>切细</b>，葱绿部分丢进冰水中养脆备用。
+- tag: 第二步
+  title: 煎牛肉糜 · 出锅收汁
+  note: 牛肉糜要静置到位才能出深褐脆壳，这是担担风味的底色。
+  steps:
+  - 大煎锅热油至冒烟，下牛肉糜<b>静置煎 3–4 分钟</b>至形成深褐脆壳，打散继续煮到不再粉红、彻底上色，中心温度达 <span class="temp">71°C（160°F）</span>。
+  - 加入葱白和姜泥，翻炒 2 分钟，倒入两种酱油、绍兴酒<b>收汁 1–2 分钟</b>，将锅底焦香刮起融入肉中，牛肉光亮紧实即可离火。
+- tag: 第三步
+  title: 煮面 · 拌酱 · 分装
+  note: 留用的煮面水是让担担酱顺滑挂面的关键，别倒掉。
+  steps:
+  - 小白菜入沸水<b>焯 60 秒</b>捞出，同一锅水煮拉面至包装说明的时间，捞出前<b>留 50ml 煮面水</b>。
+  - 留用的煮面水拌入担担酱调稀，沥干的面条立刻倒入酱中，<b>翻拌至每根都裹满酱汁</b>。
+  - 分装进容器，铺上牛肉糜、小白菜和冰水里养脆的葱绿，额外淋一点辣椒脆收尾。
+tips:
+  title: 厨房备忘
+  lead: 来自原作者的实用提示
+  items:
+  - title: 蒜姜擦泥而不是切碎
+    body: 擦泥能让蒜姜彻底融进酱汁和牛肉里，每一口都均匀带味，而不是偶尔咬到一整块。
+  - title: 芝麻油生用
+    body: 芝麻油刻意在酱汁中生用不加热——高温几乎瞬间就会破坏它的香气，生用才能真正尝到那股香。
+  - title: 葱绿泡冰水
+    body: 把葱绿丢进冰水里养一会，颜色更翠绿、口感更脆，是这道菜里很值得的一个小细节。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 友好 · 高蛋白
+    level: lean
+  body:
+  - p: 每份（340 g）<b>520 大卡、48.8 g 蛋白质</b>，脂肪 20.3 g 主要来自花生酱和瘦牛肉糜本身，蛋白密度不错，是这批面食里热量最低的一道。
+  - macros:
+    - v: '520'
+      k: 大卡
+    - v: 48.8 g
+      k: 蛋白质
+    - v: 20.3 g
+      k: 脂肪
+    - v: 33.6 g
+      k: 碳水
+  - p: 钠含量约 1226 mg/份偏高，来自两种酱油、辣椒脆和担担酱的叠加，用了低钠酱油已经是原作者的控制方式，介意的话可再减量。
+  - micro: 数据来自原菜谱营养表（每份约 340 g），仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 高 · 越放越入味
+  body:
+  - p: 原作者直言这道菜第三天比第一天更好吃，酱汁会持续渗透——是这批里少数"故意鼓励隔夜吃"的菜谱。
+  - facts:
+    - k: 冷藏
+      v: 约 4 天，风味逐日加深
+    - k: 冷冻
+      v: 约 1 个月（黄瓜小白菜现加）
+    - k: 复热
+      v: 微波 2–3 分钟，中途搅拌
+    - k: 复热提示
+      v: 面偏干加水，出锅补辣椒脆
+  - p: 黄瓜丝和小白菜建议复热后再加而不是提前冷冻，保持脆感；面条偏干时加一点水就能恢复顺滑，出锅前补一点新鲜辣椒脆找回刚出锅的辣香。
+  - micro: 保存建议来自原菜谱。
+foot: 做法来源 · Chef Jack Ovens《Dan Dan Inspired Noodles》 · <a href="https://chefjackovens.com/dan-dan-inspired-noodles/">chefjackovens.com/dan-dan-inspired-noodles</a>
+card:
+  emoji: 🌶️
+  kicker: 牛肉 · 川味融合 · 5 人
+  title: 担担风味牛肉拌面
+  desc: 瘦牛肉糜煎出深褐脆壳，花生辣椒担担酱用煮面水拌开裹住每根面，冰镇葱绿黄瓜丝收尾，越放越入味。
+  tags:
+  - 牛肉
+  - 快手
+  - 主菜
+  fit:
+    text: 健身 · 友好，这批面食里热量最低
+    level: lean
+  prep:
+    text: 备餐 · 高，越放越入味
+  time: 35m
+  timeKind: 快手

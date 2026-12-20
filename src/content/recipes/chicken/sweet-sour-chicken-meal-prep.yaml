@@ -1,0 +1,166 @@
+order: 17
+pageTitle: 糖醋鸡肉备餐饭
+eyebrow: 中式快炒 · 备餐正餐 · 5 人份
+title: 糖醋鸡肉
+accent: 备餐饭
+subtitle: 鸡肉煎出金黄脆壳，甜椒洋葱单独炒保留脆感，自调糖醋酱用现成菠萝汁而不是鲜榨——这是让酱汁真正收稠的关键。三十五分钟出五份，比外卖干净得多。
+meta:
+- k: 准备
+  v: 15 分
+- k: 烹饪
+  v: 20 分
+- k: 总计
+  v: 35 分
+- k: 产量
+  v: 5 份
+credit: 改编自 Chef Jack Ovens · <a href="https://chefjackovens.com/sweet-sour-chicken-meal-prep/">Sweet &amp; Sour Chicken Meal Prep</a>
+ingredients:
+- icon: 🍚
+  head: 米饭
+  items:
+  - name: 长粒米
+    opt: 洗净
+    qty: 300 g
+  - name: 冷水或高汤
+    qty: 600 ml
+  - name: 盐
+    qty: 适量
+- icon: 🥫
+  head: 糖醋酱
+  items:
+  - name: 生抽
+    qty: 125 ml
+  - name: 市售菠萝汁
+    opt: 非鲜榨
+    qty: 80 ml
+  - name: 蜂蜜
+    qty: 30 g
+  - name: 辣酱油 Worcestershire
+    qty: 30 ml
+  - name: 苹果醋
+    qty: 30 ml
+  - name: 番茄酱
+    qty: 40 g
+  - name: 玉米淀粉
+    qty: 16 g
+- icon: 🍗
+  head: 糖醋鸡肉
+  items:
+  - name: 花生油
+    opt: 分两次用
+    qty: 30 ml
+  - name: 鸡腿肉或鸡胸
+    opt: 切块
+    qty: 1.2 kg
+  - name: 彩椒
+    opt: 大块切
+    qty: 2 个
+  - name: 黄洋葱
+    opt: 切薄片
+    qty: 1 个
+  - name: 大蒜
+    opt: 擦泥
+    qty: 4 瓣
+  - name: 姜
+    opt: 擦泥
+    qty: 25 g
+  - name: 盐 · 白胡椒
+    qty: 适量
+- icon: 🌿
+  head: 装饰（可选）
+  items:
+  - name: 白芝麻
+    qty: 适量
+  - name: 葱花
+    qty: 适量
+  - name: 鲜辣椒圈
+    qty: 适量
+phases:
+- tag: 第一步
+  title: 煮饭 · 调酱
+  note: 中途别掀盖，蒸汽跑了米饭受热就不均匀。
+  steps:
+  - prep: pot-rice
+    params:
+      liquid: 冷水或高汤
+      seasoning: 和一小撮盐
+      rest: 12 分钟
+      during: ，中途不要开盖
+      after: 打散备用
+  - 生抽、菠萝汁、蜂蜜、辣酱油、苹果醋、番茄酱、玉米淀粉<b>搅打至完全顺滑无颗粒</b>备用。
+- tag: 第二步
+  title: 分炒蔬菜与鸡肉
+  note: 蔬菜和鸡肉分开炒——一起下锅鸡肉出的水会把蔬菜闷软，失去脆感。
+  steps:
+  - 大煎锅大火，一半花生油下彩椒和洋葱，简单调味，<b>炒 4–5 分钟</b>至上色但仍带脆感，取出备用。
+  - 锅内补剩余的油，鸡肉<b>单层平铺</b>，撒盐白胡椒，<b>静置煎 2–3 分钟</b>不要翻动，逼出焦香脆壳。鸡腿肉煎 8–9 分钟，鸡胸约 6 分钟即可，翻炒到位后加大蒜姜泥炒香 1 分钟。
+- tag: 第三步
+  title: 收汁 · 分装
+  note: 酱汁要煮到真正沸腾，淀粉才会彻底糊化收稠。
+  steps:
+  - 蔬菜倒回锅中拌匀，淋入调好的酱汁，<b>大火煮 2 分钟</b>至完全沸腾、浓稠有光泽。
+  - 米饭与糖醋鸡肉分装进 5 个 750ml 备餐盒，按喜好撒芝麻、葱花、鲜辣椒圈。
+tips:
+  title: 厨房备忘
+  lead: 来自原作者的实用提示
+  items:
+  - title: 蔬菜鸡肉分开炒
+    body: 一起下锅鸡肉释放的水汽会把蔬菜闷软，分开炒才能保住脆口和焦香。
+  - title: 鸡肉要给足静置时间
+    body: 单层铺开静置 2–3 分钟再动，才有美拉德反应带来的焦香；鸡腿约 8–9 分钟、鸡胸约 6 分钟，别炒过头。
+  - title: 务必用市售菠萝汁
+    body: 新鲜菠萝含有分解淀粉的酶，会阻止玉米淀粉收稠；市售菠萝汁经过加热处理，酶已失活，酱汁才能正常收浓。
+  - title: 米要淘洗干净
+    body: 洗掉多余表面淀粉，米粒才会松散不粘连，拌进酱汁后口感更好。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 友好 · 高蛋白
+    level: lean
+  body:
+  - p: 每份（460 g）<b>650 大卡、59 g 蛋白质</b>，蛋白质密度高，脂肪只有 16 g，控制得不错。碳水主要来自米饭和糖醋酱里的糖分，是"吃着像外卖、宏量却干净很多"的一道。
+  - macros:
+    - v: '650'
+      k: 大卡
+    - v: 59 g
+      k: 蛋白质
+    - v: 16 g
+      k: 脂肪
+    - v: 68 g
+      k: 碳水
+  - p: 钠含量约 1287 mg/份偏高，主要来自生抽、辣酱油和番茄酱，若在意钠摄入可以换低钠生抽或减少用量。
+  - micro: 数据来自原菜谱营养表（每份约 460 g），仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 高 · 一次做一周
+  body:
+  - p: 糖醋鸡肉本身是为备餐设计的菜谱，冷藏冷冻数据都写得很明确，是这批里最直接可以"周日备餐、工作日轮着吃"的一道。
+  - facts:
+    - k: 冷藏
+      v: 约 4 天
+    - k: 冷冻
+      v: 约 3 个月
+    - k: 装盒提示
+      v: 放凉后再封盖
+    - k: 复热
+      v: 微波 1–2 分钟分次搅拌，或炉灶回热
+  - p: 做好后先放凉再装进密封盒，趁热封盖容易闷出水汽让米饭和鸡肉变软；复热时加一点水松弛酱汁，避免加热过久酱汁破乳或米饭发干。
+  - micro: 保存建议来自原菜谱。
+foot: 做法来源 · Chef Jack Ovens《Sweet &amp; Sour Chicken Meal Prep》 · <a href="https://chefjackovens.com/sweet-sour-chicken-meal-prep/">chefjackovens.com/sweet-sour-chicken-meal-prep</a>
+card:
+  emoji: 🍯
+  kicker: 鸡肉 · 中式快炒 · 5 人
+  title: 糖醋鸡肉备餐饭
+  desc: 鸡肉煎出脆壳，彩椒洋葱分开炒保留脆感，自调糖醋酱收得浓稠光亮，吃着像外卖却干净很多。
+  tags:
+  - 鸡肉
+  - 一锅出
+  fit:
+    text: 健身 · 高蛋白，留意钠
+  prep:
+    text: 备餐 · 高，一次做一周
+  time: 35m
+  timeKind: 快炒

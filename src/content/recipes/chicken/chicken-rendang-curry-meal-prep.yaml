@@ -1,0 +1,180 @@
+order: 16
+pageTitle: 仁当咖喱鸡备餐饭
+eyebrow: 印尼风味 · 备餐正餐 · 5 人份
+title: 仁当咖喱鸡
+accent: 备餐饭
+subtitle: 香料打成湿咖喱底炒到收干出香，鸡肉裹进椰浆和整粒香料慢煮收浓，最后拌入现烤椰丝增添坚果香。配一锅香料饭，一小时做出的浓郁感值回票价。
+meta:
+- k: 准备
+  v: 25 分
+- k: 烹饪
+  v: 35 分
+- k: 总计
+  v: 1 小时
+- k: 产量
+  v: 5 份
+credit: 改编自 Chef Jack Ovens · <a href="https://chefjackovens.com/chicken-rendang-curry-meal-prep/">Chicken Rendang Curry Meal Prep</a>
+ingredients:
+- icon: 🍗
+  head: 鸡肉
+  items:
+  - name: 鸡腿肉
+    opt: 去骨去皮，切块
+    qty: 1 kg
+  - name: 盐
+    qty: 5 g
+- icon: 🧄
+  head: 仁当香料底
+  items:
+  - name: 黄洋葱
+    opt: 切块
+    qty: 1 个
+  - name: 红葱头
+    qty: 2 个
+  - name: 大蒜
+    qty: 4 瓣
+  - name: 姜
+    qty: 15 g
+  - name: 香茅酱
+    qty: 15 g
+  - name: 干红辣椒
+    opt: 泡软
+    qty: 2 个
+- icon: 🥥
+  head: 仁当酱汁
+  items:
+  - name: 椰浆
+    qty: 400 ml
+  - name: 肉桂棒
+    qty: 1 根
+  - name: 丁香
+    qty: 3 粒
+  - name: 绿豆蔻荚
+    qty: 3 个
+  - name: 香菜粉
+    qty: 4 g
+  - name: 孜然粉
+    qty: 4 g
+  - name: 姜黄粉
+    qty: 2 g
+  - name: 红糖
+    qty: 15 g
+- icon: 🥄
+  head: 烤椰丝
+  items:
+  - name: 椰丝
+    qty: 20 g
+- icon: 🍚
+  head: 香料饭
+  items:
+  - name: 茉莉香米
+    opt: 洗净
+    qty: 300 g
+  - name: 冷水
+    qty: 550 ml
+  - name: 肉桂棒
+    qty: 1 根
+  - name: 绿豆蔻荚
+    qty: 3 个
+  - name: 丁香
+    qty: 3 粒
+  - name: 青柠叶
+    opt: 可选
+    qty: 3 片
+  - name: 盐
+    qty: 适量
+- icon: 🌿
+  head: 装盘
+  items:
+  - name: 葱花
+    qty: 适量
+phases:
+- tag: 第一步
+  title: 打香料底 · 收干炒香
+  note: 香料糊一定要炒到水分收干、颜色变深，这一步决定整道菜的风味底子，别急。
+  steps:
+  - 洋葱、红葱头、大蒜、姜、香茅酱、辣椒<b>搅打成顺滑糊状</b>。
+  - 大锅中火，下香料糊<b>炒 5–6 分钟</b>，不断搅拌至颜色变深、香气浓郁、水分蒸发。
+- tag: 第二步
+  title: 煮鸡肉 · 收浓仁当酱
+  note: 酱汁要收到几乎不剩多余水分，才是正宗仁当的浓稠度，而不是稀汤。
+  steps:
+  - 加入鸡肉和盐，翻拌让每块都裹上香料糊，煎 4–5 分钟略微上色出香。
+  - 倒入椰浆，加肉桂、丁香、豆蔻、香菜粉、孜然、姜黄和红糖，小火<b>不加盖煮 20–25 分钟</b>，偶尔搅拌让汤汁收浓。
+  - 其间用干锅小火<b>烘椰丝 2–3 分钟</b>至微金出香。
+  - 拌入烤椰丝继续煮，边搅边收，直到酱汁浓稠裹住鸡肉、几乎不剩多余汤汁，鸡肉熟透中心达 74°C（165°F）。取出整粒香料。
+- tag: 第三步
+  title: 煮香料饭 · 分装
+  note: 米饭一样要盖着焖，中途别开盖。
+  steps:
+  - prep: pot-rice
+    params:
+      liquid: 水
+      seasoning: 、肉桂、豆蔻、丁香、青柠叶和盐
+      rest: 12 分钟
+      during: ''
+      after: 打散并取出整粒香料
+  - 五份饭分装好，各自铺上仁当咖喱鸡，让每份都裹上足量酱汁，撒葱花收尾。
+tips:
+  title: 厨房备忘
+  lead: 来自原作者的实用提示
+  items:
+  - title: 香料糊一定要收干
+    body: 水分完全蒸发、颜色变深，是这道菜整体风味的基础，别为了赶时间提前收手。
+  - title: 酱汁要收到近乎无汤
+    body: 正宗仁当讲究浓稠裹住肉、几乎没有多余汤汁，而不是一锅稀汤。
+  - title: 整粒香料记得取出
+    body: 肉桂、丁香、豆蔻只用来增香，装盘或存放前一定要挑出来，咬到会很不愉快。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 中等 · 蛋白不错但脂肪偏高
+    level: mid
+  body:
+  - p: 每份（350 g）<b>622 大卡、46 g 蛋白质</b>。脂肪来自椰浆和椰丝，20.9 g 里将近三分之二是饱和脂肪，属于"偶尔犒赏"而非天天都吃的浓郁咖喱，蛋白质密度也不算这批里最高的。
+  - macros:
+    - v: '622'
+      k: 大卡
+    - v: 46 g
+      k: 蛋白质
+    - v: 20.9 g
+      k: 脂肪
+    - v: 59.5 g
+      k: 碳水
+  - p: 钠含量约 214 mg/份不算高，是这道菜的优点；主要的健身取舍点在椰浆带来的饱和脂肪，训练日适量吃、别当每日主力餐。
+  - micro: 数据来自原菜谱营养表（每份约 350 g），仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 高 · 越放越入味
+  body:
+  - p: 咖喱类是天生的备餐友好菜——酱汁隔夜会更浓缩入味，冷藏冷冻都表现稳定。
+  - facts:
+    - k: 冷藏
+      v: 约 4 天
+    - k: 冷冻
+      v: 约 3 个月（椰浆基底冻后质地可能略变）
+    - k: 复热
+      v: 微波或炉灶回热至滚烫
+    - k: 存放前
+      v: 务必挑出整粒香料
+  - p: 冷藏冷冻均可，椰浆类酱汁解冻后可能略微油水分离，回热时搅拌一下即可恢复顺滑；建议分装时饭和咖喱一起装盒，风味会更融合。
+  - micro: 保存建议来自原菜谱。
+foot: 做法来源 · Chef Jack Ovens《Chicken Rendang Curry Meal Prep》 · <a href="https://chefjackovens.com/chicken-rendang-curry-meal-prep/">chefjackovens.com/chicken-rendang-curry-meal-prep</a>
+card:
+  emoji: 🥥
+  kicker: 鸡肉 · 印尼风味 · 5 人
+  title: 仁当咖喱鸡备餐饭
+  desc: 香料糊炒收干出香，鸡肉裹进椰浆整粒香料慢煮收浓，配香料饭，浓郁但适合偶尔犒赏。
+  tags:
+  - 鸡肉
+  - 咖喱
+  fit:
+    text: 健身 · 蛋白不错，椰浆脂肪偏高
+    level: mid
+  prep:
+    text: 备餐 · 高，越放越入味
+  time: 1h
+  timeKind: 咖喱

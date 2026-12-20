@@ -4,11 +4,11 @@
 
 线上地址：[recipes.maxoxo.me](https://recipes.maxoxo.me)
 
-一个纯静态的中文菜谱合集——无构建步骤、无依赖、无框架。每道菜是一个独立 HTML 页面，按食材主类别分文件夹存放，统一风格、统一样式表。
+一个纯静态的中文菜谱合集，用 [Astro](https://astro.build) 生成。每道菜是一个 YAML 内容文件，构建成独立的 HTML 页面；页面不依赖任何前端框架或 CDN，部署在 Cloudflare Workers。
 
 ## 特色
 
-- **50 道菜谱**，覆盖牛 / 鸡 / 猪 / 羊 / 鱼海鲜 / 蔬菜六大类。
+- **55 道菜谱**，覆盖牛 / 鸡 / 猪 / 羊 / 鱼海鲜 / 蔬菜六大类。
 - **每道菜两个实用视角**（页面底部并排显示）：
   - 💪 **健身视角** —— 宏量营养判断（热量 / 蛋白 / 脂肪 / 碳水），落在「日常 vs 偶尔」维度，不简单贴「能不能吃」的标签。
   - 🥡 **备餐友好度** —— 能否一次做、冷藏 / 冷冻、分批吃，附保存时间速查。
@@ -22,20 +22,21 @@
 
 ```
 .
-├── index.html          菜谱索引（首页，自带内嵌样式）
-├── styles.css          全局共用样式（所有菜谱页链接它）
-├── AGENT.md            给 AI / 维护者的开发规范
-├── README.md           本文件
-├── beef/               牛肉（14）
-├── chicken/            鸡肉（18）
-├── pork/               猪肉（6）
-├── lamb/               羊肉（2）
-├── seafood/            鱼 / 海鲜（8）
-├── vegetable/          蔬菜（2）
-└── techniques/         公共步骤（独立于菜谱计数）
+├── src/
+│   ├── content/recipes/    每道菜一个 YAML（{类别}/{文件名}.yaml → /{类别}/{文件名}.html）
+│   ├── content.config.ts   菜谱字段的 schema：漏写出处、双视角等必填项时构建失败
+│   ├── pages/              首页、菜谱详情、公共步骤页、离线兜底页
+│   ├── layouts/ components/ 页面外壳、maxOS 顶栏、双视角卡片
+│   ├── techniques/steps.json 公共步骤模板
+│   ├── integrations/       构建后生成离线用的 sw.js
+│   └── worker/index.js     Cloudflare 上目录地址补 index.html
+├── public/                 原样输出：styles.css、index.css、pwa.*、reminders.js、theme.js、字体、图标、快捷指令
+├── tests/                  node 测试（针对构建产物 dist/）
+├── AGENTS.md               给 AI / 维护者的开发规范
+└── Design.md               视觉规范
 ```
 
-每个菜谱页深度固定为一层，文件名用英文 kebab-case 对应菜名（如 `beef/beef-tataki.html`）。
+网址与迁移到 Astro 之前一致：`/index.html`、`/{类别}/{文件名}.html`、`/techniques/*.html`。文件名用英文 kebab-case 对应菜名（如 `beef/beef-tataki.yaml`）。
 
 ## 菜谱一览
 
@@ -101,29 +102,27 @@
 
 ## 公共步骤
 
-[公共步骤索引](techniques/index.html)供编写菜谱时参考，整理腌牛肉、猪肉预处理、腌虾仁、牛肉分批煎炒、蔬菜洗净沥干、鱿鱼清理和锅煮长粒米。共同操作维护在 [steps.json](techniques/steps.json)，各菜谱用 HTML 注释指定方法和本菜参数。维护脚本把它们展开为已提交的完整步骤；读者直接在菜谱中阅读，无需跳转、运行脚本或联网加载额外内容。完整食材和用量仍留在菜谱中，供阅读和导出。
+公共步骤索引（`/techniques/index.html`）供编写菜谱时参考，整理腌牛肉、猪肉预处理、腌虾仁、牛肉分批煎炒、蔬菜洗净沥干、鱿鱼清理和锅煮长粒米。共同操作维护在 [steps.json](src/techniques/steps.json)，菜谱的步骤里写 `- prep: 方法名` 加本菜的 `params`，构建时展开成完整步骤；读者直接在菜谱中阅读，无需跳转。参数是纯文字，会自动转义；参数和模板里的 `{占位符}` 对不上时构建失败。完整食材和用量仍留在菜谱中，供阅读和导出。
 
-新增菜谱涉及公共操作时，复制已有菜谱的 `<!-- preparation: ... -->` 到 `<!-- /preparation -->` 块，修改方法或本菜的材料、顺序、时间参数，然后运行 `python3 scripts/update-offline.py`；它先更新完整步骤，再生成离线清单。`--check` 同时检查公共步骤展开和离线版本是否最新。也可单独运行 `python3 scripts/preparations.py` 更新步骤。不要直接编辑块内生成的 `<li>`；修改注释参数或公共模板。
-
-腌牛肉分为加油版和小苏打版；猪肉分为肉丝腌制和肉末拌料，肉末不额外设置等待时间。虾仁采用盐、白胡椒、淀粉的清淡家常版，供 XO 炒饭和沙茶三鲜共用，标明家庭补充。公共步骤页与菜谱一起离线保存，首页和离线状态仍显示 50 道菜谱。
+腌牛肉分为加油版和小苏打版；猪肉分为肉丝腌制和肉末拌料，肉末不额外设置等待时间。虾仁采用盐、白胡椒、淀粉的清淡家常版，供 XO 炒饭和沙茶三鲜共用，标明家庭补充。公共步骤页与菜谱一起离线保存，不计入菜谱数量。
 
 ## 本地预览
 
-纯静态站点，无需构建或服务器。直接用浏览器打开 `index.html` 即可。
-
-如需本地起一个服务器（避免某些浏览器对 `file://` 的限制）：
+需要 Node 22.23 以上。
 
 ```bash
-# Python
-python3 -m http.server 8000
-# 然后访问 http://localhost:8000
+npm install
+npm run dev        # 开发服务器，改 YAML 即时刷新
+npm run build      # 生成 dist/（含 sw.js）
+npm test           # 构建后运行全部测试
+npm run preview    # 用 wrangler 在本地按 Cloudflare 的方式提供 dist/
 ```
 
-离线保存和安装需要 HTTPS 或 `localhost`，直接打开 `file://` 只能预览页面。
+离线保存和安装需要 HTTPS 或 `localhost`。
 
 ## 离线阅读与安装
 
-1. 联网访问 [recipes.maxoxo.me](https://recipes.maxoxo.me)，保持页面打开，等状态显示「已保存 50 道菜谱，可离线阅读」。从任意菜谱页打开也会保存整个合集。
+1. 联网访问 [recipes.maxoxo.me](https://recipes.maxoxo.me)，保持页面打开，等状态显示「已保存 55 道菜谱，可离线阅读」。从任意菜谱页打开也会保存整个合集。
 2. iPhone / iPad：在 Safari 分享菜单中选择「添加到主屏幕」，如有「作为网页 App 打开」选项，请开启。Android / 电脑：点击出现的「安装菜谱合集」按钮，或使用浏览器菜单中的安装选项。
 3. 无网络时打开主屏幕上的菜谱合集或浏览器中原来的地址，即可筛选和阅读全部已保存的菜谱。不安装也可以离线阅读。
 
@@ -131,17 +130,9 @@ python3 -m http.server 8000
 
 页面没有显示最新内容时，可点击「刷新菜谱」，或滚动到页面顶部后下拉约 100 像素并松手。联网时会先检查更新，等新版完整保存并启用后重新载入当前页面；离线时重新载入已保存的内容。刷新失败会提示重试，并保留当前页面和已有离线菜谱。首页和每道菜谱页都支持刷新。
 
-站点仍是纯静态 HTML / CSS / JS，部署不需要构建步骤。`manifest.webmanifest` 定义安装信息，`pwa.js` 显示离线状态与安装帮助，`sw.js` 保存所有菜谱及本地资源；不使用外部库或 CDN。
+`manifest.webmanifest` 定义安装信息，`pwa.js` 显示离线状态与安装帮助，`sw.js` 保存所有菜谱及本地资源；不使用外部库或 CDN。
 
-更新任何页面、样式、脚本或图标后，请同步离线清单和内容版本，并一起提交 `sw.js`：
-
-```bash
-python3 scripts/update-offline.py
-python3 scripts/update-offline.py --check
-node --test tests/*.test.cjs
-```
-
-清单由全部 `类别/*.html`、`techniques/*.html` 和共用资源自动生成；公共步骤不计入菜谱数量。`scripts/sw-template.js` 是 service worker 的维护源文件；请修改它而非直接修改生成的 `sw.js`。
+`sw.js` 在每次构建结束时自动生成（`src/integrations/offline.mjs`）：预缓存 `dist/` 里的全部文件，版本号取文件内容的哈希，不需要手动维护清单。service worker 的逻辑在 `src/integrations/sw-template.js`。
 
 ## 食材导入 Apple 提醒事项
 
@@ -158,22 +149,24 @@ node --test tests/*.test.cjs
 
 快捷指令安装文件与网页脚本都包含在离线缓存中。首次下载系统验证及提醒事项跨设备同步可能需要网络；已安装后可以从离线菜谱运行。
 
-维护快捷指令时，修改 `scripts/create-reminder-shortcut.py` 并在 Mac 上执行 `python3 scripts/create-reminder-shortcut.py`。该脚本使用 Apple 的 `shortcuts sign --mode anyone` 生成可安装文件，Apple 会验证副本，不包含维护者的清单 ID 或联系人信息；部署网站无需运行该脚本。随后重新生成 `sw.js`，运行完整测试。
+维护快捷指令时，修改 `scripts/create-reminder-shortcut.py` 并在 Mac 上执行 `python3 scripts/create-reminder-shortcut.py`。该脚本使用 Apple 的 `shortcuts sign --mode anyone` 生成可安装文件（`public/shortcuts/`），Apple 会验证副本，不包含维护者的清单 ID 或联系人信息；部署网站无需运行该脚本。随后运行 `npm test`。
 
 ## 添加新菜谱
 
-简要流程（完整规范见 [AGENT.md](AGENT.md)）：
+简要流程（完整规范见 [AGENTS.md](AGENTS.md)）：
 
-1. 复制一个同类现有页面作模板，放进对应类别文件夹。
-2. `<head>` 链接全局样式 `<link rel="stylesheet" href="../styles.css">`，**不要内嵌 `<style>`**。
-3. 顶部加返回链接 `<a class="back" href="../index.html">`。
-4. 按既有结构填内容，底部保留健身 + 备餐双视角模块，页脚保留原始出处链接。
-5. 更新 `index.html`：计数加一、必要时加分类标签、新增一张卡片（链接指向 `类别/文件.html`）。
-6. 保留页面 `<head>` 内的 manifest、图标、`pwa.css` 和 `pwa.js` 引用，运行 `python3 scripts/update-offline.py`，把新菜谱纳入离线合集。
+1. 复制一个同类菜谱的 YAML，放进 `src/content/recipes/{类别}/`，文件名就是网址。
+2. 改内容：食材、分阶段步骤、厨房备忘、健身 + 备餐双视角、页脚出处；`card` 是首页卡片。
+3. `order` 填当前最大值 + 1，新菜排在首页最前面。
+4. 运行 `npm test`。首页计数、卡片、离线清单都会自动更新；schema 会指出漏填的字段。
+
+## 部署
+
+推送到 `main` 后，Cloudflare Workers Builds 构建（`npm run build`）并部署 `dist/`（配置见 `wrangler.jsonc`）；其他分支和 PR 会得到预览地址。构建用的 Node 版本由 `.node-version` 指定（Astro 7 需要 22.23 以上）。
 
 ## 设计约定
 
-- 样式集中在根目录 `styles.css`，配色用 CSS 变量，不引入外部字体 / CDN / JS 库。
+- 样式集中在 `public/styles.css`（首页列表另有 `public/index.css`），配色用 CSS 变量，不引入外部字体 / CDN / JS 库。视觉规范见 [Design.md](Design.md)。
 - 全中文，专有名词保留英文（Picanha、Gai Yang、Shawarma 等）。
 - 温度同时标注摄氏与华氏。
 

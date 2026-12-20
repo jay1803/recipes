@@ -1,0 +1,140 @@
+order: 23
+pageTitle: 中东鸡肉沙威玛 Chicken Shawarma
+eyebrow: 中东 · 腌烤 · 4–5 人
+title: 中东鸡肉
+accent: 沙威玛 Shawarma
+subtitle: 几样常见香料就能调出惊艳的沙威玛腌料，把鸡肉浸入异域中东风味。煎的时候香气能把邻居引来。配柠檬酸奶酱和薄饼，自己卷着吃——效果对得起付出，付出却低得离谱。
+meta:
+- k: 准备
+  v: 10 分
+- k: 烹饪
+  v: 10 分
+- k: 腌制
+  v: 3–24 小时
+- k: 用鸡
+  v: 去骨鸡腿
+credit: 改编自 RecipeTin Eats（Nagi）· <a href="https://www.recipetineats.com/chicken-sharwama-middle-eastern/">Chicken Shawarma</a>
+ingredients:
+- icon: 🍗
+  head: 鸡肉
+  items:
+  - name: 去骨去皮鸡腿
+    qty: 1 kg
+- icon: 🌿
+  head: 腌料
+  items:
+  - name: 大蒜（末）
+    qty: 1 大瓣
+  - name: 香菜籽粉
+    qty: 1 汤匙
+  - name: 孜然粉
+    qty: 1 汤匙
+  - name: 小豆蔻粉
+    opt: 别省，灵魂香料
+    qty: 1 汤匙
+  - name: 卡宴辣椒
+    opt: 可减半
+    qty: 1 茶匙
+  - name: 烟熏红椒粉
+    qty: 2 茶匙
+  - name: 盐 · 黑胡椒
+    qty: 2 茶匙 / 适量
+  - name: 柠檬汁
+    qty: 2 汤匙
+  - name: 橄榄油
+    qty: 3 汤匙
+- icon: 🥙
+  head: 佐餐
+  items:
+  - name: 柠檬酸奶酱
+    qty: 1 份
+  - name: 薄饼 · 生菜 · 番茄 · 洋葱
+    qty: 适量
+phases:
+- tag: 第一步
+  title: 调料 &amp; 腌制
+  note: 腌料味道够浓，3 小时就行，但隔夜最佳。用保鲜袋最方便。
+  steps:
+  - 把腌料所有材料直接<b>在保鲜袋里混匀</b>。
+  - 放入鸡肉，挤出空气封口，<b>揉匀</b>，冷藏<b>腌 12–24 小时</b>（最少 3 小时）。
+- tag: 第二步
+  title: 煎/烤鸡肉
+  note: 香料会形成漂亮焦壳，气味迷人。
+  steps:
+  - 炉灶或 BBQ <b>煎/烤到表面金黄起壳、熟透</b>（去骨鸡腿很快，每面几分钟）。
+  - 出锅<b>静置至少 3 分钟</b>，让肉汁回吸。
+- tag: 第三步
+  title: 配酱组装
+  note: 柠檬酸奶酱可提前做、冷藏放 3 天。
+  steps:
+  - 柠檬酸奶酱材料拌匀，<b>静置至少 20 分钟</b>让味道融合。
+  - 鸡肉切片，和生菜、番茄、洋葱、酸奶酱、温热薄饼一起摆盘，<b>各自卷着吃</b>；或做成沙威玛拼盘配米饭沙拉。
+tips:
+  title: 厨房备忘
+  lead: 来自 Nagi 的提示
+  items:
+  - title: 鸡腿最多汁
+    body: 用<b>去骨去皮鸡腿</b>比鸡胸多汁。鸡胸、鸡柳也行，腌料能帮保湿。
+  - title: 小豆蔻是灵魂
+    body: 小豆蔻带松木柑橘香，是<b>区分沙威玛和墨西哥味的关键香料</b>，别省！现在超市基本都有。
+  - title: 辣度可调
+    body: 辣来自卡宴，不是核心味。怕辣就<b>减半或不放</b>，香料够多不会觉得少了什么。
+  - title: 3 小时也行
+    body: 腌料浓郁，<b>隔夜最佳但 3 小时就够</b>。没时间也别担心。
+  - title: 两种酱
+    body: 传统配<b>柠檬酸奶酱</b>或芝麻酱（tahini）。酸奶酱可提前做、冷藏 3 天。
+  - title: 提前冷冻法
+    body: 腌料和鸡装袋<b>直接冷冻</b>，解冻过程就完成了腌制——超方便。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 很友好 · 高蛋白几乎零碳
+    level: lean
+  body:
+  - p: 对健身很友好：每份（仅鸡肉）约 <b>33 g 蛋白、16 g 脂肪、几乎零碳水</b>，热量约 275 大卡。鸡腿的脂肪带来风味和多汁，调味只有香料+柠檬+少量油，<b>高蛋白低碳</b>，适合日常。
+  - macros:
+    - v: '275'
+      k: 大卡
+    - v: 33 g
+      k: 蛋白
+    - v: 16 g
+      k: 脂肪
+    - v: 1 g
+      k: 碳水
+  - p: 想更精瘦就<b>换鸡胸</b>。碳水主要来自配的薄饼——做成拼盘（鸡+沙拉+少量米饭）比卷饼更控碳。注意钠（每份约 900 mg），盐量可自减。鸡肉本身是很干净的高蛋白。
+  - micro: 数据来自原菜谱营养表（每份，仅鸡肉不含薄饼/酱）。仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 很适合 · 可冷冻腌制
+  body:
+  - p: 很适合备餐——鸡腿耐放不柴，做成拼盘、沙拉、卷饼都行。最妙的是<b>"冷冻即腌"</b>：腌料和鸡装袋冷冻，解冻时自动完成腌制。
+  - facts:
+    - k: 煮好冷藏
+      v: 3–4 天
+    - k: 腌料+生鸡冷冻
+      v: 解冻即腌
+    - k: 酸奶酱
+      v: 冷藏 3 天
+    - k: 用法
+      v: 拼盘/沙拉/卷饼
+  - p: 读者常做法：<b>翻倍做、剩的当便当</b>；或把生鸡分袋冷冻腌料，想吃前一晚解冻、当天煎。煮熟的鸡冷藏几天没问题，切片拌沙拉很赞。薄饼和酱分开备好。
+  - micro: 保存与冷冻建议来自原菜谱。
+foot: 原始食谱 · <a href="https://www.recipetineats.com/chicken-sharwama-middle-eastern/">RecipeTin Eats — Chicken Shawarma</a>
+card:
+  emoji: 🥙
+  kicker: 鸡肉 · 中东 · 4–5 人
+  title: 中东鸡肉沙威玛 Shawarma
+  desc: 常见香料调出惊艳中东腌料，鸡肉煎香配柠檬酸奶酱卷薄饼。高蛋白几乎零碳水。
+  tags:
+  - 鸡肉
+  - 中东
+  fit:
+    text: 健身 · 很友好，高蛋白低碳
+    level: lean
+  prep:
+    text: 备餐 · 很适合，可冷冻腌制
+  time: 10m
+  timeKind: 腌烤

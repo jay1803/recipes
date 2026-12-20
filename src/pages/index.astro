@@ -1,0 +1,127 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+
+// 筛选标签：分组和顺序在这里维护。card.tags 里有不在任何一组的标签时，构建会给出警告（那道菜就点不出来）。
+const FILTERS: [string, string[]][] = [
+  ['食材', ['牛肉', '猪肉', '鸡肉', '羊肉', '鱼/海鲜', '蔬菜']],
+  ['做法', ['慢烤', '炖煮', '咖喱', '汤', '沙拉', '一锅出', '快手', '主菜']],
+  ['菜系', ['中式', '法式', '意式', '墨西哥', '巴西', '菲律宾', '泰式', '台式', '日式', '非洲', '加勒比', '中东']],
+];
+
+const recipes = (await getCollection('recipes')).sort((a, b) => b.data.order - a.data.order);
+const known = new Set(FILTERS.flatMap(([, tags]) => tags));
+for (const recipe of recipes) {
+  const unknown = recipe.data.card.tags.filter((tag) => !known.has(tag));
+  if (unknown.length) console.warn(`[recipes] ${recipe.id}: card.tags not in any index filter: ${unknown.join(', ')}`);
+}
+const orders = recipes.map((recipe) => recipe.data.order);
+if (new Set(orders).size !== orders.length) throw new Error('Two recipes share the same order');
+---
+<Base title="菜谱合集 · The Recipe Index" prefix="">
+  <link slot="head" rel="stylesheet" href="index.css">
+
+  <header class="hero">
+    <div class="eyebrow">家庭厨房 · 收藏夹</div>
+    <h1 class="title">菜谱<span class="accent">合集</span></h1>
+    <p class="subtitle">值得反复做的菜。慢慢攒，一道一道往里加。</p>
+  </header>
+
+  <div class="bar">
+    <div class="count"><b id="visible-count">{recipes.length}</b> 道菜谱</div>
+    <a class="techniques-link" href="techniques/index.html">厨房技巧 / 公共步骤 →</a>
+    <button class="reset-filters" id="resetFilters" type="button" hidden>清除筛选 ✕</button>
+  </div>
+
+  <div class="filter-groups" id="filterGroups">
+    {FILTERS.map(([label, tags]) => (
+      <div class="filter-group">
+        <span class="filter-group-label">{label}</span>
+        <div class="tags">
+          {tags.map((tag) => <button class="tag-pill" type="button" data-tag={tag}>{tag}</button>)}
+        </div>
+      </div>
+    ))}
+  </div>
+
+  <p class="legend">每道菜标注 <span class="r-tag fit"><span class="dot"></span>健身友好度</span> 和 <span class="r-tag prep"><span class="dot"></span>备餐友好度</span>，详情见各菜谱底部。</p>
+
+  <p class="no-results" id="noResults" hidden>没有符合条件的菜谱，试试换个标签。</p>
+
+  <ul class="recipe-list">
+    {recipes.map(({ id, data: { card } }) => (
+      <li data-tags={card.tags.join(' ')}>
+        <a class="recipe-card" href={`${id}.html`}>
+          <span class="r-emoji">{card.emoji}</span>
+          <div class="r-body">
+            <div class="r-kicker" set:html={card.kicker} />
+            <h2 set:html={card.title} />
+            <p class="r-desc" set:html={card.desc} />
+            <div class="r-tags">
+              <span class:list={['r-tag fit', card.fit.level]}><span class="dot"></span><Fragment set:html={card.fit.text} /></span>
+              <span class:list={['r-tag prep', card.prep.level]}><span class="dot"></span><Fragment set:html={card.prep.text} /></span>
+            </div>
+          </div>
+          <div class="r-meta"><span class="r-time" set:html={card.time} /><span class="r-time-k" set:html={card.timeKind} /><span class="arrow">→</span></div>
+        </a>
+      </li>
+    ))}
+  </ul>
+
+  <div class="soon">
+    <span class="plus">+</span>
+    更多菜谱马上加进来
+  </div>
+
+  <footer class="foot">
+    本地菜谱合集 · 自己的厨房，自己的味道
+  </footer>
+
+  <script is:inline slot="after">
+(function () {
+  var activeTags = new Set();
+  var pills = document.querySelectorAll('.tag-pill');
+  var cards = document.querySelectorAll('.recipe-list > li');
+  var countEl = document.getElementById('visible-count');
+  var resetBtn = document.getElementById('resetFilters');
+  var noResults = document.getElementById('noResults');
+  var soon = document.querySelector('.soon');
+
+  function applyFilter() {
+    var visible = 0;
+    cards.forEach(function (li) {
+      var tags = (li.dataset.tags || '').split(' ');
+      var match = activeTags.size === 0 || Array.from(activeTags).every(function (t) {
+        return tags.indexOf(t) !== -1;
+      });
+      li.style.display = match ? '' : 'none';
+      if (match) visible++;
+    });
+    countEl.textContent = visible;
+    resetBtn.hidden = activeTags.size === 0;
+    noResults.hidden = visible !== 0;
+    if (soon) soon.hidden = activeTags.size !== 0;
+  }
+
+  pills.forEach(function (pill) {
+    pill.addEventListener('click', function () {
+      var tag = pill.dataset.tag;
+      if (activeTags.has(tag)) {
+        activeTags.delete(tag);
+        pill.classList.remove('active');
+      } else {
+        activeTags.add(tag);
+        pill.classList.add('active');
+      }
+      applyFilter();
+    });
+  });
+
+  resetBtn.addEventListener('click', function () {
+    activeTags.clear();
+    pills.forEach(function (p) { p.classList.remove('active'); });
+    applyFilter();
+  });
+})();
+</script>
+</Base>

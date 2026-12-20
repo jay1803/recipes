@@ -1,0 +1,173 @@
+order: 5
+pageTitle: 墨西哥风味早餐备餐碗
+eyebrow: 墨西哥风味 · 早餐备餐 · 5 人份
+title: 墨西哥风味
+accent: 早餐备餐碗
+subtitle: 空气炸土豆配彩椒黑豆打底，鸡肉/火鸡肠煎香切片，鸡蛋加蛋清慢火炒到刚凝固，最后铺一勺新鲜制作的番茄莎莎。五份装好，一周的早餐不用再纠结吃什么。
+meta:
+- k: 准备
+  v: 15 分
+- k: 烹饪
+  v: 35 分
+- k: 总计
+  v: 50 分
+- k: 产量
+  v: 5 份
+credit: 改编自 Chef Jack Ovens · <a href="https://chefjackovens.com/breakfast-bowls-meal-prep/">Breakfast Bowls Meal Prep</a>
+ingredients:
+- icon: 🥔
+  head: 土豆蔬菜
+  items:
+  - name: 橄榄油
+    qty: 15 ml
+  - name: 全能型土豆
+    opt: 切丁
+    qty: 3 个
+  - name: 红洋葱
+    opt: 切丁
+    qty: 1 个
+  - name: 红甜椒
+    opt: 切丁
+    qty: 1 个
+  - name: 黑豆
+    opt: 沥干冲净
+    qty: 400 g
+  - name: 洋葱粉
+    qty: 4 g
+  - name: 蒜粉
+    qty: 4 g
+  - name: 烟熏红椒粉
+    qty: 4 g
+  - name: 干牛至
+    qty: 1 g
+  - name: 盐 · 黑胡椒
+    qty: 适量
+- icon: 🌭
+  head: 香肠
+  items:
+  - name: 鸡肉或火鸡肠
+    opt: 瘦
+    qty: 10 根
+- icon: 🥚
+  head: 炒蛋
+  items:
+  - name: 无盐黄油
+    qty: 14 g
+  - name: 全蛋
+    qty: 6 个
+  - name: 蛋清
+    qty: 6 个
+  - name: 盐 · 黑胡椒
+    qty: 适量
+- icon: 🍅
+  head: 新鲜莎莎
+  items:
+  - name: 番茄
+    opt: 去籽切丁
+    qty: 5 个
+  - name: 红洋葱
+    opt: 切丁
+    qty: 1 个
+  - name: 墨西哥青辣椒
+    opt: 切丁
+    qty: 1 个
+  - name: 香菜
+    opt: 切碎
+    qty: 10 g
+  - name: 青柠
+    opt: 榨汁
+    qty: 1 个
+  - name: 盐 · 黑胡椒
+    qty: 适量
+- icon: 🌿
+  head: 装盘
+  items:
+  - name: 香菜
+    qty: 适量
+  - name: 辣酱
+    qty: 适量
+phases:
+- tag: 第一步
+  title: 先做莎莎 · 空气炸土豆
+  note: 莎莎先做能让盐和青柠汁有时间析出风味，冷藏等着用。
+  steps:
+  - 番茄对半切，<b>挖去籽和瓤</b>再切丁，与红洋葱、青辣椒、香菜、青柠汁混合，盐黑胡椒调味拌匀，冷藏备用。
+  - 土豆丁加橄榄油、洋葱粉、蒜粉、烟熏红椒粉、牛至、盐黑胡椒拌匀，倒入空气炸篮<b>单层铺开</b>，<span class="temp">200°C（390°F）</span>炸 15 分钟，中途摇篮一次。
+- tag: 第二步
+  title: 加蔬菜 · 煎香肠
+  note: 篮子别塞太满，蔬菜才能烤脆而不是蒸软。
+  steps:
+  - 红洋葱和红甜椒丁加入空气炸篮，继续炸 <b>8–10 分钟</b>至蔬菜变软、土豆边缘金黄酥脆。
+  - 土豆蔬菜倒入大碗，趁热拌入沥干的黑豆，用余温焐热。
+  - 香肠中火煎 8–10 分钟，翻面上色，煎至熟透金黄、中心温度达 <span class="temp">74°C（165°F）</span>，静置 2 分钟后斜切片。
+- tag: 第三步
+  title: 炒蛋 · 分装
+  note: 小火慢炒、稍嫩离火，复热时蛋才不会变橡皮状。
+  steps:
+  - 全蛋和蛋清打散调味至完全均匀。不粘锅小火化开黄油，倒入蛋液<b>轻轻推炒</b>，凝固至略偏软嫩时离火（余温会继续加热）。
+  - 五份容器中平均分装土豆蔬菜黑豆，铺上香肠片和炒蛋，最后加一大勺莎莎和新鲜香菜，辣酱另装。
+tips:
+  title: 厨房备忘
+  lead: 来自原作者的实用提示
+  items:
+  - title: 番茄要去籽去瓤
+    body: 这一步是莎莎能存放 5 天而不出水变稀的关键，别偷懒省略。
+  - title: 鸡蛋宁欠勿过
+    body: 小火慢炒、离火时略偏软嫩，复热和余热都会继续加热，避免炒过头变成橡皮口感。
+  - title: 先做莎莎再做别的
+    body: 青柠汁和盐需要时间析出风味，先做能让它在其他步骤进行时慢慢入味。
+  - title: 空气炸篮别太挤
+    body: 土豆分批炸才能炸脆而不是蒸软，这一步直接决定口感。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 很友好 · 早餐里的高蛋白选择
+    level: lean
+  body:
+  - p: 每份（500 g）<b>497 大卡、30 g 蛋白质</b>，用瘦香肠、全蛋+蛋清、黑豆土豆搭出扎实的早餐蛋白，比常见的甜味或精制碳水早餐干净很多。
+  - macros:
+    - v: '497'
+      k: 大卡
+    - v: 30 g
+      k: 蛋白质
+    - v: 17.4 g
+      k: 脂肪
+    - v: 58.1 g
+      k: 碳水
+  - p: 膳食纤维高达 12.1 g，来自黑豆和土豆，饱腹感会很强；钠约 834 mg/份中等偏高，主要来自香肠和调味料。
+  - micro: 数据来自原菜谱营养表（每份约 500 g），仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 高 · 早餐专用备餐
+  body:
+  - p: 五份一次做好，工作日早上拿了就能吃，是这批里唯一专门为"早餐"设计的备餐碗。
+  - facts:
+    - k: 冷藏
+      v: 约 5 天
+    - k: 莎莎
+      v: 单独存放
+    - k: 复热
+      v: 微波至滚烫
+    - k: 上桌前
+      v: 补新鲜莎莎和辣酱
+  - p: 莎莎务必单独装盒，复热后再加，避免米饭以外的部分被泡软；这道没有专门给出冷冻建议，更适合当周内早餐轮换而不是长期冷冻储备。
+  - micro: 保存建议来自原菜谱。
+foot: 做法来源 · Chef Jack Ovens《Breakfast Bowls Meal Prep》 · <a href="https://chefjackovens.com/breakfast-bowls-meal-prep/">chefjackovens.com/breakfast-bowls-meal-prep</a>
+card:
+  emoji: 🍳
+  kicker: 鸡肉 · 墨西哥 · 5 人
+  title: 墨西哥风味早餐备餐碗
+  desc: 空气炸土豆彩椒黑豆打底，瘦鸡肉肠煎香切片，鸡蛋慢炒到软嫩，铺一勺新鲜番茄莎莎，一周早餐不用纠结。
+  tags:
+  - 鸡肉
+  - 墨西哥
+  fit:
+    text: 健身 · 很友好，早餐里的高蛋白选择
+    level: lean
+  prep:
+    text: 备餐 · 高，早餐专用
+  time: 50m
+  timeKind: 备餐

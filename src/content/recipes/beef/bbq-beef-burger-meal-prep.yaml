@@ -1,0 +1,149 @@
+order: 11
+pageTitle: 蜂蜜BBQ牛肉汉堡备餐
+eyebrow: 美式快手 · 备餐正餐 · 6 人份
+title: 蜂蜜BBQ
+accent: 牛肉汉堡备餐
+subtitle: 洋葱低温慢炒出焦糖甜味打底，牛肉饼压扁猛煎出深色脆壳，收进蜂蜜BBQ酱，加芝士和腌黄瓜整个包好用锡纸单独封装——冷藏拿了就能微波+空气炸复热的汉堡备餐。
+meta:
+- k: 准备
+  v: 15 分
+- k: 烹饪
+  v: 30 分
+- k: 总计
+  v: 45 分
+- k: 产量
+  v: 6 个
+credit: 改编自 Chef Jack Ovens · <a href="https://chefjackovens.com/bbq-beef-burger-meal-prep/">BBQ Beef Burger Meal Prep</a>
+ingredients:
+- icon: 🧅
+  head: 焦糖洋葱
+  items:
+  - name: 无盐黄油
+    qty: 14 g
+  - name: 黄洋葱
+    opt: 切片
+    qty: 3 个
+  - name: 盐 · 黑胡椒
+    qty: 适量
+- icon: 🥩
+  head: 蜂蜜BBQ牛肉
+  items:
+  - name: 牛肉糜
+    opt: 脂肪 10%
+    qty: 700 g
+  - name: 烟熏红椒粉
+    qty: 4 g
+  - name: 蒜粉
+    qty: 4 g
+  - name: 洋葱粉
+    qty: 4 g
+  - name: 辣酱油 Worcestershire
+    qty: 15 ml
+  - name: 烟熏BBQ酱
+    qty: 60 g
+  - name: 蜂蜜
+    qty: 14 g
+  - name: 盐 · 黑胡椒
+    qty: 适量
+- icon: 🧀
+  head: 芝士与面包
+  items:
+  - name: 切达或Monterey Jack芝士
+    opt: 擦碎
+    qty: 150 g
+  - name: 布里欧修汉堡包
+    opt: 撒芝麻
+    qty: 6 个
+- icon: 🥒
+  head: 配菜
+  items:
+  - name: 莳萝腌黄瓜片
+    qty: 适量
+  - name: 喜欢的酱料
+    qty: 适量
+phases:
+- tag: 第一步
+  title: 焦糖洋葱
+  note: 低温慢炒是唯一诀窍，别想着开大火抢时间。
+  steps:
+  - 宽平底锅中小火化开黄油，下洋葱片和一小撮盐，<b>炒 25–30 分钟</b>，每 4–5 分钟翻动一次，直到深金、粘稠、香甜。
+- tag: 第二步
+  title: 煎牛肉饼
+  note: 压扁静置不动才能形成深焦壳，这是这道汉堡风味的关键。
+  steps:
+  - 洋葱炒的同时，牛肉糜拌入烟熏红椒粉、蒜粉、洋葱粉、盐、黑胡椒。
+  - 厚底锅大火，牛肉<b>压扁铺满整个锅底</b>，静置煎 2–3 分钟至深度焦化，打散、翻炒，再次压扁续煎 1 分钟。
+  - 加入辣酱油、BBQ酱和蜂蜜，翻拌至均匀裹上、光亮，煮至不再粉红，中心温度达 <span class="temp">71°C（160°F）</span>后离火。
+- tag: 第三步
+  title: 组装 · 烤制
+  note: 面包先烤过再组装，成品不容易被酱汁泡软。
+  steps:
+  - 汉堡面包切面朝上，放炙烤架 <span class="temp">180°C（350°F）</span>烤 1–2 分钟至微焦。
+  - 面包底放烤盘上，铺一层芝士碎，再均分蜂蜜BBQ牛肉，接着铺焦糖洋葱、腌黄瓜和剩余芝士。
+  - 盖上面包顶，<span class="temp">200°C（390°F）</span>热风烤 <b>6–8 分钟</b>至芝士融化、面包金黄。
+  - 稍微放凉后即可享用；备餐则用锡纸逐个单独包好冷藏。
+tips:
+  title: 厨房备忘
+  lead: 来自原作者的实用提示
+  items:
+  - title: 焦糖洋葱不能省
+    body: 低温慢炒出来的深沉甜味是平衡烟熏BBQ牛肉的关键，急不得，也别用大火抢时间。
+  - title: 压扁静置才有脆壳
+    body: 牛肉饼压平贴住锅底、静置不动，才能得到比单纯煎更深的焦化和风味。
+  - title: 芝士现擦更好融
+    body: 现擦的芝士融化效果明显好于预包装的芝士碎，这道汉堡值得多花这一步。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 友好 · 这批里热量最低
+    level: lean
+  body:
+  - p: 每个汉堡 <b>442 大卡、35 g 蛋白质</b>，是这批 12 道里热量最低的一个，脂肪 16.4 g 也控制得不错，适合作为日常快手正餐或加餐。
+  - macros:
+    - v: '442'
+      k: 大卡
+    - v: 35 g
+      k: 蛋白质
+    - v: 16.4 g
+      k: 脂肪
+    - v: 40.9 g
+      k: 碳水
+  - p: 钠含量约 532 mg/个，中等水平；糖分 13.3 g 主要来自BBQ酱和蜂蜜，属于这批甜味调味偏多的一道，训练日吃更合适。
+  - micro: 数据来自原菜谱营养表（每个汉堡），仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 高 · 单独包装即拿即热
+  body:
+  - p: 每个汉堡用锡纸单独包好，是这批里唯一"拿一个就是一顿"的即食型备餐，冷藏冷冻都方便。
+  - facts:
+    - k: 冷藏
+      v: 锡纸单独包，约 4 天
+    - k: 冷冻
+      v: 约 3 个月
+    - k: 复热
+      v: 去锡纸微波 30–60 秒
+    - k: 脆面包复热
+      v: 空气炸 180°C 3–4 分钟
+  - p: 冷冻后建议冷藏室过夜解冻，去掉锡纸微波加热后，再用空气炸锅高温快烤几分钟找回面包的酥脆感。
+  - micro: 保存建议来自原菜谱。
+foot: 做法来源 · Chef Jack Ovens《BBQ Beef Burger Meal Prep》 · <a href="https://chefjackovens.com/bbq-beef-burger-meal-prep/">chefjackovens.com/bbq-beef-burger-meal-prep</a>
+card:
+  emoji: 🍔
+  kicker: 牛肉 · 美式快手 · 6 人
+  title: 蜂蜜BBQ牛肉汉堡备餐
+  desc: 焦糖洋葱打底，牛肉饼压扁猛煎裹进蜂蜜BBQ酱，锡纸单独包好，拿了就能微波+空气炸复热。
+  tags:
+  - 牛肉
+  - 美式
+  - 快手
+  - 主菜
+  fit:
+    text: 健身 · 友好，这批里热量最低
+    level: lean
+  prep:
+    text: 备餐 · 高，单独包装即拿即热
+  time: 45m
+  timeKind: 快手

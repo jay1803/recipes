@@ -83,7 +83,7 @@ def workflow():
 
 
 if __name__ == '__main__':
-    destination = ROOT / 'shortcuts/recipe-ingredients.shortcut'
+    destination = ROOT / 'public/shortcuts/recipe-ingredients.shortcut'
     destination.parent.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory(prefix='recipe-shortcut-') as directory:
         unsigned = Path(directory) / (NAME + '.shortcut')

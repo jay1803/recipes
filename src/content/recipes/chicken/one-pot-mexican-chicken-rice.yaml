@@ -1,0 +1,156 @@
+order: 37
+pageTitle: 一锅墨西哥鸡肉饭
+eyebrow: 一锅出 · 完整一餐 · 5 人份
+title: 一锅
+accent: 墨西哥鸡肉饭
+subtitle: 墨西哥红米饭加甜玉米、黑豆，配 fajita 调味的鸡腿，全在一锅里完成。大份量、一整顿（蛋白+主食+蔬菜全有），还在烤箱里收尾——不用顾炉子、不会糊底。
+meta:
+- k: 准备
+  v: 15 分
+- k: 烹饪
+  v: 50 分
+- k: 用鸡
+  v: 带骨带皮腿
+- k: 特点
+  v: 完整一餐
+credit: 改编自 RecipeTin Eats（Nagi）· <a href="https://www.recipetineats.com/one-pot-mexican-chicken-rice/">One Pot Mexican Chicken and Rice</a>
+ingredients:
+- icon: 🌶️
+  head: 墨西哥香料
+  items:
+  - name: 蒜粉
+    qty: 2 茶匙
+  - name: 红椒粉
+    qty: 2 茶匙
+  - name: 孜然粉
+    qty: 2 茶匙
+  - name: 盐
+    qty: 1¾ 茶匙
+  - name: 卡宴辣椒
+    opt: 可选
+    qty: ½ 茶匙
+- icon: 🍗
+  head: 鸡肉
+  items:
+  - name: 带骨带皮鸡腿
+    qty: 5 块
+  - name: 橄榄油
+    qty: 2 汤匙
+  - name: 青柠汁
+    qty: 1 汤匙
+- icon: 🍚
+  head: 米饭
+  items:
+  - name: 洋葱（丁）· 蒜（末）
+    qty: 各适量
+  - name: 红彩椒（丁）
+    qty: 1 个
+  - name: 长粒米
+    opt: 生米
+    qty: 1 杯
+  - name: 鸡高汤
+    opt: 低钠
+    qty: 1 杯
+  - name: 番茄 passata
+    qty: ¾ 杯
+  - name: 冷冻玉米粒
+    qty: 1 杯
+  - name: 黑豆罐头
+    opt: 沥洗
+    qty: 400 g
+- icon: 🍋
+  head: 装饰
+  items:
+  - name: 青柠 · 香菜
+    qty: 适量
+  - name: 墨西哥辣椒片
+    qty: 可选
+phases:
+- tag: 第一步
+  title: 腌鸡 &amp; 煎香
+  note: 大部分香料用在鸡上，留一点给米饭。一料两用！
+  steps:
+  - 香料混匀。取 <b>1½ 汤匙</b>加 1 汤匙油和青柠汁调成糊，裹鸡肉（其余香料留给米饭）。有时间<b>腌 1 小时</b>更入味。
+  - 大号可入炉的锅中火热剩下 1 汤匙油，鸡<b>皮朝下煎 4 分钟</b>金黄，翻面 1½ 分钟（内部仍生），盛出。
+- tag: 第二步
+  title: 炒料 &amp; 下米
+  note: 用同一口锅炒米，吸收煎鸡留下的全部风味。
+  steps:
+  - 同锅下<b>洋葱、蒜、彩椒</b>炒 3 分钟至软。
+  - 下<b>米</b>拌匀，再加鸡高汤、番茄 passata、剩下的香料、玉米和黑豆，拌匀。
+  - 鸡<b>皮朝上</b>放回米上（大部分鸡皮露在液面上）。
+- tag: 第三步
+  title: 入炉 &amp; 静置
+  note: 烤箱收尾，不用搅、不会糊底。
+  steps:
+  - 烧到微滚，<b>盖盖入 180°C（350°F）烤 25 分钟</b>。
+  - 揭盖<b>再烤 15 分钟</b>，至米饭表面只剩小水洼。
+  - 取出<b>静置 10 分钟</b>，挤青柠、撒香菜，拨松米饭即可。可加酸奶油或牛油果酱。
+tips:
+  title: 厨房备忘
+  lead: 来自 Nagi 的提示
+  items:
+  - title: 带骨鸡腿正合适
+    body: 带骨带皮鸡腿<b>和米饭同时熟</b>，还把鸡油的香渗进米里。去骨/鸡胸要后放（熟得快）。
+  - title: 用对米
+    body: <b>长粒米</b>最蓬松。香米也行但带香米味。<b>别用</b>意式烩饭米、糙米、藜麦/花椰菜米。
+  - title: 番茄 passata
+    body: 用<b>番茄 passata（纯番茄泥）</b>，没有就用番茄碎，只是颜色没那么红。
+  - title: 完整一餐
+    body: 有蛋白、主食、蔬菜和豆子，<b>一锅就是一顿</b>，不用另做配菜。想要更多菜可加份沙拉。
+  - title: 没有合适锅？
+    body: 没有可入炉的锅就在普通锅做完炉灶步骤，再<b>转到烤盘</b>入炉。没盖用锡纸。
+  - title: 会做很多
+    body: 这做法很难做少量，<b>份量偏大</b>——正好适合大胃口家庭或备餐。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 完整一餐 · 蛋白主食都有
+  body:
+  - p: 作为<b>完整一餐</b>很均衡：每份约 <b>41 g 蛋白、34 g 脂肪、61 g 碳水</b>，热量约 713 大卡，还有 7 g 纤维（黑豆+蔬菜）。蛋白+复合碳水+蔬菜一锅齐全，适合<b>增肌期或大运动量</b>当主食餐。
+  - macros:
+    - v: '713'
+      k: 大卡
+    - v: 41 g
+      k: 蛋白
+    - v: 34 g
+      k: 脂肪
+    - v: 61 g
+      k: 碳水
+  - p: 热量偏高主要来自带皮鸡腿和米饭。减脂期想轻一点：<b>用去皮鸡腿/鸡胸、减少米量、多加蔬菜和豆子</b>。钠偏高（每份约 1600 mg），少蘸高钠酱。整体是营养完整的一餐。
+  - micro: 数据来自原菜谱营养表（每份）。仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 很适合 · 一锅成餐盒
+  body:
+  - p: 一锅就是完整餐，<b>天然适合做成备餐盒</b>——蛋白、主食、蔬菜全在一起，分装即走。份量本就大，一次做够吃好几顿。
+  - facts:
+    - k: 米饭冷藏
+      v: 2 天
+    - k: 鸡肉冷藏
+      v: 3–4 天
+    - k: 回热
+      v: 微波 / 烤箱
+    - k: 优势
+      v: 一盒搞定一餐
+  - p: 注意米饭保质期比鸡肉短（约 2 天）。想吃久一点可<b>分装冷冻</b>（米饭冷冻复热口感会略变）。最适合<b>做好分成 3–4 天的工作日午餐盒</b>，微波即食，不用另配菜。
+  - micro: 保存时间来自原菜谱。
+foot: 原始食谱 · <a href="https://www.recipetineats.com/one-pot-mexican-chicken-rice/">RecipeTin Eats — One Pot Mexican Chicken and Rice</a>
+card:
+  emoji: 🍛
+  kicker: 鸡肉 · 墨西哥 · 5 人
+  title: 一锅墨西哥鸡肉饭
+  desc: 墨西哥红米饭加玉米黑豆配 fajita 鸡腿，一锅完整一餐，烤箱收尾不糊底。
+  tags:
+  - 鸡肉
+  - 墨西哥
+  - 一锅出
+  fit:
+    text: 健身 · 完整一餐
+  prep:
+    text: 备餐 · 很适合，一锅成餐盒
+  time: 55m
+  timeKind: 一锅出

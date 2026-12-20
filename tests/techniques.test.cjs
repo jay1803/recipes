@@ -2,9 +2,11 @@ const { test } = require('node:test');
 const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
-const methods = JSON.parse(fs.readFileSync(path.join(__dirname, '../techniques/steps.json'), 'utf8'));
+const methods = JSON.parse(fs.readFileSync(path.join(__dirname, '../src/techniques/steps.json'), 'utf8'));
 
-const root = path.resolve(__dirname, '..');
+// Built site: run `npm run build` first (npm test does).
+const root = path.resolve(__dirname, '../dist');
+const content = path.resolve(__dirname, '../src/content/recipes');
 const htmlFiles = ['index.html', ...fs.readdirSync(root, { withFileTypes: true })
   .filter((entry) => entry.isDirectory() && !entry.name.startsWith('.'))
   .flatMap((entry) => fs.readdirSync(path.join(root, entry.name))
@@ -40,9 +42,9 @@ test('every technique is reachable from the shared index and refers back to its 
     const sources = [...html.matchAll(/href="\.\.\/([^"]+\.html)"/g)].map((m) => m[1]).filter((f) => recipes.has(f));
     assert.ok(sources.length > 0, file + ' requires source recipes');
     for (const source of new Set(sources)) {
-      const recipe = fs.readFileSync(path.join(root, source), 'utf8');
-      const used = [...recipe.matchAll(/<!-- preparation: ([^\n]+) -->/g)]
-        .map((m) => methods[JSON.parse(m[1]).method].reference.split('#')[0]);
+      const recipe = fs.readFileSync(path.join(content, source.replace(/\.html$/, '.yaml')), 'utf8');
+      const used = [...recipe.matchAll(/^\s*- prep: (\S+)$/gm)]
+        .map((m) => methods[m[1]].reference.split('#')[0]);
       assert.ok(used.includes(path.basename(file)), source + ' must use its shared method');
     }
   }
@@ -53,9 +55,9 @@ test('recipes contain complete static steps without linking readers to another m
   for (const file of recipes) {
     const html = fs.readFileSync(path.join(root, file), 'utf8');
     assert.doesNotMatch(html, /href="[^\"]*techniques\//, file);
-    for (const [, generated] of html.matchAll(/<!-- preparation: [^\n]+ -->\n([\s\S]*?)<!-- \/preparation -->/g)) {
-      assert.match(generated, /<li>[^<]|<li><b>/, file);
-      assert.doesNotMatch(generated, /<a\s|\{\w+\}/, file);
+    for (const [, steps] of html.matchAll(/<ol class="step-list">([\s\S]*?)<\/ol>/g)) {
+      assert.match(steps, /<li>/, file);
+      assert.doesNotMatch(steps, /\{\w+\}/, file + ' has an unfilled preparation parameter');
     }
   }
 });

@@ -1,0 +1,134 @@
+order: 30
+pageTitle: 多汁烤鸡胸
+eyebrow: 快手主菜 · 烤箱 · 4 人份
+title: 多汁
+accent: 烤鸡胸
+subtitle: RecipeTin 史上最受欢迎的鸡胸做法。一份神奇的简单调味，高温快烤到表面焦糖化——简单、快速、超好吃。瘦鸡胸不再干柴，秘诀在那一点红糖。
+meta:
+- k: 准备
+  v: 5 分
+- k: 烤箱
+  v: 220°C
+- k: 烘烤
+  v: 18 分
+- k: 中心温度
+  v: 75°C
+credit: 改编自 RecipeTin Eats（Nagi）· <a href="https://www.recipetineats.com/oven-baked-chicken-breast/">Oven Baked Chicken Breast</a>
+ingredients:
+- icon: 🍗
+  head: 主料
+  items:
+  - name: 鸡胸
+    opt: 每块 150–180 g
+    qty: 4 块
+  - name: 橄榄油
+    qty: 2 茶匙
+- icon: 🌟
+  head: 神奇调味
+  items:
+  - name: 红糖
+    opt: 秘诀
+    qty: 1½ 汤匙
+  - name: 红椒粉
+    qty: 1 茶匙
+  - name: 干牛至 / 百里香
+    qty: 1 茶匙
+  - name: 蒜粉
+    qty: ¼ 茶匙
+  - name: 盐 · 黑胡椒
+    qty: 各 ½ 茶匙
+- icon: 🌿
+  head: 装饰
+  items:
+  - name: 欧芹碎
+    qty: 可选
+phases:
+- tag: 第一步
+  title: 拍平 &amp; 调味
+  note: 拍到均匀厚度——既受热均匀又把肉拍嫩。红糖让鸡胸出汁、更多汁。
+  steps:
+  - 烤箱预热 <span class="temp">220°C（425°F，风扇 200°C）</span>。鸡胸<b>拍到最厚处约 1.5 cm</b>（擀面杖、肉锤或拳头都行）。
+  - 调味料混匀。烤盘垫锡纸+烘焙纸，鸡胸<b>反面朝上</b>放好，淋约 1 茶匙油抹匀，撒调味。
+  - 翻面，再淋 1 茶匙油抹匀、撒调味，<b>尽量盖满表面</b>。
+- tag: 第二步
+  title: 高温快烤
+  note: 高温快烤是焦糖化外壳+内部多汁的秘诀。看颜色判断熟度。
+  steps:
+  - <b>烤 18 分钟</b>，至表面金黄焦糖化，或中心 <span class="temp">75°C（165°F）</span>。
+  - 表面一旦<b>焦糖上色，里面就刚好熟</b>——立刻出炉。
+- tag: 第三步
+  title: 静置 &amp; 上桌
+  note: 短暂静置让肉汁回吸。
+  steps:
+  - 出炉立刻移到盘子，<b>静置 3–5 分钟</b>。
+  - 撒欧芹即可，配蒜香甘蓝饭、土豆沙拉或绿叶沙拉都很搭。
+tips:
+  title: 厨房备忘
+  lead: 来自 Nagi 的提示
+  items:
+  - title: 红糖是秘诀
+    body: 红糖让鸡胸<b>烘烤时出汁、形成半酱汁</b>，比一般烤鸡胸更多汁，还能裹出漂亮焦壳。会有点甜，但整体仍是咸香。
+  - title: 看颜色判断
+    body: 这调味是天然的熟度指示器——<b>表面焦糖化=里面刚好熟</b>，立刻出炉别多烤。
+  - title: 拍平最关键
+    body: 拍到<b>均匀 1.5 cm</b>厚，受热均匀又把肉拍嫩。大块（≥250 g）就横切两半成薄片。
+  - title: 高温快烤
+    body: 220°C 快烤是<b>焦糖外壳+内部多汁</b>的关键。低温慢烤反而容易干。
+  - title: 也能做鸡腿
+    body: 去骨去皮鸡腿也行：小/中腿烤 25 分钟、大腿 30 分钟。
+  - title: 百搭主菜
+    body: 配米饭、土豆沙拉或绿叶沙拉都好。一次多烤几块当一周的蛋白来源。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 天花板 · 纯瘦高蛋白
+    level: lean
+  body:
+  - p: 几乎是健身鸡胸的天花板：每份约 <b>46 g 蛋白、仅 7 g 脂肪、4 g 碳水</b>，热量仅约 286 大卡，钠也低（约 403 mg）。<b>极高蛋白、极低脂、低碳</b>，增肌减脂通吃，是最纯粹的瘦蛋白来源。
+  - macros:
+    - v: '286'
+      k: 大卡
+    - v: 46 g
+      k: 蛋白
+    - v: 7 g
+      k: 脂肪
+    - v: 4 g
+      k: 碳水
+  - p: 唯一的"碳水"来自那 1½ 汤匙红糖（分摊到每份仅约 4 g 糖），换来多汁和焦壳，非常值。想极致减糖可减半红糖。配蔬菜和复合碳水就是完美训练餐。
+  - micro: 数据来自原菜谱营养表（每份 150 g 鸡胸）。仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 很适合 · 蛋白备餐常青
+  body:
+  - p: 烤鸡胸是<b>经典的备餐蛋白</b>——5 分钟备料、一次多烤几块，切片冷藏，整周的蛋白来源就有了。红糖调味让它复热后也比普通鸡胸更不容易柴。
+  - facts:
+    - k: 冷藏保存
+      v: 3–4 天
+    - k: 冷冻保存
+      v: 可冷冻
+    - k: 复热
+      v: 温和、易偏干
+    - k: 最佳用法
+      v: 切片入沙拉/饭/卷
+  - p: 聪明用法：<b>一次烤一盘</b>，切片分装，拌进沙拉（如本合集的甘蓝沙拉）、配饭、夹卷饼、做三明治。复热建议<b>低温温和加热</b>或干脆冷吃切片，避免过干。是最实用的"基础蛋白"备餐。
+  - micro: 基于配料与备餐惯例的判断，仅供参考。
+foot: 原始食谱 · <a href="https://www.recipetineats.com/oven-baked-chicken-breast/">RecipeTin Eats — Oven Baked Chicken Breast</a>
+card:
+  emoji: 🍗
+  kicker: 鸡肉 · 快手主菜 · 4 人
+  title: 多汁烤鸡胸
+  desc: 一份神奇调味、高温快烤到焦糖化，瘦鸡胸也能多汁不柴。最受欢迎的鸡胸做法。
+  tags:
+  - 鸡肉
+  - 快手
+  - 主菜
+  fit:
+    text: 健身 · 天花板，纯瘦高蛋白
+    level: lean
+  prep:
+    text: 备餐 · 很适合，蛋白常青
+  time: 23m
+  timeKind: 快手

@@ -27,3 +27,9 @@ Desktop.ini
 
 # ---------- Python maintenance scripts ----------
 __pycache__/
+
+# ---------- Astro / Cloudflare ----------
+node_modules/
+dist/
+.astro/
+.wrangler/

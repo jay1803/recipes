@@ -1,0 +1,173 @@
+order: 15
+pageTitle: 西兰花牛肉快炒饭
+eyebrow: 中式快炒 · 备餐正餐 · 5 人份
+title: 西兰花牛肉
+accent: 快炒饭
+subtitle: 牛肉切薄逆纹、小苏打嫩化，分两批煎出焦香而不闷软；西兰花另起锅炒出脆绿，酱汁最后十秒收浓不发苦。经典牛肉炒西兰花，自己做比外卖干净很多。
+meta:
+- k: 准备
+  v: 10 分
+- k: 烹饪
+  v: 15 分
+- k: 总计
+  v: 25 分
+- k: 产量
+  v: 5 份
+credit: 改编自 Chef Jack Ovens · <a href="https://chefjackovens.com/sizzling-steak-stir-fry-meal-prep/">Sizzling Rump Steak &amp; Broccolini</a>
+ingredients:
+- icon: 🥩
+  head: 牛肉
+  items:
+  - name: 牛臀肉或西冷
+    opt: 逆纹切薄片
+    qty: 按需（约 700 g）
+  - name: 生抽
+    qty: 适量
+  - name: 小苏打
+    qty: 适量
+  - name: 玉米淀粉
+    qty: 适量
+- icon: 🥦
+  head: 蔬菜与香料
+  items:
+  - name: 花生油
+    opt: 分次用
+    qty: 22.5 ml
+  - name: 西兰花苗
+    opt: 切段
+    qty: 350 g
+  - name: 大蒜
+    opt: 擦泥
+    qty: 6 瓣
+  - name: 姜
+    opt: 擦泥
+    qty: 40 g
+  - name: 葱
+    opt: 切段
+    qty: 6 根
+  - name: 绍兴酒
+    qty: 80 ml
+- icon: 🥫
+  head: 快炒酱汁
+  items:
+  - name: 蚝油
+    qty: 100 g
+  - name: 绍兴酒
+    qty: 45 ml
+  - name: 老抽
+    qty: 7.5 ml
+  - name: 糖
+    qty: 6 g
+  - name: 辣椒碎
+    opt: 可选
+    qty: 1 g
+- icon: 🍚
+  head: 米饭
+  items:
+  - name: 茉莉香米
+    opt: 洗净
+    qty: 300 g
+  - name: 冷水
+    qty: 550 g
+  - name: 盐
+    qty: 适量
+phases:
+- tag: 第一步
+  title: 煮饭 · 腌牛肉
+  note: 牛肉逆纹切薄、腌够时间是嫩滑的关键，别省这一步。
+  steps:
+  - prep: pot-rice
+    params:
+      liquid: 水
+      seasoning: 和盐
+      rest: 10 分钟
+      during: ''
+      after: 保温备用
+  - prep: beef-soda
+    params:
+      extra: ''
+      rest: 静置 5–10 分钟
+      after: 然后分成两等份；蒜姜泥留给快炒酱汁，花生油用于煎炒。
+  - 小碗混合快炒酱汁的全部材料以及蒜姜泥备用。
+- tag: 第二步
+  title: 分批煎牛肉 · 炒西兰花
+  note: 牛肉分批煎、锅别太挤，才能真正煎出焦香而不是闷出水汽。
+  steps:
+  - prep: batch-beef
+    params:
+      heat: 炒锅或平底锅大火
+      oil: 下 1 汤匙油
+      method: 分两批单层平铺
+      done: 每批静置煎 1 分钟，再翻炒至上色后
+      after: 重复处理下一批。
+  - 同一锅中加西兰花苗和少许水，<b>翻炒 2–3 分钟</b>至碧绿且仍带脆感。
+- tag: 第三步
+  title: 合炒收汁 · 分装
+  note: 酱汁只需十秒就能裹匀收浓，久炒反而会让蒜姜发苦。
+  steps:
+  - 牛肉回锅，加葱白段和快炒酱汁，<b>快速翻炒 10 秒</b>，再倒入预留的绍兴酒煮 1 分钟至酱汁浓稠裹住牛肉。
+  - 米饭分装进 5 个 750ml 容器一侧，牛肉和西兰花放另一侧，撒葱绿收尾，放凉后再封盖。
+tips:
+  title: 厨房备忘
+  lead: 来自原作者的实用提示
+  items:
+  - title: 逆纹切薄是关键
+    body: 牛肉厚度不超过 3mm、逆着纹理切，是快炒里保持嫩滑的核心，切厚了口感会发柴。
+  - title: 分批煎别挤锅
+    body: 牛肉分两批下锅，避免锅温骤降变成闷煮，才能真正煎出焦香。
+  - title: 酱汁只炒十秒
+    body: 大火下酱汁翻炒十秒就要加酒，时间拖长了生蒜姜会发苦焦糊。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 很友好 · 高蛋白低脂
+    level: lean
+  body:
+  - p: 每份（400 g）<b>562 大卡、50 g 蛋白质</b>，脂肪只有 10.2 g，是这批菜谱里脂肪控制最好的之一，蛋白脂肪比很漂亮，适合日常当主力正餐。
+  - macros:
+    - v: '562'
+      k: 大卡
+    - v: 50 g
+      k: 蛋白质
+    - v: 10.2 g
+      k: 脂肪
+    - v: 66.3 g
+      k: 碳水
+  - p: 钠含量约 1354 mg/份偏高，主要来自蚝油和酱油，若在意钠摄入可减少快炒酱汁用量或选低钠蚝油。
+  - micro: 数据来自原菜谱营养表（每份约 400 g），仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 高 · 一周都能吃
+  body:
+  - p: 牛肉炒西兰花本身耐存放，酱汁裹得均匀不容易出水，是典型的"一次做五份分开吃"的备餐菜。
+  - facts:
+    - k: 冷藏
+      v: 约 4 天
+    - k: 冷冻
+      v: 约 3 个月
+    - k: 复热
+      v: 微波至滚烫
+    - k: 装盒提示
+      v: 放凉后再封盖
+  - p: 解冻建议冷藏室过夜，复热至中心滚烫即可；牛肉切薄逆纹的做法即使复热也能保持相对嫩滑，不会像整块牛排复热那样变柴。
+  - micro: 保存建议来自原菜谱。
+foot: 做法来源 · Chef Jack Ovens《Sizzling Rump Steak &amp; Broccolini》 · <a href="https://chefjackovens.com/sizzling-steak-stir-fry-meal-prep/">chefjackovens.com/sizzling-steak-stir-fry-meal-prep</a>
+card:
+  emoji: 🥦
+  kicker: 牛肉 · 中式快炒 · 5 人
+  title: 西兰花牛肉快炒饭
+  desc: 牛肉逆纹切薄嫩化，分批煎出焦香，西兰花苗炒出脆绿，酱汁十秒收浓，经典牛肉炒西兰花在家做更干净。
+  tags:
+  - 牛肉
+  - 快手
+  - 主菜
+  fit:
+    text: 健身 · 很友好，高蛋白低脂
+    level: lean
+  prep:
+    text: 备餐 · 高，一周都能吃
+  time: 25m
+  timeKind: 快炒

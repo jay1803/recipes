@@ -1,0 +1,140 @@
+order: 34
+pageTitle: 牙买加 Jerk 香料煎鱼
+eyebrow: 加勒比 · 快手 · 4 人份
+title: 牙买加 Jerk
+accent: 香料煎鱼
+subtitle: 用牙买加 jerk 香料裹住白鱼柳煎香——风味爆炸、表面焦脆。薄鱼柳只要 3 分钟下锅，是性价比超高的快手晚餐。大胆奔放的加勒比风味，全用常见香料就能调出。
+meta:
+- k: 准备
+  v: 5 分
+- k: 烹饪
+  v: 6 分
+- k: 中心温度
+  v: 55°C
+- k: 辣度
+  v: 有劲
+credit: 改编自 RecipeTin Eats（Nagi）· <a href="https://www.recipetineats.com/jamaican-jerk-fish/">Jerk Fish</a>
+ingredients:
+- icon: 🌶️
+  head: Jerk 香料
+  items:
+  - name: 蒜粉
+    qty: 3 茶匙
+  - name: 洋葱粉
+    qty: 3 茶匙
+  - name: 盐
+    qty: 2 茶匙
+  - name: 干百里香
+    qty: 3 茶匙
+  - name: 红糖
+    qty: 2½ 茶匙
+  - name: 卡宴辣椒
+    opt: 挺辣
+    qty: 2¼ 茶匙
+  - name: 烟熏红椒粉
+    qty: 1½ 茶匙
+  - name: 多香果粉
+    qty: 1¼ 茶匙
+  - name: 肉桂粉
+    qty: ½ 茶匙
+  - name: 肉豆蔻粉
+    qty: ½ 茶匙
+- icon: 🐟
+  head: 鱼
+  items:
+  - name: 薄白鱼柳
+    opt: ≤1.5 cm 厚，去皮去骨
+    qty: 4 × 160 g
+  - name: 特级初榨橄榄油
+    qty: 3 汤匙
+phases:
+- tag: 第一步
+  title: 调香料 &amp; 裹鱼
+  note: 薄鱼柳表面积大，多裹点香料正好。香料一下锅香气扑鼻。
+  steps:
+  - 所有 jerk 香料在碗里<b>混匀</b>，铺在一个刚好放下一片鱼的小盘里。
+  - 鱼柳擦干，<b>两面裹满香料、按压使其附着</b>，抖掉多余的，放到干净盘子上。
+- tag: 第二步
+  title: 3 分钟煎好
+  note: 薄鱼柳必须薄（≤1.5 cm）才能 3 分钟熟透，否则香料会先焦。
+  steps:
+  - 不粘锅放一半油大火热到<b>微微冒烟</b>，放 2 片鱼<b>正面朝下煎 2 分钟</b>至深古铜带红（别烤焦）。
+  - 小心翻面再煎 <b>1 分钟</b>，至中心 <span class="temp">55°C（130°F）</span>或能轻松分层。
+- tag: 第三步
+  title: 静置 &amp; 上桌
+  note: 放烤架上静置，保住脆香料壳（放盘子会回潮）。
+  steps:
+  - 鱼移到<b>烤架上静置 2 分钟</b>，保持脆壳，即可装盘。
+  - 配牙买加凉拌菜、椰子米饭，一顿加勒比大餐！
+tips:
+  title: 厨房备忘
+  lead: 来自 Nagi 的提示
+  items:
+  - title: 鱼一定要薄
+    body: 用<b>≤1.5 cm 厚</b>的薄白鱼柳（如鲷鱼），才能在 3 分钟内熟透而香料不焦。下锅后会收缩变厚到约 2 cm。
+  - title: 怎么翻鱼不碎
+    body: 把锅<b>略微倾斜</b>让油聚到一侧，用铲子"往上坡"翻——靠重力放慢动作，娇嫩的鱼就不会碎。
+  - title: 辣度可调
+    body: 挺有劲（传统就辣），但被甜味和其他香料平衡。怕辣就<b>减卡宴</b>，先少放尝过再加。
+  - title: 缺一两样没关系
+    body: 香料这么多，<b>缺一两样不影响</b>。但肉桂尽量别省，它带来不可替代的点睛味。
+  - title: 不止能做鱼
+    body: 这套香料也能用在<b>鸡、虾、猪排或蔬菜</b>上。蔬菜要先半熟再撒香料，否则会焦。
+  - title: 用烤架静置
+    body: 静置用<b>烤架不用盘子</b>，否则底面出汗、脆壳变软。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 极其友好 · 注意钠
+    level: lean
+  body:
+  - p: 对健身非常友好：每份约 <b>33 g 蛋白、10 g 脂肪、8 g 碳水</b>，热量仅约 249 大卡——白鱼本身极瘦，是<b>减脂期理想的高蛋白低脂主菜</b>，3 分钟就能做。
+  - macros:
+    - v: '249'
+      k: 大卡
+    - v: 33 g
+      k: 蛋白
+    - v: 10 g
+      k: 脂肪
+    - v: 8 g
+      k: 碳水
+  - p: 唯一要留意的是<b>钠</b>：jerk 香料含 2 茶匙盐，每份约 1250 mg（薄鱼表面积大需要多裹）。想减钠可<b>少放盐</b>。配蔬菜和一份复合碳水就是清爽训练餐。
+  - micro: 数据来自原菜谱营养表（每份，假设油和盐均匀分摊）。仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 较低 · 现煎现吃
+    level: low
+  body:
+  - p: 这道<b>不适合批量备餐</b>。鱼煎好的脆香料壳和嫩肉就在那一刻，原菜谱明确<b>剩菜只能冷藏 2 天、不能冷冻</b>。它的卖点是快——3 分钟现做即可。
+  - facts:
+    - k: 冷藏保存
+      v: 2 天
+    - k: 冷冻
+      v: 不建议
+    - k: 香料粉
+      v: 可大批预拌
+    - k: 最佳
+      v: 现煎现吃
+  - p: 聪明的"半备餐"法：<b>把 jerk 香料粉一次多调一大罐</b>（鸡、虾、蔬菜都能用），想吃时裹鱼现煎 3 分钟。鱼本身不建议提前做或冷冻——口感会变。想要一周口粮，本合集的炖菜/咖喱更合适。
+  - micro: 保存建议来自原菜谱。
+foot: 原始食谱 · <a href="https://www.recipetineats.com/jamaican-jerk-fish/">RecipeTin Eats — Jerk Fish</a>
+card:
+  emoji: 🌶️
+  kicker: 鱼 · 加勒比 · 4 人
+  title: 牙买加 Jerk 香料煎鱼
+  desc: 薄白鱼柳裹满 jerk 香料煎香，表面焦脆、风味爆炸。3 分钟下锅的快手晚餐。
+  tags:
+  - 鱼/海鲜
+  - 加勒比
+  - 快手
+  fit:
+    text: 健身 · 极友好，注意钠
+    level: lean
+  prep:
+    text: 备餐 · 较低，现煎现吃
+    level: low
+  time: 6m
+  timeKind: 快手
