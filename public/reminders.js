@@ -39,7 +39,7 @@
     '<p>安装后，点上方按钮即可导入全部食材和用量。是否成功以快捷指令的提示及提醒事项中的结果为准。</p>' +
     '</details><button class="reminder-copy" type="button">复制食材清单</button>' +
     '<p class="reminder-status" role="status" aria-live="polite"></p>';
-  ingredients.prepend(panel);
+  ingredients.append(panel); // 放在食材清单末尾：先看食材，再导出
   var add = panel.querySelector('.reminder-add');
   var status = panel.querySelector('.reminder-status');
   panel.querySelector('.reminder-install').href = new URL('shortcuts/recipe-ingredients.shortcut', root).href;

@@ -12,7 +12,7 @@ function app(groups, clipboard) {
   const controls = Object.fromEntries(['add', 'install', 'copy', 'status'].map(key => [key, control()]));
   const panel = { setAttribute() {}, querySelector(selector) { return controls[selector.replace('.reminder-', '')]; } };
   const ingredients = groups && {
-    prepend() {},
+    append() {},
     querySelectorAll() {
       return groups.map(([group, rows]) => ({
         querySelector() { return { childNodes: [

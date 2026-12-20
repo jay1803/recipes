@@ -49,7 +49,7 @@ async function app() {
   vm.runInNewContext(source, { document, navigator, window, URL, MessageChannel: Channel, setTimeout, clearTimeout });
   await tick();
   assert.equal(controls.refresh.disabled, false);
-  return { controls, pull, document, window, navigator, registration, state,
+  return { controls, panel, pull, document, window, navigator, registration, state,
     click: () => controls.refresh.listeners.click(),
     touch(type, x, y, options = {}) {
       let prevented = false;
@@ -83,6 +83,12 @@ test('manual refresh waits for the new complete worker to activate and prevents 
   assert.equal(page.state.reloads, 1);
 });
 
+test('the offline panel stays hidden once every recipe is saved', async () => {
+  const page = await app();
+  assert.equal(page.panel.dataset.ready, 'true');
+  assert.equal(page.panel.hidden, true);
+});
+
 test('failed check or failed install retains the current page and allows another refresh', async () => {
   for (const failure of ['check', 'install']) {
     const page = await app();
@@ -101,6 +107,7 @@ test('failed check or failed install retains the current page and allows another
     assert.equal(page.controls.refresh.disabled, false);
     assert.equal(page.pull.hidden, true);
     assert.match(page.controls.status.textContent, /暂时无法刷新.*已保存的菜谱仍可离线阅读/);
+    assert.equal(page.panel.hidden, false);
     page.registration.installing = null;
     page.registration.update = async () => {};
     await page.click();
