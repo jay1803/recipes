@@ -8,7 +8,7 @@
 
 ## 一、家族共用的部分（不要单独改）
 
-- **顶栏**：`maxOS` 字标 + 家族导航（首页 / 产品 / 读书 / 文章 / MaxAI / 阅读 / 菜谱 / 关于）+ 外观按钮。在 `src/components/Topbar.astro`，尺寸与博客、阅读站一致。导航列表改动要几站同步。
+- **顶栏**：`maxOS` 字标 + 家族导航（首页 / 产品 / 读书 / 片段 / 关于 ｜ MaxAI / 阅读 / 菜谱，竖线前是主站条目）+ 外观按钮。在 `src/components/Topbar.astro`，尺寸与博客、阅读站一致。导航列表改动要几站同步。
 - **外观**：`public/theme.js` 读写 `.maxoxo.me` 上的 `maxos-theme` Cookie（light | dark | system），按钮三态顺序与博客相同：跟随系统 → 浅色 → 深色。
 - **中性色 token**：`--bg`、`--surface`、`--ink`、`--text`、`--ink-2`、`--ink-3`、`--rule`、`--rule-strong`、`--deco`、`--num`、`--mark`，名字和浅 / 深两套值与博客一致。不要硬编码颜色。
 - **字体**：拉丁字母用自托管的 Geist（`public/fonts/`，`font-display: optional`），中文用系统字体（苹方 → Noto Sans SC → 雅黑）。不加载外部字体或 CDN。

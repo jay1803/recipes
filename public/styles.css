@@ -87,6 +87,8 @@ button { font: inherit; }
 .u-nav ul { list-style: none; display: flex; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
 .u-nav ul::-webkit-scrollbar { display: none; }
 .u-nav li { flex: none; }
+.u-nav li.sep { display: flex; align-items: center; }
+.u-nav li.sep::before { content: ""; flex: none; width: 1px; height: 14px; margin: 0 6px 0 8px; background: var(--rule-strong); }
 .u-nav a {
   min-height: 44px; padding: 0 10px; display: inline-flex; align-items: center;
   font-size: 14px; line-height: 1.25; color: var(--ink-3); text-decoration: none; border-bottom: 2px solid transparent;
