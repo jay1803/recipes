@@ -31,7 +31,6 @@
   panel.className = 'reminder-tools';
   panel.setAttribute('aria-label', '食材购物清单');
   panel.innerHTML = '<a class="reminder-add" href="#">加入 Apple 提醒事项</a>' +
-    '<p>以菜名创建任务，每项食材作为子任务。再次导入会新建一组。</p>' +
     '<details><summary>首次使用 · 安装快捷指令</summary>' +
     '<p>需要 iPhone、iPad 或 Mac 的「快捷指令」和「提醒事项」。' +
     '<a class="reminder-install" download="' + shortcutName + '.shortcut">下载快捷指令</a>，打开文件并添加，保留名称「' + shortcutName + '」。' +

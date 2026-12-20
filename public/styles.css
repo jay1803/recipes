@@ -171,6 +171,7 @@ main.steps > .col-label { padding-bottom: 12px; margin-bottom: 28px; border-bott
 }
 .reminder-add:hover { background: var(--ink-2); }
 .reminder-tools p { margin: 8px 0; }
+.reminder-tools details { margin-top: 10px; }
 .reminder-tools summary { cursor: pointer; }
 .reminder-tools a:not(.reminder-add) { color: var(--ink-2); }
 .reminder-copy { margin-top: 8px; padding: 4px 0; border: 0; background: none; color: var(--ink-2); font: inherit; text-decoration: underline; text-decoration-color: var(--deco); cursor: pointer; }
