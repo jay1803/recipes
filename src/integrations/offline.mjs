@@ -1,6 +1,7 @@
 // 离线 Web App：构建结束后生成 dist/sw.js。
 // 预缓存 dist 里的全部文件（页面、样式、脚本、字体、图标、快捷指令），版本号取这些文件内容的哈希；
-// 逻辑在 sw-template.js：整套保存成功才切换版本，旧版本在那之前一直可用。
+// 清单里带每个文件的 SHA-256，安装时逐个核对。
+// 逻辑在 sw-template.js：整套核对并保存成功才切换版本，旧版本在那之前一直可用。
 import { createHash } from 'node:crypto';
 import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
@@ -38,11 +39,16 @@ export async function serviceWorker(dist) {
   const recipes = files.filter((file) => rank(file, categories) === 2);
   const template = await readFile(TEMPLATE, 'utf8');
   const digest = createHash('sha256').update(template);
-  for (const file of files) digest.update(file + '\0').update(await readFile(path.join(dist, file))).update('\0');
+  const hashes = {};
+  for (const file of files) {
+    const content = await readFile(path.join(dist, file));
+    digest.update(file + '\0').update(content).update('\0');
+    hashes[file] = createHash('sha256').update(content).digest('hex');
+  }
   const source = template
     .replace('__VERSION__', digest.digest('hex').slice(0, 16))
     .replace('__RECIPE_COUNT__', String(recipes.length))
-    .replace('__FILES__', JSON.stringify(files, null, 2));
+    .replace('__FILES__', JSON.stringify(hashes, null, 2));
   return { source, files, recipes };
 }
 

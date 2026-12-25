@@ -3,6 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs');
 const path = require('node:path');
 const vm = require('node:vm');
+const { createHash } = require('node:crypto');
 
 // Built site: run `npm run build` first (npm test does).
 const root = path.resolve(__dirname, '../dist');
@@ -20,14 +21,7 @@ function storage() {
       if (!entries.has(name)) entries.set(name, new Map());
       const cache = entries.get(name);
       return {
-        async addAll(requests) {
-          const pending = requests.map((request) => {
-            const file = new URL(request.url).pathname.replace(/^\/recipes\//, '');
-            return [request.url, new Response(fs.readFileSync(path.join(root, file)))];
-          });
-          // Commit only after every resource has loaded, like Cache.addAll.
-          pending.forEach(([url, response]) => cache.set(url, response));
-        },
+        async put(url, response) { cache.set(url, response); },
         async match(url) { return cache.get(typeof url === 'string' ? url : url.url)?.clone(); }
       };
     },
@@ -36,7 +30,8 @@ function storage() {
   };
 }
 
-function worker(code = source, caches = storage()) {
+/** `served` overrides what the server returns for a file; the rest comes from dist/. */
+function worker(code = source, caches = storage(), served = {}) {
   const handlers = {};
   const state = { skipped: false, claimed: false, offline: false, fetched: [] };
   const self = {
@@ -46,11 +41,14 @@ function worker(code = source, caches = storage()) {
     clients: { async claim() { state.claimed = true; } }
   };
   vm.runInNewContext(code, {
-    self, caches, URL, Request, Response, Set,
+    self, caches, URL, Request, Response, Set, crypto,
     async fetch(request) {
       state.fetched.push(request.url);
       if (state.offline) throw new TypeError('Offline');
-      return new Response('network response');
+      const file = new URL(request.url).pathname.replace(/^\/recipes\//, '');
+      if (file in served) return new Response(served[file]);
+      const full = path.join(root, file);
+      return fs.existsSync(full) ? new Response(fs.readFileSync(full)) : new Response('', { status: 404 });
     }
   });
   return {
@@ -97,6 +95,7 @@ test('first installation saves every recipe; offline home aliases, filters asset
   await app.dispatch('activate');
   assert.ok(app.state.skipped && app.state.claimed);
   app.state.offline = true;
+  app.state.fetched.length = 0;
   for (const file of ['', 'index.html?from=home', 'styles.css', 'pwa.js', 'pwa.css', 'reminders.js', 'shortcuts/recipe-ingredients.shortcut']) {
     assert.ok((await app.navigate(file)).ok, file);
   }
@@ -146,6 +145,41 @@ test('failed update leaves the complete old version active, and successful updat
   assert.ok(names.includes('recipes-offline-/another-app/:old'));
   updated.state.offline = true;
   assert.ok((await updated.navigate('vegetable/pea-shoots-three-ways.html')).ok);
+});
+
+test('an outdated file right after a deploy keeps the old version; the next attempt installs the complete new one', async () => {
+  const sha256 = (text) => createHash('sha256').update(text).digest('hex');
+  const oldCss = fs.readFileSync(path.join(root, 'styles.css'), 'utf8');
+  const newCss = oldCss + '/* next */';
+  const next = source.replace(/(CACHE_PREFIX \+ ')[^']+/, '$1next-version').replace(sha256(oldCss), sha256(newCss));
+  const old = worker();
+  await old.dispatch('install');
+  await old.dispatch('activate');
+  const oldNames = await old.caches.keys();
+
+  // The edge already has the new sw.js but still the old styles.css.
+  const served = { 'styles.css': oldCss };
+  const early = worker(next, old.caches, served);
+  await assert.rejects(early.dispatch('install'), /Not the deployed version: .*styles\.css/);
+  assert.equal(early.state.skipped, false);
+  assert.deepEqual(await old.caches.keys(), oldNames);
+  old.state.offline = true;
+  assert.equal(await (await old.navigate('styles.css')).text(), oldCss);
+
+  // Opened again once the edge has caught up: same sw.js, complete new version.
+  served['styles.css'] = newCss;
+  const later = worker(next, old.caches, served);
+  await later.dispatch('install');
+  await later.dispatch('activate');
+  assert.ok(later.state.skipped && later.state.claimed);
+  assert.ok(!(await old.caches.keys()).includes(oldNames[0]));
+  later.state.offline = true;
+  assert.equal(await (await later.navigate('styles.css')).text(), newCss);
+
+  // Re-installing the same version from an outdated edge must not damage the saved files.
+  served['styles.css'] = oldCss;
+  await assert.rejects(worker(next, old.caches, served).dispatch('install'));
+  assert.equal(await (await later.navigate('styles.css')).text(), newCss);
 });
 
 test('readiness reflects missing cached pages and offline fallback links resolve from the app root', async () => {
