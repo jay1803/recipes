@@ -81,7 +81,7 @@ button { font: inherit; }
   font-size: 18px; font-weight: 800; letter-spacing: -0.03em; color: var(--ink); text-decoration: none;
 }
 .u-nav {
-  order: 3; flex: 1 0 calc(100% + 2 * var(--gutter)); margin: 0 calc(-1 * var(--gutter));
+  order: 3; flex: 1 0 calc(100% + 2 * var(--gutter)); min-width: 0; margin: 0 calc(-1 * var(--gutter));
   padding: 0 clamp(10px, 3vw, 22px); border-top: 1px solid var(--rule);
 }
 .u-nav ul { list-style: none; display: flex; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
