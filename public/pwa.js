@@ -18,9 +18,9 @@
   // 平时不显示：离线保存在后台自动完成。只有保存失败、离线还没保存好、刷新出错
   // 或浏览器不支持时才出现，给出提示和重试按钮。
   panel.hidden = true;
-  var back = document.querySelector('.back');
+  var breadcrumb = document.querySelector('.breadcrumb');
   var hero = document.querySelector('.hero');
-  (back || hero).insertAdjacentElement('afterend', panel);
+  (breadcrumb || hero).insertAdjacentElement('afterend', panel);
 
   var status = panel.querySelector('.app-status');
   var retry = panel.querySelector('.app-retry');

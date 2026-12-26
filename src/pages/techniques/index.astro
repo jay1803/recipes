@@ -1,8 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
 ---
-<Base title="公共步骤 · 公共步骤" prefix="../">
-  <a class="back" href="../index.html">← 返回菜谱合集</a>
+<Base title="公共步骤 · 菜谱合集" prefix="../">
+  <Breadcrumb prefix="../" current="公共步骤" />
   <header class="hero">
     <div class="eyebrow">厨房备忘 · 基础操作</div>
     <h1 class="title">公共步骤</h1>

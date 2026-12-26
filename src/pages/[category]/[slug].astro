@@ -1,7 +1,9 @@
 ---
 import { getCollection, type CollectionEntry } from 'astro:content';
 import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
 import Lens from '../../components/Lens.astro';
+import { plainText } from '../../lib/plain-text';
 import { preparationSteps } from '../../lib/preparations';
 
 export async function getStaticPaths() {
@@ -20,7 +22,7 @@ const steps = (list: typeof r.phases[number]['steps']) =>
 const hasVariants = r.phases.some((phase) => phase.steps.some((step) => typeof step === 'string' && step.includes('class="alt"')));
 ---
 <Base title={r.pageTitle} description={r.subtitle} type="article" prefix="../" reminders>
-  <a class="back" href="../index.html">← 返回菜谱合集</a>
+  <Breadcrumb prefix="../" current={plainText(r.card.title)} />
 
   <header class="hero">
     <div class="eyebrow" set:html={r.eyebrow} />
