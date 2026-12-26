@@ -17,8 +17,10 @@ for (const recipe of recipes) {
 }
 const orders = recipes.map((recipe) => recipe.data.order);
 if (new Set(orders).size !== orders.length) throw new Error('Two recipes share the same order');
+// 与 public/manifest.webmanifest 的 description 一致
+const description = '值得反复做的菜，保存后离线也能读。';
 ---
-<Base title="菜谱合集 · The Recipe Index" prefix="">
+<Base title="菜谱合集 · The Recipe Index" description={description} prefix="">
   <link slot="head" rel="stylesheet" href="index.css">
 
   <header class="hero">

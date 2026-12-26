@@ -10,8 +10,9 @@ import path from 'node:path';
 const TEMPLATE = new URL('./sw-template.js', import.meta.url);
 // 菜谱类别 = src/content/recipes 下的文件夹；只有这些文件夹里的页面计入菜谱数量。
 const CONTENT = new URL('../content/recipes/', import.meta.url);
-// 不预缓存：service worker 自己，以及只给托管平台看的配置文件。
-const SKIP = new Set(['sw.js', '_headers', '_redirects', '.assetsignore']);
+// 不预缓存：service worker 自己、只给托管平台看的配置文件，以及只给搜索引擎看的文件
+// （Cloudflare 会改写 robots.txt，线上内容和 dist/ 对不上，进了清单新版就装不上）。
+const SKIP = new Set(['sw.js', '_headers', '_redirects', '.assetsignore', 'robots.txt', 'sitemap.xml']);
 
 async function walk(dir, base = dir) {
   const out = [];

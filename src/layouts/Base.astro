@@ -2,6 +2,7 @@
 // 所有页面的外壳。资源一律用相对路径（prefix = '' 或 '../'），
 // 站点放在子目录或离线缓存里都能用；不走 Astro 打包，service worker 的清单就是 dist 里的全部文件。
 import Topbar from '../components/Topbar.astro';
+import { plainText } from '../lib/plain-text';
 interface Props {
   title: string;
   /** '' at the root, '../' one level down */
@@ -10,8 +11,15 @@ interface Props {
   app?: boolean;
   /** recipe pages: Apple Reminders export */
   reminders?: boolean;
+  /** 搜索结果和分享卡片用的一句话；可以带内联 HTML，这里转成纯文字 */
+  description?: string;
+  type?: 'website' | 'article';
 }
-const { title, prefix, app = true, reminders = false } = Astro.props;
+const { title, prefix, app = true, reminders = false, description, type = 'website' } = Astro.props;
+const summary = description && plainText(description);
+// 首页的正式网址是 /，不是 /index.html。
+const canonical = new URL(Astro.url.pathname.replace(/index\.html$/, ''), Astro.site).href;
+const image = new URL('icons/icon-512.png', Astro.site).href;
 ---
 <!DOCTYPE html>
 <html lang="zh">
@@ -28,6 +36,18 @@ const { title, prefix, app = true, reminders = false } = Astro.props;
 <link rel="icon" type="image/png" sizes="192x192" href={`${prefix}icons/icon-192.png`}>
 </>}
 <title>{title}</title>
+{app && <>
+{summary && <meta name="description" content={summary}>}
+<link rel="canonical" href={canonical}>
+<meta property="og:site_name" content="菜谱合集">
+<meta property="og:type" content={type}>
+<meta property="og:title" content={title}>
+{summary && <meta property="og:description" content={summary}>}
+<meta property="og:url" content={canonical}>
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content={image}>
+<meta name="twitter:card" content="summary">
+</>}
 <link rel="stylesheet" href={`${prefix}styles.css`}>
 {app && <>
 <link rel="stylesheet" href={`${prefix}pwa.css`}>
