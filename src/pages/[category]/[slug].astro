@@ -19,7 +19,7 @@ const steps = (list: typeof r.phases[number]['steps']) =>
 // 只有带变体标记的菜谱（勃艮第红酒炖牛肉）需要展开脚本
 const hasVariants = r.phases.some((phase) => phase.steps.some((step) => typeof step === 'string' && step.includes('class="alt"')));
 ---
-<Base title={r.pageTitle} prefix="../" reminders>
+<Base title={r.pageTitle} description={r.subtitle} type="article" prefix="../" reminders>
   <a class="back" href="../index.html">← 返回菜谱合集</a>
 
   <header class="hero">
