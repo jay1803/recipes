@@ -1,9 +1,9 @@
 ---
 import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
 ---
 <Base title="腌虾仁 · 公共步骤" prefix="../">
-  <a class="back" href="../index.html">← 返回菜谱合集</a>
-  <nav class="technique-nav" aria-label="公共步骤"><a href="index.html">全部公共步骤</a></nav>
+  <Breadcrumb prefix="../" trail={[{ label: '公共步骤', href: 'index.html' }]} current="腌虾仁" />
   <header class="hero">
     <div class="eyebrow">厨房备忘 · 家常补充</div>
     <h1 class="title">腌虾仁</h1>

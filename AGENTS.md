@@ -20,7 +20,7 @@ src/
 │   ├── sitemap.xml.ts                    ← 站点地图，菜谱和公共步骤页自动收录
 │   └── offline.astro                     ← service worker 的离线兜底页
 ├── layouts/Base.astro                    ← 所有页面的 <head> 和外壳
-├── components/Topbar.astro, Lens.astro   ← maxOS 顶栏、健身 / 备餐卡片
+├── components/Topbar.astro, Breadcrumb.astro, Lens.astro ← maxOS 顶栏、面包屑、健身 / 备餐卡片
 ├── lib/preparations.ts                   ← 展开公共步骤
 ├── lib/plain-text.ts                     ← 内联 HTML 转纯文字，给 <meta> 用
 ├── techniques/steps.json                 ← 公共步骤模板
@@ -67,6 +67,7 @@ tests/                                    ← node 测试，针对构建产物 d
 
 - 顶栏在 `src/components/Topbar.astro`，导航列表 `NAV` 与博客 `src/config/site.ts` 的 `nav` 对应，改动要几站同步。
 - `public/theme.js` 读写 `.maxoxo.me` 上共享的 `maxos-theme` Cookie（light|dark|system），与博客、MaxAI、阅读同一个外观选择。
+- 首页以外的内容页用面包屑（`Breadcrumb.astro`：菜谱合集 / 公共步骤 / 腌虾仁）回上级，不放「返回」按钮。菜谱页的名称取 `card.title`。
 - 菜谱页不放公共步骤入口（公共步骤只从首页 `.techniques-link` 进入）。
 
 ## 双视角模块（每道菜底部必备）

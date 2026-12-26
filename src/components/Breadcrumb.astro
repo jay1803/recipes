@@ -1,0 +1,16 @@
+---
+// 面包屑：菜谱合集 / … / 当前页。首页以外的内容页都用它，不另放「返回」按钮。
+interface Props {
+  prefix: string;
+  /** 首页和当前页之间的层级；href 相对当前页 */
+  trail?: { label: string; href: string }[];
+  /** 当前页名称（纯文字） */
+  current: string;
+}
+const { prefix, trail = [], current } = Astro.props;
+const links = [{ label: '菜谱合集', href: `${prefix}index.html` }, ...trail];
+---
+<nav class="breadcrumb" aria-label="面包屑"><ol>
+  {links.map(({ label, href }) => <li><a href={href}>{label}</a></li>)}
+  <li><span aria-current="page">{current}</span></li>
+</ol></nav>

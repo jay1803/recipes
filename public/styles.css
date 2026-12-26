@@ -115,11 +115,14 @@ button { font: inherit; }
 /* ---------- 页面容器 ---------- */
 .sheet { max-width: var(--container); margin: 0 auto; padding: 0 var(--gutter); }
 
-.back {
-  display: inline-flex; align-items: center; gap: 6px; margin-top: 28px;
-  font-size: 14px; color: var(--ink-3); text-decoration: none;
-}
-.back:hover { color: var(--ink); }
+.breadcrumb { margin-top: 28px; font-size: 14px; line-height: 1.6; color: var(--ink-3); }
+.breadcrumb ol { list-style: none; }
+/* 行内排列：窄屏上长菜名像普通文字一样换行；链接的上下 padding 只加大点按范围，不撑高行 */
+.breadcrumb li { display: inline; }
+.breadcrumb li + li::before { content: "/"; margin: 0 8px; color: var(--deco); }
+.breadcrumb a { padding: 12px 0; color: var(--ink-3); text-decoration: none; }
+.breadcrumb a:hover { color: var(--ink); text-decoration: underline; }
+.breadcrumb [aria-current] { color: var(--ink); }
 
 /* ---------- 详情页头部 ---------- */
 header.hero { padding: 28px 0 40px; border-bottom: 1px solid var(--rule); }
@@ -138,8 +141,7 @@ h1.title .accent { color: var(--ink-3); font-weight: 500; }
 
 /* ---------- 公共步骤页：阅读栏 ---------- */
 .technique-content { max-width: 680px; padding: 40px 0; }
-.technique-nav { margin-top: 12px; font-size: 14px; color: var(--ink-3); }
-.technique-nav a, .technique-content a { color: var(--ink); }
+.technique-content a { color: var(--ink); }
 .technique-content .phase { scroll-margin-top: calc(var(--header-h) + 24px); }
 .technique-list { list-style: none; }
 .technique-list li { padding: 20px 0; border-bottom: 1px solid var(--rule); }
@@ -263,8 +265,8 @@ section.prep .lens-verdict.low::before { background: var(--warn); }
   padding: 8px 0; font-size: 14px; border-bottom: 1px solid var(--rule);
 }
 .prep-facts li:last-child { border-bottom: none; }
-.prep-facts .pk { color: var(--ink-3); }
-.prep-facts .pv { color: var(--ink); font-weight: 500; white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
+.prep-facts .pk { color: var(--ink-3); flex: none; }
+.prep-facts .pv { color: var(--ink); font-weight: 500; text-align: right; font-variant-numeric: tabular-nums; min-width: 0; }
 .lens-row .micro { font-size: 12px; color: var(--ink-3); margin-top: 12px; }
 
 footer.foot { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--rule); font-size: 13px; color: var(--ink-3); }
@@ -313,7 +315,7 @@ section.bonus { padding: 8px 0 20px; }
   aside.ingredients { position: static; }
   .phase, .tip, .macro, .bonus-tip, li { page-break-inside: avoid; }
   section.fitness, section.prep { page-break-inside: avoid; }
-  .back { display: none; }
+  .breadcrumb { display: none; }
   .alt { display: none; }
   .alt-panel { display: block; }
 }
