@@ -34,6 +34,13 @@
     if (b) label(b);
   });
   document.addEventListener('DOMContentLoaded', function () {
+    // 窄屏上导航要横向滚动：先把当前站点的标签滚进来（「菜谱」排最后，不滚就看不到）。
+    var row = document.querySelector('.u-nav ul');
+    var current = row && row.querySelector('[aria-current]');
+    if (current && row.scrollWidth > row.clientWidth) {
+      var r = row.getBoundingClientRect(), c = current.getBoundingClientRect();
+      row.scrollLeft += c.left + c.width / 2 - (r.left + r.width / 2);
+    }
     var button = document.getElementById('theme-toggle');
     if (!button) return;
     label(button);

@@ -23,7 +23,9 @@ header.hero { padding: 48px 0 32px; }
 }
 .tag-pill:hover { color: var(--ink); background: var(--surface); }
 .tag-pill.active { background: var(--ink); border-color: var(--ink); color: var(--bg); }
-.legend { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; margin: 20px 0 4px; font-size: 13px; color: var(--ink-3); }
+.legend { margin: 20px 0 4px; font-size: 13px; line-height: 2.2; color: var(--ink-3); }
+.legend .r-tag { line-height: 1.6; }
+.legend .nowrap { white-space: nowrap; }
 .no-results { margin-top: 24px; padding: 32px 24px; text-align: center; color: var(--ink-3); background: var(--surface); border-radius: 10px; }
 
 /* ---------- 菜谱列表：一行一道菜 ---------- */
