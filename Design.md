@@ -2,7 +2,7 @@
 
 写给需要修改或新建本项目文件的 AI / 开发者。本文件讲视觉原则；结构与代码规范见 [AGENTS.md](AGENTS.md)。
 
-核心一句话：**菜谱合集是 maxOS 家族（maxoxo.me、work.maxoxo.me、read.maxoxo.me）的一个分站。** 它用博客的同一套 token、字体、顶栏和浅色 / 深色，读起来像博客里的一个栏目，而不是另一个网站。博客的设计稿在 maxoxo.me 仓库 `docs/design/`，token 表在那里的 `README.md`。
+核心一句话：**菜谱合集是 maxOS 家族（maxoxo.me、work.maxoxo.me、read.maxoxo.me）的一个分站。** 它用博客的同一套 token、字体、顶栏和浅色 / 深色，读起来像博客里的一个栏目，而不是另一个网站。几个站的设计稿（含本站）都在私有仓库 [ContinuumDesignScreens](https://github.com/jay1803/ContinuumDesignScreens)，共用的颜色和导航以 [Continuum](https://github.com/jay1803/astro-reading-theme) 的 `family.mjs` 为准。
 
 ---
 
