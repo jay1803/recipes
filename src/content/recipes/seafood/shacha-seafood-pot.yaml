@@ -1,0 +1,206 @@
+order: 56
+pageTitle: 沙茶海鲜锅 · 不麻不辣的干锅
+eyebrow: 中式家常 · 沙茶干锅 · 先炸后炒
+title: 沙茶
+accent: 海鲜锅
+subtitle: 麻辣香锅的不辣版本。海鲜、鸡翅和丸子先过油，再裹上沙茶、花生和咖喱调成的浓酱，咸香惹味，很下饭。
+meta:
+- k: 鸡翅腌制
+  v: 1 小时
+- k: 切配与烹调（估计）
+  v: 约 50–60 分
+- k: 做法
+  v: 过油后合炒
+- k: 份量
+  v: 按食材量调整
+credit: 整理自 Martin’s Cuisine 马蹄厨房 · <a href="https://www.youtube.com/watch?v=xH1Q6jNnuXg&amp;t=110s">视频 1:50–4:01「沙茶海鲜锅」</a>。
+ingredients:
+- icon: 🦐
+  head: 海鲜与主料
+  items:
+  - name: 鲜虾
+    opt: 开背去虾线
+    qty: 适量
+  - name: 鱿鱼
+    opt: 切圈
+    qty: 适量
+  - name: 章鱼须
+    opt: 切片
+    qty: 适量
+  - name: 鲍鱼
+    opt: 可用杏鲍菇代替
+    qty: 适量
+  - name: 花甲
+    opt: 视频只说“贝壳”，按画面选花甲一类
+    qty: 适量
+  - name: 鸡翅
+    opt: 表面划两刀
+    qty: 适量
+  - name: 丸子、鱼豆腐或香肠
+    opt: 选喜欢的
+    qty: 适量
+  note: 视频未标主料重量。下面的酱是一锅的量，食材多就分两锅，或按比例加酱。
+- icon: 🍗
+  head: 鸡翅腌料
+  items:
+  - name: 酱油
+    qty: 10 g
+  - name: 蚝油
+    qty: 5 g
+  - name: 姜丝
+    qty: 5 g
+  - name: 葱白
+    qty: 5 g
+  - name: 花雕酒
+    qty: 5 g
+  - name: 糖
+    qty: 3 g
+  - name: 盐
+    qty: 2 g
+  - name: 白胡椒
+    qty: 2 g
+  note: 克数来自 <a href="https://www.youtube.com/watch?v=xH1Q6jNnuXg&amp;t=148s">2:28 画面清单</a>。
+- icon: 🍶
+  head: 沙茶酱汁
+  items:
+  - name: 皇牌沙茶酱
+    qty: 30 g
+  - name: 牛头牌沙茶酱
+    qty: 20 g
+  - name: 鸿联咖喱胆
+    opt: 咖喱酱
+    qty: 20 g
+  - name: 蚝油
+    qty: 20 g
+  - name: 花生酱
+    qty: 15 g
+  - name: 酱油
+    qty: 10 g
+  - name: 蔗糖
+    qty: 10 g
+  - name: 料酒
+    qty: 5 g
+  - name: 水
+    qty: 50 g
+  - name: 盐
+    opt: 出锅前尝过再加
+    qty: 适量
+  note: 克数来自 <a href="https://www.youtube.com/watch?v=xH1Q6jNnuXg&amp;t=175s">2:55 画面清单</a>。
+- icon: 🧅
+  head: 炒锅香料与收尾
+  items:
+  - name: 姜
+    qty: 适量
+  - name: 大蒜
+    qty: 适量
+  - name: 红葱头
+    qty: 适量
+  - name: 洋葱
+    opt: 切块
+    qty: 适量
+  - name: 小米辣
+    opt: 可选，完全不吃辣就不放
+    qty: 适量
+  - name: 熟白芝麻
+    qty: 适量
+  - name: 葱花
+    qty: 适量
+  - name: 食用油
+    opt: 过油与炒制用
+    qty: 适量
+phases:
+- tag: 第一步 · 2:02–2:31
+  title: 腌鸡翅，处理海鲜
+  note: 鸡翅要腌一小时，先做这一步，再慢慢收拾海鲜。
+  steps:
+  - 鸡翅表面划两刀，加入<b>全部鸡翅腌料</b>抓匀，冷藏腌 <b>1 小时</b>。
+  - 鲍鱼刷干净，用勺子沿壳挖出，去掉内脏，表面<b>切花刀</b>。用杏鲍菇代替时切厚片，同样划花刀。
+  - prep: squid-basic
+    params:
+      after: 切成圈，用厨房纸吸干表面水分。
+  - 章鱼须切片；鲜虾背部开一刀，去掉虾线。两样都<b>吸干水分</b>，下油锅才不会溅。
+  - 花甲提前吐沙洗净，用开水煮到<b>开口就捞出</b>，沥干；一直不开口的丢掉。视频没有讲贝类的预处理，这一步为编辑补充。
+- tag: 第二步 · 2:32–2:52
+  title: 分批过油
+  note: 海鲜、鸡翅和丸子分开炸，每样的时间差很多。
+  steps:
+  - 油烧到约 <span class="temp">180°C / 356°F</span>，虾、鱿鱼和章鱼<b>分批快速过油</b>，变色卷起就捞出沥油。
+  - 鲍鱼<b>下锅后马上捞出</b>，久了口感会像橡皮擦。用杏鲍菇时炸到边缘微黄。
+  - 丸子、鱼豆腐和香肠炸到表面微黄，捞出。
+  - 抹掉鸡翅表面的姜丝和葱白，免得炸焦。油温降到约 <span class="temp">170°C / 338°F</span>，炸<b>至少 5 分钟</b>，到表面金黄、最厚处达到 <span class="temp">74°C / 165°F</span>。
+- tag: 第三步 · 2:53–3:22
+  title: 调酱，炒香
+  note: 这个酱含糖和花生酱，容易糊底，下锅后手要快。
+  steps:
+  - 把<b>沙茶酱汁</b>的食材拌匀，盐先不放或只放一点。
+  - 热锅加少量油，下姜、蒜、红葱头和小米辣炒香，再放洋葱，一起炒出香味。
+  - 倒入调好的酱，<b>快速翻炒</b>，炒出香味就进行下一步，不要让它糊底。
+- tag: 第四步 · 3:25–3:42
+  title: 按顺序合锅
+  note: 耐炒的先下，怕老的后下，鲍鱼留到最后。
+  steps:
+  - 先放<b>丸子、香肠和花甲</b>，翻匀裹上酱；炸熟的鸡翅也在这时放。
+  - 再放<b>鱿鱼、章鱼和虾</b>，全部炒匀，确认虾和鱿鱼已经熟透。
+  - 尝味，不够咸再加少量盐或酱油。
+  - 最后放<b>鲍鱼</b>，翻炒一回合至热透，撒熟白芝麻和葱花出锅。
+tips:
+  title: 厨房备忘
+  lead: 酱要浓，盐要晚；最后一条说明哪些是编辑补充。
+  items:
+  - title: 两种沙茶酱混着用
+    body: 视频用了两种，<b>一种偏咸香，一种偏鲜香</b>。只有一种时可以用 50 g 同一款，咸度不同，盐和酱油要后加。
+  - title: 盐最后再说
+    body: 沙茶酱、蚝油、酱油和咖喱酱都有咸味。<b>出锅前尝过，不够再加</b>。
+  - title: 不放海鲜也成立
+    body: 用同一份酱炒<b>丸子和香肠，再拌面</b>，作者说也好吃。海鲜难买时可以这样做。
+  - title: 哪些是编辑补充
+    body: 视频只给了鸡翅“最少 5 分钟”和鲍鱼“马上捞”。<b>油温、中心温度、鲍鱼去内脏、花甲焯水、单一沙茶酱的替代量和总时长</b>为编辑补充；鸡翅的合锅时机依据画面整理，视频没有口述。
+fitness:
+  icon: 💪
+  title: 健身视角
+  verdict:
+    text: 偏丰盛 · 偶尔吃
+    level: rich
+  body:
+  - p: 虾、鱿鱼、章鱼和鲍鱼本身高蛋白、低脂肪，但全部食材都过油，沙茶酱和花生酱的油也不少，更适合当<b>周末聚餐菜</b>。
+  - p: 想清爽一点，可以<b>多放海鲜，少放丸子和香肠</b>，炸好后充分沥油，酱够裹住食材即可。酱料偏咸，配白饭和一份清淡蔬菜。
+  - micro: 视频未提供营养数据，主料重量也未标；以上为定性判断，仅供参考。
+prep:
+  icon: 🥡
+  title: 备餐友好度
+  verdict:
+    text: 有限 · 现炒现吃
+    level: low
+  body:
+  - p: 酱汁可以提前一天调好，鸡翅可以提前腌上，<b>过油和合锅留到开饭前</b>。海鲜反复加热会变韧，炸过的外层也会变软。
+  - facts:
+    - k: 最佳赏味
+      v: 出锅即吃
+    - k: 剩菜安排
+      v: 及时冷藏，建议次日吃
+    - k: 冷冻口感
+      v: 不建议冷冻成品
+    - k: 复热
+      v: 热透，只复热一次
+  - p: 剩菜装浅盒，<b>2 小时内冷藏</b>；环境超过 <span class="temp">32°C / 90°F</span> 时，缩短至 1 小时内。冰箱保持 <span class="temp">4°C / 40°F</span> 以下，复热到中心 <span class="temp">74°C / 165°F</span>。
+  - micro: 备餐口感是编辑建议；冷藏与复热参考 <a href="https://www.foodsafety.gov/keep-food-safe/4-steps-to-food-safety">FoodSafety.gov 食品安全指引</a>，不属于视频原配方。
+foot: |-
+  做法来源 · <a href="https://www.youtube.com/watch?v=xH1Q6jNnuXg">Martin’s Cuisine 马蹄厨房 · 气温骤降，急需麻辣鲜香一锅端！Spicy Seafood Pot</a><br/>
+      视频片段 1:50–4:01；用量依据 <a href="https://www.youtube.com/watch?v=xH1Q6jNnuXg&amp;t=148s">2:28 腌料清单</a>和 <a href="https://www.youtube.com/watch?v=xH1Q6jNnuXg&amp;t=175s">2:55 酱料清单</a>。按画面与音频转录整理。
+card:
+  emoji: 🥘
+  kicker: 海鲜 · 中式 · 干锅
+  title: 沙茶海鲜锅
+  desc: 麻辣香锅的不辣版本：海鲜、鸡翅和丸子先过油，再裹上沙茶、花生和咖喱调成的浓酱。
+  tags:
+  - 鱼/海鲜
+  - 中式
+  - 主菜
+  fit:
+    text: 健身 · 偏丰盛，偶尔吃
+    level: mid
+  prep:
+    text: 备餐 · 有限，现炒现吃
+    level: low
+  time: 约 2h
+  timeKind: 含腌制 1h · 估计
