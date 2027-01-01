@@ -150,6 +150,15 @@ h1.title .accent { color: var(--ink-3); font-weight: 500; }
 .technique-list a:hover { text-decoration: underline; }
 .technique-list p { margin-top: 6px; color: var(--ink-2); font-size: 15px; }
 
+/* 公共步骤页的参考表（油炸与过油） */
+.technique-table { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.6; }
+.technique-table th, .technique-table td { padding: 10px 12px 10px 0; text-align: left; vertical-align: top; border-bottom: 1px solid var(--rule); }
+.technique-table th { font-size: 13px; font-weight: 600; color: var(--ink-3); border-bottom-color: var(--rule-strong); }
+.technique-table th:first-child { width: 31%; }
+.technique-table th:nth-child(2) { width: 24%; }
+.technique-table .temp { white-space: normal; }
+.technique-table th:last-child, .technique-table td:last-child { padding-right: 0; }
+
 /* ---------- 正文：左食材，右步骤 ---------- */
 .body-grid {
   display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr);

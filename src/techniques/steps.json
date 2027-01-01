@@ -67,5 +67,18 @@
     "steps": [
       "{heat}，{oil}，牛肉<b>{method}</b>，{done}盛出。{after}"
     ]
+  },
+  "deep-fry-start": {
+    "reference": "deep-frying.html#basic",
+    "steps": [
+      "食材<b>彻底擦干</b>。厚底深锅倒油（{oil}），<b>不超过锅深的一半</b>，中火烧到 <span class=\"temp\">{temp}</span>。没有温度计就插一根干筷子，周围持续冒出细密气泡再下锅；油冒烟就是太热，关火降温。",
+      "<b>分小批下锅</b>，每批约占油面一半，等油温回升再炸下一批。{order}"
+    ]
+  },
+  "deep-fry-drain": {
+    "reference": "deep-frying.html#basic",
+    "steps": [
+      "炸好的食材放在架子或厨房纸上<b>充分沥油</b>。{after}"
+    ]
   }
 }
