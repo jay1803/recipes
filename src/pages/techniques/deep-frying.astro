@@ -1,0 +1,71 @@
+---
+import Base from '../../layouts/Base.astro';
+import Breadcrumb from '../../components/Breadcrumb.astro';
+---
+<Base title="油炸与过油 · 公共步骤" prefix="../">
+  <Breadcrumb prefix="../" trail={[{ label: '公共步骤', href: 'index.html' }]} current="油炸与过油" />
+  <header class="hero">
+    <div class="eyebrow">厨房备忘 · 公共步骤</div>
+    <h1 class="title">油炸与过油</h1>
+    <p class="subtitle">选什么油、烧到多热、炸到什么样子就捞。适用于不裹粉、炸完还要回锅的食材。</p>
+  </header>
+  <main class="steps technique-content">
+    <section class="phase" id="oil">
+      <span class="phase-tag">选油</span>
+      <h2>用精炼油，烟点高出油温一截</h2>
+      <p class="note">家庭油炸多在 150–180°C，选烟点 <span class="temp">205°C / 400°F</span> 以上的油。</p>
+      <ol class="step-list">
+        <li><b>首选精炼菜籽油或芥花油</b>：烟点约 224°C，单不饱和脂肪酸多，高温下较稳定，味道也淡。</li>
+        <li><b>想要香一点，用精炼花生油</b>：烟点约 232°C。有人对花生过敏时换别的油。</li>
+        <li><b>家里有什么用什么也行</b>：大豆油约 232°C，玉米油和葵花籽油约 210°C，炸一次都够用。</li>
+        <li><b>不用</b>特级初榨橄榄油、初榨椰子油和没精炼的土榨油：烟点偏低或不稳定，容易冒烟发苦。</li>
+      </ol>
+    </section>
+    <section class="phase" id="basic">
+      <span class="phase-tag">操作方法</span>
+      <h2>擦干，分批，等油温回升</h2>
+      <p class="note">油温不够会吸油发腻，太高会外焦里生。有温度计就用温度计。</p>
+      <ol class="step-list">
+        <li>食材<b>彻底擦干</b>，冷冻的先完全化冻。水分是溅油的主要原因。</li>
+        <li>用厚底深锅，油<b>不超过锅深的一半</b>，中火烧到本菜的油温。</li>
+        <li>没有温度计时插一根干筷子，周围<b>持续冒出细密气泡</b>再下锅。油开始冒烟就是太热，关火降温。</li>
+        <li><b>分小批下锅</b>，每批约占油面一半，等油温回升再炸下一批。</li>
+        <li>先炸素菜，再炸丸子和肉，<b>海鲜放最后</b>，油不容易串味。</li>
+        <li>捞出后放在架子或厨房纸上<b>沥油</b>，尽快合锅。要用炸油炒料就另取炒锅舀几勺，<b>不要端着热油倒</b>。</li>
+      </ol>
+    </section>
+    <section class="phase" id="doneness">
+      <span class="phase-tag">火候参考</span>
+      <h2>炸到什么样子就捞</h2>
+      <p class="note">时间是家庭小锅的参考起点，切得厚薄、每批多少都会影响，以右栏的样子为准。</p>
+      <table class="technique-table">
+        <thead><tr><th scope="col">食材</th><th scope="col">油温</th><th scope="col">时间与状态</th></tr></thead>
+        <tbody>
+          <tr><td>土豆、藕<br/>约 5 mm 厚片</td><td><span class="temp">170°C / 338°F</span></td><td>3–4 分钟，边缘金黄，土豆能轻松戳透</td></tr>
+          <tr><td>花菜<br/>小朵</td><td><span class="temp">180°C / 356°F</span></td><td>约 1 分钟，尖上带焦边</td></tr>
+          <tr><td>杏鲍菇、香菇<br/>厚片</td><td><span class="temp">180°C / 356°F</span></td><td>约 2 分钟，边缘收缩、微黄</td></tr>
+          <tr><td>鱼豆腐、丸子<br/>化冻</td><td><span class="temp">180°C / 356°F</span></td><td>1–2 分钟，表面金黄、微微鼓起，中心热透</td></tr>
+          <tr><td>午餐肉、香肠</td><td><span class="temp">180°C / 356°F</span></td><td>1–2 分钟，外壳变脆</td></tr>
+          <tr><td>熟鹌鹑蛋<br/>擦干、扎孔</td><td><span class="temp">170°C / 338°F</span></td><td>约 1 分钟，表皮微黄就捞</td></tr>
+          <tr><td>鸡翅<br/>划两刀</td><td><span class="temp">170°C / 338°F</span></td><td>至少 5 分钟，最厚处达到 <span class="temp">74°C / 165°F</span></td></tr>
+          <tr><td>带壳虾<br/>开背</td><td><span class="temp">180°C / 356°F</span></td><td>30–60 秒，变红卷起；回锅后虾肉应完全不透明</td></tr>
+          <tr><td>鱿鱼、章鱼</td><td><span class="temp">180°C / 356°F</span></td><td>快速过油，变色卷起就捞，回锅再炒透</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="phase" id="safety">
+      <span class="phase-tag">安全与剩油</span>
+      <h2>哪些别炸，剩油怎么办</h2>
+      <p class="note">溅油和起火是家里油炸最大的风险，灶前不要离人。</p>
+      <ol class="step-list">
+        <li><b>不要炸</b>爆浆或带馅的丸子、没化冻的食材、泡发后含水多的腐竹。整颗熟蛋要先扎几个孔，否则可能爆开。</li>
+        <li>油着火时<b>关火、盖上锅盖</b>，绝对不要浇水，也不要端锅。</li>
+        <li>剩油放凉后过滤，密封避光保存，放冰箱更好，<b>最多 3 个月</b>。炸过海鲜的油会带味，单独存。</li>
+        <li>能用几次没有固定答案。<b>变浑、颜色明显变深、有异味、起泡不散，或没到油炸温度就冒烟</b>，就整锅换掉，不要兑新油续用。</li>
+        <li>废油放凉后装进密封容器丢弃，不倒进下水道。</li>
+      </ol>
+      <p class="credit">适用菜谱：<a href="../seafood/mala-xiangguo.html">麻辣香锅</a> · <a href="../seafood/shacha-seafood-pot.html">沙茶海鲜锅</a>。烟点、中心温度和剩油保存参考 <a href="https://www.fsis.usda.gov/food-safety/safe-food-handling-and-preparation/food-safety-basics/deep-fat-frying">美国农业部 FSIS</a>；选油、油温范围和换油标准参考 <a href="https://www.cfs.gov.hk/english/multimedia/multimedia_pub/multimedia_pub_fsf_160_02.html">香港食物安全中心</a>、<a href="https://www.sfa.gov.sg/regulatory-standards-frameworks-guidelines/food-safety-management/proper-management-of-cooking-oils">新加坡食品局</a>和 <a href="https://www.seriouseats.com/how-to-reuse-frying-oil-11956459">Serious Eats</a>。各食材的油温和时间是编辑整理的家庭参考值。</p>
+    </section>
+  </main>
+  <footer class="foot">烟点是约数，随品牌和精炼程度变化；食材用量与本菜调整以对应菜谱为准。</footer>
+</Base>
